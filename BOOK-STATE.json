@@ -1,0 +1,21 @@
+{
+  "generatedAt": "2026-12-18T14:16:07.777Z",
+  "generatedDate": "2026-12-18",
+  "source": "/Users/manavtyagi/Documents/My CV",
+  "bookRoot": "/Users/manavtyagi/Documents/Manav Folder/Projects/manavportfoliio.in-rull-book",
+  "productionDomain": "https://manavportfolio.in/",
+  "sourceFingerprint": "376de143ba994775a177216de33aeb6f4489d4859891f5a8806654a827a7e41c",
+  "pageCount": 15,
+  "projectFileCount": 200,
+  "projectMarkdownCount": 3,
+  "skillCount": 61,
+  "skillMarkdownCount": 61,
+  "totalSkillFileCount": 872,
+  "skillCleanup": {
+    "removedEntries": 184,
+    "removedBytes": 3103411
+  },
+  "assetCount": 1378,
+  "sourceFingerprintChangedSincePreviousRun": false,
+  "gitStatus": ""
+}
