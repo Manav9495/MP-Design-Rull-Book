@@ -1,6 +1,6 @@
 # Complete Content Index
 
-Generated: 2026-12-18T17:19:55.891Z
+Generated: 2026-12-18T17:37:01.161Z
 
 Every rendered public HTML page, plus all case-study pages, with metadata, section IDs, classes, links, images, scripts, styles, and visible source text. Dynamically injected shared navbar/footer content lives in `js/common-ui.js`; it is included in the project snapshot and should be inspected separately.
 

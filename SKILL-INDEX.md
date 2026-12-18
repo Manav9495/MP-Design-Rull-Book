@@ -1,13 +1,13 @@
 # Complete Skills Index
 
-Generated: 2026-12-18T17:19:55.891Z
+Generated: 2026-12-18T17:37:01.161Z
 
 - Source: `/Users/manavtyagi/Documents/My CV`
 - Source registry: `skills-lock.json`
 - Complete mirror: `skills/`
-- Registered top-level skills: **62**
-- `SKILL.md` files including nested/shipped copies: **62**
-- Total files in skill mirror: **875**
+- Registered top-level skills: **63**
+- `SKILL.md` files including nested/shipped copies: **63**
+- Total files in skill mirror: **877**
 - Project-local skills plus harness-provided skills used in sessions may exceed this installed registry; this chapter indexes every skill installed in `.agents/skills`.
 
 ## How to use
@@ -36,6 +36,7 @@ Generated: 2026-12-18T17:19:55.891Z
 | **astryx** (`astryx`) | Astryx, a design system and UI library, is available on this computer through the astryx command; use it when building or changing UI, choosing components, layout, styling or theming, working with a design system, or in any project that depends on @astryxdesign packages or mentions Astryx. | meta/astryx | 1 | 0 | 0 | `skills/astryx/SKILL.md` |
 | **competitive-landscape** (`competitive-landscape`) | Map SEO market leaders, winning content themes, keyword coverage, backlinks, and strategic gaps. | every-app/open-seo | 1 | 0 | 0 | `skills/competitive-landscape/SKILL.md` |
 | **competitor-analysis** (`competitor-analysis`) | Analyze one competitor's organic footprint, ranking keywords, content themes, backlinks, and gaps. | every-app/open-seo | 1 | 0 | 0 | `skills/competitor-analysis/SKILL.md` |
+| **Folder Structure** (`folder-structure`) | Set up, copy or audit the folder structure (folder format / layout) for a new project — static website, landing page, portfolio, e-commerce storefront, web app / PWA, or dashboard / admin SPA. Use when starting a project from scratch, scaffolding folders, reorganizing a messy repo, or deciding where new pages, styles, scripts, components, data and assets belong. | manavportfolio/rull-book | 2 | 1 | 0 | `skills/folder-structure/SKILL.md` |
 | **geo-optimizer** (`geo-optimizer`) | Audit and fix a website for AI search visibility (Generative Engine Optimization). Use when asked to check whether a site or page can be found and cited by ChatGPT Search, Perplexity, Claude or Google AI Overviews, to score it 0-100 with `geo audit`, or to fix robots.txt AI crawler rules, llms.txt, JSON-LD schema, meta tags and citability of the content before publishing. | Auriti-Labs/geo-optimizer-skill | 289 | 3 | 143 | `skills/geo-optimizer/SKILL.md` |
 | **gravitas** (`gravitas`) | Use for software implementation, debugging, refactoring, review, migration, and other repository-changing engineering work where correctness must be verified. Enforces scoped reconnaissance, adaptive planning, evidence-backed verification, requirement tracking, failure recovery, and budget-aware delegation. Model-agnostic reliability runtime for coding agents -- measured, not claimed. | udaysharmadev/Gravitas | 29 | 7 | 5 | `skills/gravitas/SKILL.md` |
 | **hairline-adopt** (`hairline-adopt`) | Use when someone has an SVG (an icon, a logo, an illustration) and wants it as a Hairline figure, or runs /hairline-adopt with a file. Reads the drawing, rebuilds its object as an isometric line figure on the engine of @lucasmarkes/hairline, and gives it a gesture that answers the pointer. | lucasmarkes/hairline | 1 | 0 | 0 | `skills/hairline-adopt/SKILL.md` |
@@ -312,6 +313,21 @@ Generated: 2026-12-18T17:19:55.891Z
     "markdownCount": 1,
     "scriptCount": 0,
     "referenceCount": 0
+  },
+  {
+    "id": "folder-structure",
+    "name": "Folder Structure",
+    "description": "Set up, copy or audit the folder structure (folder format / layout) for a new project — static website, landing page, portfolio, e-commerce storefront, web app / PWA, or dashboard / admin SPA. Use when starting a project from scratch, scaffolding folders, reorganizing a messy repo, or deciding where new pages, styles, scripts, components, data and assets belong.",
+    "license": "",
+    "source": "manavportfolio/rull-book",
+    "sourceType": "local",
+    "commit": "",
+    "originalSkillPath": "skills/folder-structure/SKILL.md",
+    "installedPath": "skills/folder-structure",
+    "fileCount": 2,
+    "markdownCount": 2,
+    "scriptCount": 0,
+    "referenceCount": 1
   },
   {
     "id": "geo-optimizer",

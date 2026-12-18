@@ -471,6 +471,13 @@
       "source": "heydamir/unslop",
       "sourceType": "github"
     },
+    "folder-structure": {
+      "computedHash": "e2b0e8ac2228411c1762904971b33b617e0161bf94242207adca85ed8749f65e",
+      "installMode": "copy",
+      "skillPath": "skills/folder-structure/SKILL.md",
+      "source": "manavportfolio/rull-book",
+      "sourceType": "local"
+    },
     "light-tunnel": {
       "computedHash": "6d3e53a46fb3fbda61b7649c0566d2709f589403db7236b127734e67640fe1d8",
       "installMode": "copy",

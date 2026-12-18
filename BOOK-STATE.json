@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-18T17:19:55.891Z",
+  "generatedAt": "2026-12-18T17:37:01.161Z",
   "generatedDate": "2026-12-18",
   "source": "/Users/manavtyagi/Documents/My CV",
   "bookRoot": "/Users/manavtyagi/Documents/Manav Folder/Projects/ManavPortfolio-Design-Rull-Book",
   "productionDomain": "https://manavportfolio.in/",
-  "sourceFingerprint": "45296852c95d520b3c4da8dbabd4f3ff6c847a309600051861191767b966e41f",
+  "sourceFingerprint": "c15538cb98b9ff7513d9e4e63d62e68157dc1484d62d27c1d976b9116689ff00",
   "pageCount": 15,
   "projectFileCount": 200,
   "projectMarkdownCount": 3,
-  "skillCount": 62,
-  "skillMarkdownCount": 62,
-  "totalSkillFileCount": 875,
+  "skillCount": 63,
+  "skillMarkdownCount": 63,
+  "totalSkillFileCount": 877,
   "skillCleanup": {
     "removedEntries": 184,
     "removedBytes": 3103411

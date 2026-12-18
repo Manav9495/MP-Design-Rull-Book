@@ -1,6 +1,6 @@
 # Manavportfolio.in — Full Book
 
-> Complete portable project record generated 2026-12-18T17:19:55.891Z.  
+> Complete portable project record generated 2026-12-18T17:37:01.161Z.  
 > Actual production domain: **https://manavportfolio.in/**  
 > Person: **Manav Tyagi — UI/UX Designer**  
 > Source project: `/Users/manavtyagi/Documents/My CV`  
@@ -110,8 +110,8 @@ Manav Tyagi is a **UI/UX Designer** (never product-designer title) creating resp
 
 Complete copy: `skills/`. Registry: `skills-lock.json`. Generated index: `SKILL-INDEX.md`.
 
-- Registered top-level skills: 62
-- Nested/shipped `SKILL.md` files: 62
+- Registered top-level skills: 63
+- Nested/shipped `SKILL.md` files: 63
 - Requested additional design skills installed in this session when available: Astryx, Hallmark, Unslop, Hairline Create, Hairline Adopt, 21st AI, 21st UI Build, 21st UI Explore, 21st UI Reference, 21st UI Review, 21st CLI Use, 21st Registry, 21st Design Sync, 21st Video, plus project Apple Design and Gravitas.
 
 ### 21st-ai (`21st-ai`)
@@ -233,6 +233,14 @@ Analyze one competitor's organic footprint, ranking keywords, content themes, ba
 - Source: every-app/open-seo
 - Copy: `skills/competitor-analysis/SKILL.md`
 - Files: 1; references: 0; scripts: 0
+
+### Folder Structure (`folder-structure`)
+
+Set up, copy or audit the folder structure (folder format / layout) for a new project — static website, landing page, portfolio, e-commerce storefront, web app / PWA, or dashboard / admin SPA. Use when starting a project from scratch, scaffolding folders, reorganizing a messy repo, or deciding where new pages, styles, scripts, components, data and assets belong.
+
+- Source: manavportfolio/rull-book
+- Copy: `skills/folder-structure/SKILL.md`
+- Files: 2; references: 1; scripts: 0
 
 ### geo-optimizer (`geo-optimizer`)
 
@@ -6173,6 +6181,13 @@ Sitemap: https://manavportfolio.in/sitemap.xml
       "skillPath": "skills/unslop/SKILL.md",
       "source": "heydamir/unslop",
       "sourceType": "github"
+    },
+    "folder-structure": {
+      "computedHash": "e2b0e8ac2228411c1762904971b33b617e0161bf94242207adca85ed8749f65e",
+      "installMode": "copy",
+      "skillPath": "skills/folder-structure/SKILL.md",
+      "source": "manavportfolio/rull-book",
+      "sourceType": "local"
     },
     "light-tunnel": {
       "computedHash": "6d3e53a46fb3fbda61b7649c0566d2709f589403db7236b127734e67640fe1d8",
