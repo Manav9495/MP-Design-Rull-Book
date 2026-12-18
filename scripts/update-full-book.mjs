@@ -718,7 +718,7 @@ const updateGuidePath = path.join(BOOK_ROOT, 'UPDATE-GUIDE.md');
 if (!exists(updateGuidePath)) fs.writeFileSync(updateGuidePath, updateGuide);
 
 // ---------- Book README ----------
-const readme = `# manavportfoliio.in rull book
+const readme = `# Manav-Design-Rull-Book
 
 Complete, continuously updateable **full book** for **Manav Tyagi — UI/UX Designer**, sourced from \`${SOURCE}\`. Actual website: https://manavportfolio.in/
 

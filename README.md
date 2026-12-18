@@ -1,4 +1,4 @@
-# manavportfolio.in rull book
+# Manav-Design-Rull-Book
 
 > **Property of [manavportfolio.in](https://manavportfolio.in)** · Maintained by Manav Tyagi.
 
@@ -52,7 +52,7 @@ See [`UPDATE-GUIDE.md`](UPDATE-GUIDE.md) for the full workflow and [`UPDATES.md`
 ## Structure
 
 ```
-manavportfoliio.in-rull-book/
+Manav-Design-Rull-Book/
 ├── FULL-BOOK.md              # The book itself
 ├── SKILL-INDEX.md            # Skills chapter
 ├── CONTENT-INDEX.md          # Content chapter

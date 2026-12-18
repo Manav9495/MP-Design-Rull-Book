@@ -4,7 +4,7 @@
 > Actual production domain: **https://manavportfolio.in/**  
 > Person: **Manav Tyagi — UI/UX Designer**  
 > Source project: `/Users/manavtyagi/Documents/My CV`  
-> Book folder: `/Users/manavtyagi/Documents/Manav Folder/Projects/manavportfoliio.in-rull-book`
+> Book folder: `/Users/manavtyagi/Documents/Manav Folder/Projects/ManavPortfolio-Design-Rull-Book`
 
 ## Table of contents
 

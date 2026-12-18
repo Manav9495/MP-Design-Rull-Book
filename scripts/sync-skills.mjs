@@ -2,7 +2,7 @@
 /**
  * Sync the canonical skills in this rull book into every portfolio project.
  *
- * The rull book (manavportfoliio.in-rull-book) is the single source of truth for
+ * The rull book (Manav-Design-Rull-Book) is the single source of truth for
  * skills. Projects keep copies under skills/ (and .agents/skills/ when present),
  * but those copies are managed: edit a skill here, then run this script.
  *
