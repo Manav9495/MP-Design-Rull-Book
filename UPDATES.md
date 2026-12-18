@@ -170,3 +170,24 @@ M case-study/canopy-paws.html
 ```text
 (clean)
 ```
+
+## 2026-12-18T17:19:55.891Z — Full project + skills sync
+
+- Source: `/Users/manavtyagi/Documents/My CV`
+- Pages: 15
+- Registered skills: 62
+- Skill `SKILL.md` files incl. nested copies: 62
+- Total skill files: 875
+- Skill files pruned: 184 entries, 3103411 bytes
+- Project Markdown outside skills: 3
+- Source fingerprint: `45296852c95d520b3c4da8dbabd4f3ff6c847a309600051861191767b966e41f`
+- Fingerprint changed since previous run: yes
+- Regenerated: FULL-BOOK.md, SKILL-INDEX.md, CONTENT-INDEX.md, PROJECT-INVENTORY.md, ASSETS-INDEX.md, BOOK-STATE.json, skills/
+- Original project modified: no
+- Secrets intentionally excluded: yes
+
+### Source git status at sync
+
+```text
+(clean)
+```

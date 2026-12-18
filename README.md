@@ -15,7 +15,7 @@ Start with [`FULL-BOOK.md`](FULL-BOOK.md).
 | File | What it holds |
 |---|---|
 | [`FULL-BOOK.md`](FULL-BOOK.md) | The main book (~5.1k lines): project overview, technology + architecture, identity + contact, design system, skills, project rules, page inventory, complete page contents, documentation inventory, SEO/AI discovery, assets + wiring, verification findings and the update workflow |
-| [`SKILL-INDEX.md`](SKILL-INDEX.md) | Index of every registered skill (61) with its description and files |
+| [`SKILL-INDEX.md`](SKILL-INDEX.md) | Index of every registered skill (62) with its description and files |
 | [`SKILLS.html`](SKILLS.html) | Browsable skill catalogue: every skill with its description, source repo and license, with search and group filters |
 | [`CONTENT-INDEX.md`](CONTENT-INDEX.md) | Index of all site content and markdown sources |
 | [`PROJECT-INVENTORY.md`](PROJECT-INVENTORY.md) | Full file inventory of the source project with sizes and counts |
@@ -24,11 +24,11 @@ Start with [`FULL-BOOK.md`](FULL-BOOK.md).
 | [`UPDATES.md`](UPDATES.md) | Log of regeneration runs |
 | [`UPDATE-GUIDE.md`](UPDATE-GUIDE.md) | How to refresh the book safely |
 | [`BOOK-STATE.json`](BOOK-STATE.json) | Machine-readable snapshot: source fingerprint, counts, git status at generation time |
-| `skills/` | All 61 skills, the canonical copies every project syncs from (`skills-lock.json` kept for provenance) |
+| `skills/` | All 62 skills, the canonical copies every project syncs from (`skills-lock.json` kept for provenance) |
 | `scripts/update-full-book.mjs` | The generator that rebuilds the book from the source project |
 | `scripts/sync-skills.mjs` | Syncs the canonical skills into every project (check / `--apply` / `--import`) |
 
-Counts from the last generation (2026-12-18): **1,378 assets**, **200 project files**, **15 pages**, **61 skills** (872 skill files after pruning tests, metadata and nested copies).
+Counts from the last generation (2026-12-18): **1,378 assets**, **200 project files**, **15 pages**, **62 skills** (875 skill files after pruning tests, metadata and nested copies).
 
 ## Updating the book
 
@@ -68,7 +68,7 @@ Manav-Design-Rull-Book/
 ├── scripts/
 │   ├── update-full-book.mjs  # The generator
 │   └── sync-skills.mjs       # Canonical skills → every project
-└── skills/                   # 61 canonical skills (21st-*, seo-*, hallmark, unslop, light-tunnel, prism, ...)
+└── skills/                   # 62 canonical skills (21st-*, seo-*, hallmark, unslop, light-tunnel, prism, ...)
 ```
 
 ## Notes

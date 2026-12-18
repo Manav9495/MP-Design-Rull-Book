@@ -1,6 +1,6 @@
 # Manavportfolio.in — Full Book
 
-> Complete portable project record generated 2026-12-18T14:16:07.777Z.  
+> Complete portable project record generated 2026-12-18T17:19:55.891Z.  
 > Actual production domain: **https://manavportfolio.in/**  
 > Person: **Manav Tyagi — UI/UX Designer**  
 > Source project: `/Users/manavtyagi/Documents/My CV`  
@@ -110,8 +110,8 @@ Manav Tyagi is a **UI/UX Designer** (never product-designer title) creating resp
 
 Complete copy: `skills/`. Registry: `skills-lock.json`. Generated index: `SKILL-INDEX.md`.
 
-- Registered top-level skills: 61
-- Nested/shipped `SKILL.md` files: 61
+- Registered top-level skills: 62
+- Nested/shipped `SKILL.md` files: 62
 - Requested additional design skills installed in this session when available: Astryx, Hallmark, Unslop, Hairline Create, Hairline Adopt, 21st AI, 21st UI Build, 21st UI Explore, 21st UI Reference, 21st UI Review, 21st CLI Use, 21st Registry, 21st Design Sync, 21st Video, plus project Apple Design and Gravitas.
 
 ### 21st-ai (`21st-ai`)
@@ -297,6 +297,14 @@ Reuse React Bits' LightTunnel (swirling fibre-optic tunnel with comet pulses, cu
 - Source: manavportfolio/rull-book
 - Copy: `skills/light-tunnel/SKILL.md`
 - Files: 5; references: 4; scripts: 1
+
+### Lightfall backdrop (`lightfall`)
+
+Reuse manavportfolio.in's Lightfall WebGL2 shader backdrop (falling red light streaks with bloom, twinkle and a dark wine glow) as a full-page animated background. Use when a project wants the portfolio's exact background, its config knobs (colors, speed, density, bloom, glow, opacity), or the vanilla engine extracted from the portfolio's js/common-ui.js.
+
+- Source: manavportfolio/rull-book
+- Copy: `skills/lightfall/SKILL.md`
+- Files: 3; references: 2; scripts: 1
 
 ### link-prospecting (`link-prospecting`)
 
@@ -6170,6 +6178,13 @@ Sitemap: https://manavportfolio.in/sitemap.xml
       "computedHash": "6d3e53a46fb3fbda61b7649c0566d2709f589403db7236b127734e67640fe1d8",
       "installMode": "copy",
       "skillPath": "skills/light-tunnel/SKILL.md",
+      "source": "manavportfolio/rull-book",
+      "sourceType": "local"
+    },
+    "lightfall": {
+      "computedHash": "1fabbc8cec6955aca416336fcc905239be6d398fa48df5d798446bda87c6a0b1",
+      "installMode": "copy",
+      "skillPath": "skills/lightfall/SKILL.md",
       "source": "manavportfolio/rull-book",
       "sourceType": "local"
     },

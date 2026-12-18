@@ -1,13 +1,13 @@
 # Complete Skills Index
 
-Generated: 2026-12-18T14:16:07.777Z
+Generated: 2026-12-18T17:19:55.891Z
 
 - Source: `/Users/manavtyagi/Documents/My CV`
 - Source registry: `skills-lock.json`
 - Complete mirror: `skills/`
-- Registered top-level skills: **61**
-- `SKILL.md` files including nested/shipped copies: **61**
-- Total files in skill mirror: **872**
+- Registered top-level skills: **62**
+- `SKILL.md` files including nested/shipped copies: **62**
+- Total files in skill mirror: **875**
 - Project-local skills plus harness-provided skills used in sessions may exceed this installed registry; this chapter indexes every skill installed in `.agents/skills`.
 
 ## How to use
@@ -44,6 +44,7 @@ Generated: 2026-12-18T14:16:07.777Z
 | **keyword-clustering** (`keyword-clustering`) | Cluster keywords by intent and map them to existing or proposed pages. | every-app/open-seo | 1 | 0 | 0 | `skills/keyword-clustering/SKILL.md` |
 | **keyword-research** (`keyword-research`) | Discover keyword opportunities, evaluate metrics and SERPs, and save/tag promising terms. | every-app/open-seo | 1 | 0 | 0 | `skills/keyword-research/SKILL.md` |
 | **LightTunnel backdrop** (`light-tunnel`) | Reuse React Bits' LightTunnel (swirling fibre-optic tunnel with comet pulses, cursor steering and click surge) as a site backdrop or framed intro stage. Use when a project wants the LightTunnel light effect, its props/colors, the React Bits install command `npx shadcn@latest add @react-bits/LightTunnel-JS-CSS`, or Wallora's vanilla WebGL2 port and glass-stage clip reveal. For the older red/wine Prism effect use the `prism` skill instead. | manavportfolio/rull-book | 5 | 4 | 1 | `skills/light-tunnel/SKILL.md` |
+| **Lightfall backdrop** (`lightfall`) | Reuse manavportfolio.in's Lightfall WebGL2 shader backdrop (falling red light streaks with bloom, twinkle and a dark wine glow) as a full-page animated background. Use when a project wants the portfolio's exact background, its config knobs (colors, speed, density, bloom, glow, opacity), or the vanilla engine extracted from the portfolio's js/common-ui.js. | manavportfolio/rull-book | 3 | 2 | 1 | `skills/lightfall/SKILL.md` |
 | **link-prospecting** (`link-prospecting`) | Find link prospects, discover contact paths, and draft outreach from SERPs and backlink signals. | every-app/open-seo | 1 | 0 | 0 | `skills/link-prospecting/SKILL.md` |
 | **local-seo** (`local-seo`) | Audit a Google Business Profile, compare it to local competitors, and map Maps visibility around a location. | every-app/open-seo | 1 | 0 | 0 | `skills/local-seo/SKILL.md` |
 | **openseo-seo-audit** (`openseo-seo-audit`) | Audit a website, investigate its real search opportunities, and deliver a short data-backed report on the few changes most likely to grow organic traffic that converts. | every-app/open-seo | 1 | 0 | 0 | `skills/openseo-seo-audit/SKILL.md` |
@@ -431,6 +432,21 @@ Generated: 2026-12-18T14:16:07.777Z
     "markdownCount": 1,
     "scriptCount": 1,
     "referenceCount": 4
+  },
+  {
+    "id": "lightfall",
+    "name": "Lightfall backdrop",
+    "description": "Reuse manavportfolio.in's Lightfall WebGL2 shader backdrop (falling red light streaks with bloom, twinkle and a dark wine glow) as a full-page animated background. Use when a project wants the portfolio's exact background, its config knobs (colors, speed, density, bloom, glow, opacity), or the vanilla engine extracted from the portfolio's js/common-ui.js.",
+    "license": "",
+    "source": "manavportfolio/rull-book",
+    "sourceType": "local",
+    "commit": "",
+    "originalSkillPath": "skills/lightfall/SKILL.md",
+    "installedPath": "skills/lightfall",
+    "fileCount": 3,
+    "markdownCount": 1,
+    "scriptCount": 1,
+    "referenceCount": 2
   },
   {
     "id": "link-prospecting",

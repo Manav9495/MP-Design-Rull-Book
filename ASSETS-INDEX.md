@@ -1,6 +1,6 @@
 # Asset Index
 
-Generated: 2026-12-18T14:16:07.777Z
+Generated: 2026-12-18T17:19:55.891Z
 
 All files under `Images/`, with byte size. Empty sources injected by runtime are not files. Referenced images are also listed per page in `CONTENT-INDEX.md`.
 

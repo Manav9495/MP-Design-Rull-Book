@@ -478,6 +478,13 @@
       "source": "manavportfolio/rull-book",
       "sourceType": "local"
     },
+    "lightfall": {
+      "computedHash": "1fabbc8cec6955aca416336fcc905239be6d398fa48df5d798446bda87c6a0b1",
+      "installMode": "copy",
+      "skillPath": "skills/lightfall/SKILL.md",
+      "source": "manavportfolio/rull-book",
+      "sourceType": "local"
+    },
     "prism": {
       "computedHash": "ff370f0c63693c22c05c2c7e15af2ac2e4da97532f2bcc25a54c75b16dcff145",
       "installMode": "copy",
