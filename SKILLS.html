@@ -1,0 +1,916 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skills · Manav-Design-Rull-Book</title>
+<meta name="description" content="All 61 skills in the Manav-Design-Rull-Book: what each one is, how to use it, and where it came from.">
+<style>
+  :root {
+    --paper: #f6f3ec;
+    --card: #fffdf8;
+    --ink: #211e19;
+    --muted: #6d675c;
+    --line: #e0dacd;
+    --accent: #31594c;
+    --accent-soft: #e7ede9;
+    --warn: #7a4a2b;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, system-ui, sans-serif;
+    --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--paper); color: var(--ink);
+    font: 15px/1.6 var(--sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 28px; }
+  header.hero { padding: 64px 0 36px; border-bottom: 1px solid var(--line); }
+  .eyebrow { font: 600 11px/1 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin: 0 0 18px; }
+  h1 { font: 400 clamp(34px, 5vw, 54px)/1.05 var(--serif); margin: 0 0 16px; letter-spacing: -.015em; }
+  .lede { max-width: 62ch; color: var(--muted); font-size: 17px; margin: 0; }
+  .stats { display: flex; flex-wrap: wrap; gap: 28px; margin-top: 28px; }
+  .stat b { display: block; font: 400 24px/1.2 var(--serif); }
+  .stat span { font-size: 12px; color: var(--muted); letter-spacing: .04em; text-transform: uppercase; }
+  .how {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1px; background: var(--line); border: 1px solid var(--line);
+    border-radius: 10px; overflow: hidden; margin: 32px 0 0;
+  }
+  .how > div { background: var(--card); padding: 18px 20px; }
+  .how h4 { margin: 0 0 6px; font: 600 12px/1.4 var(--sans); letter-spacing: .05em; text-transform: uppercase; color: var(--muted); }
+  .how p { margin: 0; font-size: 14px; }
+  kbd, code { font-family: var(--mono); font-size: .88em; }
+  kbd { background: var(--accent-soft); color: var(--accent); border-radius: 4px; padding: 2px 6px; }
+  .controls { position: sticky; top: 0; z-index: 5; background: var(--paper); padding: 20px 0 14px; border-bottom: 1px solid var(--line); }
+  .searchrow { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+  input[type="search"] {
+    flex: 1 1 260px; min-width: 220px; font: 15px var(--sans); color: var(--ink);
+    background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 11px 14px;
+  }
+  input[type="search"]:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
+  .chips { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+  .chip {
+    font: 500 13px var(--sans); color: var(--ink); background: transparent;
+    border: 1px solid var(--line); border-radius: 999px; padding: 6px 13px; cursor: pointer;
+  }
+  .chip:hover { border-color: var(--accent); }
+  .chip.on { background: var(--accent); border-color: var(--accent); color: #f4f1ea; }
+  .chip .n { opacity: .6; margin-left: 3px; font-size: 11px; }
+  .result-count { margin: 18px 0 4px; color: var(--muted); font-size: 13px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 16px; padding: 8px 0 64px; }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 10px;
+    padding: 20px 22px 18px; display: flex; flex-direction: column; gap: 12px;
+    transition: border-color .15s ease, transform .15s ease;
+  }
+  .card:hover { border-color: #c9c1b0; }
+  .card-top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+  .card h3 { margin: 0; font: 600 16px/1.3 var(--sans); letter-spacing: -.01em; }
+  .id { color: var(--muted); background: var(--paper); border-radius: 4px; padding: 2px 7px; white-space: nowrap; font-size: 11px; }
+  .desc { margin: 0; color: #45413a; font-size: 13.5px; flex: 1; }
+  .card-bottom { display: flex; justify-content: space-between; align-items: center; gap: 10px; border-top: 1px dashed var(--line); padding-top: 12px; flex-wrap: wrap; }
+  .tag { font-size: 10.5px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; padding: 3px 8px; border-radius: 4px; white-space: nowrap; }
+  .cat-0 { background: #ece6f3; color: #4c3a63; }
+  .cat-1 { background: #f5e9df; color: #6d4426; }
+  .cat-2 { background: var(--accent-soft); color: var(--accent); }
+  .cat-3 { background: #e4e9f2; color: #334a6b; }
+  .cat-4 { background: #f2e5e4; color: #6c3532; }
+  .meta { display: flex; align-items: center; gap: 8px; font-size: 11px; color: var(--muted); min-width: 0; }
+  .src { color: var(--muted); text-decoration: underline dotted; text-underline-offset: 2px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 150px; }
+  a.src:hover { color: var(--accent); }
+  .lic { border: 1px solid var(--line); border-radius: 3px; padding: 1px 5px; font-family: var(--mono); font-size: 10px; white-space: nowrap; }
+  .commit { font-family: var(--mono); font-size: 10px; opacity: .7; }
+  .empty { display: none; padding: 48px 0 80px; color: var(--muted); font-size: 15px; }
+  footer.page { border-top: 1px solid var(--line); padding: 24px 0 40px; color: var(--muted); font-size: 12.5px; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  footer.page a { color: inherit; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .card { transition: none; } }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Manav-Design-Rull-Book · Skill registry</p>
+    <h1>The skills, in one place.</h1>
+    <p class="lede">Every reusable skill that lives in the rule book. Each card says what it is for, who made the original, and the license it carries. Projects consume copies of these; the book keeps the originals.</p>
+    <div class="stats">
+      <div class="stat"><b>61</b><span>skills</span></div>
+      <div class="stat"><b>5</b><span>groups</span></div>
+      <div class="stat"><b>10</b><span>upstream repos</span></div>
+      <div class="stat"><b>All OSS</b><span>open-source provenance</span></div>
+    </div>
+    <div class="how">
+      <div>
+        <h4>Use one in a prompt</h4>
+        <p>Mention it by id: <kbd>@hallmark redesign the pricing page</kbd>. The agent loads <code>skills/&lt;id&gt;/SKILL.md</code> when the task matches.</p>
+      </div>
+      <div>
+        <h4>Sync to every project</h4>
+        <p><kbd>node scripts/sync-skills.mjs --apply</kbd> pushes the book's copies into all projects. Without <code>--apply</code> it just checks for drift.</p>
+      </div>
+      <div>
+        <h4>Change it here first</h4>
+        <p>Edit <code>skills/&lt;id&gt;/</code> in the book, register it in <code>skills-lock.json</code>, then sync out. Project copies are never edited by hand.</p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="controls">
+  <div class="wrap">
+    <div class="searchrow">
+      <input id="q" type="search" placeholder="Search 61 skills by name, id, description or source…" aria-label="Search skills">
+    </div>
+    <div class="chips" role="group" aria-label="Filter by group">
+<button class="chip on" data-filter="all">All <span class="n">61</span></button>
+<button class="chip" data-filter="21st &amp; UI">21st &amp; UI <span class="n">9</span></button>
+<button class="chip" data-filter="Design &amp; frontend">Design &amp; frontend <span class="n">6</span></button>
+<button class="chip" data-filter="SEO &amp; growth">SEO &amp; growth <span class="n">43</span></button>
+<button class="chip" data-filter="Engineering">Engineering <span class="n">1</span></button>
+<button class="chip" data-filter="Backdrops">Backdrops <span class="n">2</span></button>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+  <p class="result-count" id="count"></p>
+  <div class="grid" id="grid">
+
+    <article class="card" data-cat="21st &amp; UI" data-search="21st-ai 21st-ai generate and iterate on ui with 21st ai from the terminal via the `21st` cli (`@21st-dev/cli`): sketch a ui from a prompt, preview the variants in the browser, edit any variant in place with a natural-language change, and pull the final code into the project. use whenever the user wants to build / sketch new ui (&quot;sketch a pricing page&quot;, &quot;generate a hero with 21st&quot;, &quot;make me a &lt;x&gt; section&quot;), ite 21st-dev/magic-mcp">
+      <header class="card-top">
+        <h3>21st-ai</h3>
+        <code class="id">21st-ai</code>
+      </header>
+      <p class="desc">Generate and iterate on UI with 21st AI from the terminal via the <code>21st</code> CLI (<code>@21st-dev/cli</code>): sketch a UI from a prompt, preview the variants in the browser, edit any variant in place with a natural-language change, and pull the final code into the project. Use whenever the user wants to BUILD / SKETCH new UI (&quot;sketch a pricing page&quot;, &quot;generate a hero with 21st&quot;, &quot;make me a &lt;X&gt; section&quot;), ITE</p>
+      <footer class="card-bottom">
+        <span class="tag cat-0">21st &amp; UI</span>
+        <span class="meta"><a class="src" href="https://github.com/21st-dev/magic-mcp" target="_blank" rel="noopener">21st-dev/magic-mcp</a><span class="lic">ISC</span><span class="commit">4c9de1c</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="21st &amp; UI" data-search="21st-cli-use 21st-cli-use find one component, theme or template on 21st.dev and fetch its code or install it, through the 21st mcp tools (`search`, `get_component`, `get_theme`) or the `21st` cli (`@21st-dev/cli`). use whenever the user asks to &quot;find a pricing section on 21st&quot;, &quot;get that component's code&quot;, &quot;install our team's button&quot;, &quot;add @user/slug&quot;, &quot;найди компонент на 21st&quot;, &quot;поставь наш компонент&quot;, or wants to scri 21st-dev/magic-mcp">
+      <header class="card-top">
+        <h3>21st-cli-use</h3>
+        <code class="id">21st-cli-use</code>
+      </header>
+      <p class="desc">Find one component, theme or template on 21st.dev and fetch its code or install it, through the 21st MCP tools (<code>search</code>, <code>get_component</code>, <code>get_theme</code>) or the <code>21st</code> CLI (<code>@21st-dev/cli</code>). Use whenever the user asks to &quot;find a pricing section on 21st&quot;, &quot;get that component's code&quot;, &quot;install our team's Button&quot;, &quot;add @user/slug&quot;, &quot;найди компонент на 21st&quot;, &quot;поставь наш компонент&quot;, or wants to scri</p>
+      <footer class="card-bottom">
+        <span class="tag cat-0">21st &amp; UI</span>
+        <span class="meta"><a class="src" href="https://github.com/21st-dev/magic-mcp" target="_blank" rel="noopener">21st-dev/magic-mcp</a><span class="lic">ISC</span><span class="commit">4c9de1c</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="21st &amp; UI" data-search="21st-design-sync 21st-design-sync look at the current project's design (its shadcn / tailwind css variables and color tokens) and publish it to the 21st.dev community as a shareable theme, using `21st publish-theme`. use when the user says &quot;publish my theme&quot;, &quot;share our design as a 21st theme&quot;, &quot;sync my design to 21st&quot;, &quot;turn my globals.css into a theme&quot;, &quot;залей наш дизайн темой&quot;, &quot;опубликуй тему&quot;. this is the 21st equivalent o 21st-dev/magic-mcp">
+      <header class="card-top">
+        <h3>21st-design-sync</h3>
+        <code class="id">21st-design-sync</code>
+      </header>
+      <p class="desc">Look at the current project's design (its shadcn / Tailwind CSS variables and color tokens) and publish it to the 21st.dev community as a shareable theme, using <code>21st publish-theme</code>. Use when the user says &quot;publish my theme&quot;, &quot;share our design as a 21st theme&quot;, &quot;sync my design to 21st&quot;, &quot;turn my globals.css into a theme&quot;, &quot;залей наш дизайн темой&quot;, &quot;опубликуй тему&quot;. This is the 21st equivalent o</p>
+      <footer class="card-bottom">
+        <span class="tag cat-0">21st &amp; UI</span>
+        <span class="meta"><a class="src" href="https://github.com/21st-dev/magic-mcp" target="_blank" rel="noopener">21st-dev/magic-mcp</a><span class="lic">ISC</span><span class="commit">4c9de1c</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="21st &amp; UI" data-search="21st-registry 21st-registry publish your own work to 21st.dev and manage it from the terminal with the `21st` cli (`@21st-dev/cli`): publish a react component to a team library, publish a css theme or a template listing, edit / unpublish / delete your published items, list and reopen existing component work, and read/replace your public profile page (bento board). triggers when the user says &quot;publish/share/upload this to 21st-dev/magic-mcp">
+      <header class="card-top">
+        <h3>21st-registry</h3>
+        <code class="id">21st-registry</code>
+      </header>
+      <p class="desc">Publish your own work to 21st.dev and manage it from the terminal with the <code>21st</code> CLI (<code>@21st-dev/cli</code>): publish a React component to a team library, publish a CSS theme or a template listing, edit / unpublish / delete your published items, list and reopen existing component work, and read/replace your public profile page (bento board). Triggers when the user says &quot;publish/share/upload this to</p>
+      <footer class="card-bottom">
+        <span class="tag cat-0">21st &amp; UI</span>
+        <span class="meta"><a class="src" href="https://github.com/21st-dev/magic-mcp" target="_blank" rel="noopener">21st-dev/magic-mcp</a><span class="lic">ISC</span><span class="commit">4c9de1c</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="21st &amp; UI" data-search="21st-ui-build 21st-ui-build build or substantially change production ui using the current project's design context, existing components, and grounded 21st inspiration. use when implementing a page, section, component, responsive redesign, or visual polish in an existing web project. trigger for requests such as &quot;build this ui&quot;, &quot;implement this screen&quot;, &quot;make this page production-ready&quot;, or &quot;use 21st to create the interface&quot;. 21st-dev/magic-mcp">
+      <header class="card-top">
+        <h3>21st-ui-build</h3>
+        <code class="id">21st-ui-build</code>
+      </header>
+      <p class="desc">Build or substantially change production UI using the current project's design context, existing components, and grounded 21st inspiration. Use when implementing a page, section, component, responsive redesign, or visual polish in an existing web project. Trigger for requests such as &quot;build this UI&quot;, &quot;implement this screen&quot;, &quot;make this page production-ready&quot;, or &quot;use 21st to create the interface&quot;.</p>
+      <footer class="card-bottom">
+        <span class="tag cat-0">21st &amp; UI</span>
+        <span class="meta"><a class="src" href="https://github.com/21st-dev/magic-mcp" target="_blank" rel="noopener">21st-dev/magic-mcp</a><span class="lic">ISC</span><span class="commit">4c9de1c</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="21st &amp; UI" data-search="21st-ui-explore 21st-ui-explore explore and compare multiple meaningfully different ui directions grounded in the current project's design system and 21st inspiration. use when the user wants options, variants, concepts, a redesign direction, visual experimentation, or is unsure how a new interface should look. trigger for requests such as &quot;show me three directions&quot;, &quot;explore alternatives&quot;, &quot;what could this page look like&quot;, or &quot; 21st-dev/magic-mcp">
+      <header class="card-top">
+        <h3>21st-ui-explore</h3>
+        <code class="id">21st-ui-explore</code>
+      </header>
+      <p class="desc">Explore and compare multiple meaningfully different UI directions grounded in the current project's design system and 21st inspiration. Use when the user wants options, variants, concepts, a redesign direction, visual experimentation, or is unsure how a new interface should look. Trigger for requests such as &quot;show me three directions&quot;, &quot;explore alternatives&quot;, &quot;what could this page look like&quot;, or &quot;</p>
+      <footer class="card-bottom">
+        <span class="tag cat-0">21st &amp; UI</span>
+        <span class="meta"><a class="src" href="https://github.com/21st-dev/magic-mcp" target="_blank" rel="noopener">21st-dev/magic-mcp</a><span class="lic">ISC</span><span class="commit">4c9de1c</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="21st &amp; UI" data-search="21st-ui-reference 21st-ui-reference research how real interfaces solve a ui problem on 21st before designing or changing any screen, section or component, then build from what the references agree on and cite them. use at the start of ui work and whenever a visual or layout decision needs evidence instead of taste. trigger for requests such as &quot;find references&quot;, &quot;how do others do this&quot;, &quot;show me examples&quot;, &quot;what does a good pricing 21st-dev/magic-mcp">
+      <header class="card-top">
+        <h3>21st-ui-reference</h3>
+        <code class="id">21st-ui-reference</code>
+      </header>
+      <p class="desc">Research how real interfaces solve a UI problem on 21st before designing or changing any screen, section or component, then build from what the references agree on and cite them. Use at the start of UI work and whenever a visual or layout decision needs evidence instead of taste. Trigger for requests such as &quot;find references&quot;, &quot;how do others do this&quot;, &quot;show me examples&quot;, &quot;what does a good pricing</p>
+      <footer class="card-bottom">
+        <span class="tag cat-0">21st &amp; UI</span>
+        <span class="meta"><a class="src" href="https://github.com/21st-dev/magic-mcp" target="_blank" rel="noopener">21st-dev/magic-mcp</a><span class="lic">ISC</span><span class="commit">4c9de1c</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="21st &amp; UI" data-search="21st-ui-review 21st-ui-review review existing ui against the project's design context, accessibility expectations, responsive behavior, interaction quality, and high-confidence production rules. use for ui audits, design qa, frontend review, accessibility review, consistency checks, or requests to find and safely fix visual defects. trigger for requests such as &quot;review this ui&quot;, &quot;audit this page&quot;, &quot;find design issues&quot;, &quot;check 21st-dev/magic-mcp">
+      <header class="card-top">
+        <h3>21st-ui-review</h3>
+        <code class="id">21st-ui-review</code>
+      </header>
+      <p class="desc">Review existing UI against the project's design context, accessibility expectations, responsive behavior, interaction quality, and high-confidence production rules. Use for UI audits, design QA, frontend review, accessibility review, consistency checks, or requests to find and safely fix visual defects. Trigger for requests such as &quot;review this UI&quot;, &quot;audit this page&quot;, &quot;find design issues&quot;, &quot;check</p>
+      <footer class="card-bottom">
+        <span class="tag cat-0">21st &amp; UI</span>
+        <span class="meta"><a class="src" href="https://github.com/21st-dev/magic-mcp" target="_blank" rel="noopener">21st-dev/magic-mcp</a><span class="lic">ISC</span><span class="commit">4c9de1c</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="21st &amp; UI" data-search="21st-video 21st-video create and edit a product, launch, demo, or social video from the current project with 21st video mcp tools. open the editable project alongside the chat, apply small revision-aware edits, check rendered frames, offer visual variants, and export the result. use when the user asks for a video, says &quot;make a launch video for this repo&quot;, &quot;edit this video&quot;, or points to a selected layer in the 21st 21st-dev/magic-mcp">
+      <header class="card-top">
+        <h3>21st-video</h3>
+        <code class="id">21st-video</code>
+      </header>
+      <p class="desc">Create and edit a product, launch, demo, or social video from the current project with 21st video MCP tools. Open the editable project alongside the chat, apply small revision-aware edits, check rendered frames, offer visual variants, and export the result. Use when the user asks for a video, says &quot;make a launch video for this repo&quot;, &quot;edit this video&quot;, or points to a selected layer in the 21st</p>
+      <footer class="card-bottom">
+        <span class="tag cat-0">21st &amp; UI</span>
+        <span class="meta"><a class="src" href="https://github.com/21st-dev/magic-mcp" target="_blank" rel="noopener">21st-dev/magic-mcp</a><span class="lic">ISC</span><span class="commit">4c9de1c</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="Design &amp; frontend" data-search="apple-design apple-design reviews and improves ios, macos, and cross-platform ui/ux designs using apple's human interface guidelines. evaluates accessibility, typography, color, layout, navigation, components, dark mode, liquid glass, and visual consistency. supports screenshots, figma designs, wireframes, and source code. provides actionable design recommendations. dickwu/apple-design-skill">
+      <header class="card-top">
+        <h3>apple-design</h3>
+        <code class="id">apple-design</code>
+      </header>
+      <p class="desc">Reviews and improves iOS, macOS, and cross-platform UI/UX designs using Apple's Human Interface Guidelines. Evaluates accessibility, typography, color, layout, navigation, components, dark mode, Liquid Glass, and visual consistency. Supports screenshots, Figma designs, wireframes, and source code. Provides actionable design recommendations.</p>
+      <footer class="card-bottom">
+        <span class="tag cat-1">Design &amp; frontend</span>
+        <span class="meta"><a class="src" href="https://github.com/dickwu/apple-design-skill" target="_blank" rel="noopener">dickwu/apple-design-skill</a><span class="lic">MIT</span><span class="commit">f3379ac</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="Design &amp; frontend" data-search="astryx astryx astryx, a design system and ui library, is available on this computer through the astryx command; use it when building or changing ui, choosing components, layout, styling or theming, working with a design system, or in any project that depends on @astryxdesign packages or mentions astryx. meta/astryx">
+      <header class="card-top">
+        <h3>astryx</h3>
+        <code class="id">astryx</code>
+      </header>
+      <p class="desc">Astryx, a design system and UI library, is available on this computer through the astryx command; use it when building or changing UI, choosing components, layout, styling or theming, working with a design system, or in any project that depends on @astryxdesign packages or mentions Astryx.</p>
+      <footer class="card-bottom">
+        <span class="tag cat-1">Design &amp; frontend</span>
+        <span class="meta"><a class="src" href="https://github.com/meta/astryx" target="_blank" rel="noopener">meta/astryx</a><span class="lic">MIT</span><span class="commit">2fc6328</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="Design &amp; frontend" data-search="hairline-adopt hairline-adopt use when someone has an svg (an icon, a logo, an illustration) and wants it as a hairline figure, or runs /hairline-adopt with a file. reads the drawing, rebuilds its object as an isometric line figure on the engine of @lucasmarkes/hairline, and gives it a gesture that answers the pointer. lucasmarkes/hairline">
+      <header class="card-top">
+        <h3>hairline-adopt</h3>
+        <code class="id">hairline-adopt</code>
+      </header>
+      <p class="desc">Use when someone has an SVG (an icon, a logo, an illustration) and wants it as a Hairline figure, or runs /hairline-adopt with a file. Reads the drawing, rebuilds its object as an isometric line figure on the engine of @lucasmarkes/hairline, and gives it a gesture that answers the pointer.</p>
+      <footer class="card-bottom">
+        <span class="tag cat-1">Design &amp; frontend</span>
+        <span class="meta"><a class="src" href="https://github.com/lucasmarkes/hairline" target="_blank" rel="noopener">lucasmarkes/hairline</a><span class="lic">MIT</span><span class="commit">034f4bf</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="Design &amp; frontend" data-search="hairline-create hairline-create use when someone asks for a new hairline figure, or runs /hairline-create with an idea. draws one isometric line figure that answers the pointer, in the style and on the engine of @lucasmarkes/hairline, and hands it over as a single self-contained html file. lucasmarkes/hairline">
+      <header class="card-top">
+        <h3>hairline-create</h3>
+        <code class="id">hairline-create</code>
+      </header>
+      <p class="desc">Use when someone asks for a new Hairline figure, or runs /hairline-create with an idea. Draws one isometric line figure that answers the pointer, in the style and on the engine of @lucasmarkes/hairline, and hands it over as a single self-contained HTML file.</p>
+      <footer class="card-bottom">
+        <span class="tag cat-1">Design &amp; frontend</span>
+        <span class="meta"><a class="src" href="https://github.com/lucasmarkes/hairline" target="_blank" rel="noopener">lucasmarkes/hairline</a><span class="lic">MIT</span><span class="commit">034f4bf</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="Design &amp; frontend" data-search="hallmark hallmark design skill for websites and new pages that look designed, not generated. use when the user asks to build or design something new, or names hallmark. never use it on an existing design unless the user names hallmark, as in `/hallmark redesign &lt;path&gt;`. nutlope/hallmark">
+      <header class="card-top">
+        <h3>hallmark</h3>
+        <code class="id">hallmark</code>
+      </header>
+      <p class="desc">Design skill for websites and new pages that look designed, not generated. Use when the user asks to build or design something new, or names Hallmark. Never use it on an existing design unless the user names Hallmark, as in <code>/hallmark redesign &lt;path&gt;</code>.</p>
+      <footer class="card-bottom">
+        <span class="tag cat-1">Design &amp; frontend</span>
+        <span class="meta"><a class="src" href="https://github.com/Nutlope/hallmark" target="_blank" rel="noopener">Nutlope/hallmark</a><span class="lic">MIT</span><span class="commit">04977e1</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="Design &amp; frontend" data-search="unslop unslop turns vibecoded, ai-looking ui into a designed interface with its own character. finds a direction from the product itself, then fixes spacing, color, icons, copy, type, layout, details, visuals and motion in that order, and can generate a real hero visual with an image tool when one is available. use when the user asks to unslop, polish, clean up or redesign a screen so it stops looking ai-genera heydamir/unslop">
+      <header class="card-top">
+        <h3>unslop</h3>
+        <code class="id">unslop</code>
+      </header>
+      <p class="desc">Turns vibecoded, AI-looking UI into a designed interface with its own character. Finds a direction from the product itself, then fixes spacing, color, icons, copy, type, layout, details, visuals and motion in that order, and can generate a real hero visual with an image tool when one is available. Use when the user asks to unslop, polish, clean up or redesign a screen so it stops looking AI-genera</p>
+      <footer class="card-bottom">
+        <span class="tag cat-1">Design &amp; frontend</span>
+        <span class="meta"><a class="src" href="https://github.com/heydamir/unslop" target="_blank" rel="noopener">heydamir/unslop</a><span class="lic">CC-BY-4.0</span><span class="commit">3e8d27c</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="SEO &amp; growth" data-search="ai-prompt-research ai-prompt-research find the questions people ask about a market, how chatgpt answers them, and which sites get cited in the answers. use when the user asks what people ask ai about their niche, wants prompt ideas, or wants to know where their brand is missing before choosing prompts to track. research only; it never saves tracking or starts answer collection. every-app/open-seo">
+      <header class="card-top">
+        <h3>ai-prompt-research</h3>
+        <code class="id">ai-prompt-research</code>
+      </header>
+      <p class="desc">Find the questions people ask about a market, how ChatGPT answers them, and which sites get cited in the answers. Use when the user asks what people ask AI about their niche, wants prompt ideas, or wants to know where their brand is missing before choosing prompts to track. Research only; it never saves tracking or starts answer collection.</p>
+      <footer class="card-bottom">
+        <span class="tag cat-2">SEO &amp; growth</span>
+        <span class="meta"><a class="src" href="https://github.com/every-app/open-seo" target="_blank" rel="noopener">every-app/open-seo</a><span class="lic">MIT</span><span class="commit">e00d5d6</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="SEO &amp; growth" data-search="ai-visibility-audit ai-visibility-audit audit how a brand shows up in ai answers about its market and deliver a short report on the few changes most likely to get it mentioned or cited, such as a third-party page to get onto, an owned page to improve, or an access problem to fix. use when the user asks for an ai visibility audit, a geo or aeo audit, why ai recommends competitors instead of them, or how to show up in chatgpt, gemini or g every-app/open-seo">
+      <header class="card-top">
+        <h3>ai-visibility-audit</h3>
+        <code class="id">ai-visibility-audit</code>
+      </header>
+      <p class="desc">Audit how a brand shows up in AI answers about its market and deliver a short report on the few changes most likely to get it mentioned or cited, such as a third-party page to get onto, an owned page to improve, or an access problem to fix. Use when the user asks for an AI visibility audit, a GEO or AEO audit, why AI recommends competitors instead of them, or how to show up in ChatGPT, Gemini or G</p>
+      <footer class="card-bottom">
+        <span class="tag cat-2">SEO &amp; growth</span>
+        <span class="meta"><a class="src" href="https://github.com/every-app/open-seo" target="_blank" rel="noopener">every-app/open-seo</a><span class="lic">MIT</span><span class="commit">e00d5d6</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="SEO &amp; growth" data-search="competitive-landscape competitive-landscape map seo market leaders, winning content themes, keyword coverage, backlinks, and strategic gaps. every-app/open-seo">
+      <header class="card-top">
+        <h3>competitive-landscape</h3>
+        <code class="id">competitive-landscape</code>
+      </header>
+      <p class="desc">Map SEO market leaders, winning content themes, keyword coverage, backlinks, and strategic gaps.</p>
+      <footer class="card-bottom">
+        <span class="tag cat-2">SEO &amp; growth</span>
+        <span class="meta"><a class="src" href="https://github.com/every-app/open-seo" target="_blank" rel="noopener">every-app/open-seo</a><span class="lic">MIT</span><span class="commit">e00d5d6</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="SEO &amp; growth" data-search="competitor-analysis competitor-analysis analyze one competitor's organic footprint, ranking keywords, content themes, backlinks, and gaps. every-app/open-seo">
+      <header class="card-top">
+        <h3>competitor-analysis</h3>
+        <code class="id">competitor-analysis</code>
+      </header>
+      <p class="desc">Analyze one competitor's organic footprint, ranking keywords, content themes, backlinks, and gaps.</p>
+      <footer class="card-bottom">
+        <span class="tag cat-2">SEO &amp; growth</span>
+        <span class="meta"><a class="src" href="https://github.com/every-app/open-seo" target="_blank" rel="noopener">every-app/open-seo</a><span class="lic">MIT</span><span class="commit">e00d5d6</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="SEO &amp; growth" data-search="geo-optimizer geo-optimizer audit and fix a website for ai search visibility (generative engine optimization). use when asked to check whether a site or page can be found and cited by chatgpt search, perplexity, claude or google ai overviews, to score it 0-100 with `geo audit`, or to fix robots.txt ai crawler rules, llms.txt, json-ld schema, meta tags and citability of the content before publishing. auriti-labs/geo-optimizer-skill">
+      <header class="card-top">
+        <h3>geo-optimizer</h3>
+        <code class="id">geo-optimizer</code>
+      </header>
+      <p class="desc">Audit and fix a website for AI search visibility (Generative Engine Optimization). Use when asked to check whether a site or page can be found and cited by ChatGPT Search, Perplexity, Claude or Google AI Overviews, to score it 0-100 with <code>geo audit</code>, or to fix robots.txt AI crawler rules, llms.txt, JSON-LD schema, meta tags and citability of the content before publishing.</p>
+      <footer class="card-bottom">
+        <span class="tag cat-2">SEO &amp; growth</span>
+        <span class="meta"><a class="src" href="https://github.com/Auriti-Labs/geo-optimizer-skill" target="_blank" rel="noopener">Auriti-Labs/geo-optimizer-skill</a><span class="lic">MIT</span><span class="commit">8c1d632</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="SEO &amp; growth" data-search="keyword-clustering keyword-clustering cluster keywords by intent and map them to existing or proposed pages. every-app/open-seo">
+      <header class="card-top">
+        <h3>keyword-clustering</h3>
+        <code class="id">keyword-clustering</code>
+      </header>
+      <p class="desc">Cluster keywords by intent and map them to existing or proposed pages.</p>
+      <footer class="card-bottom">
+        <span class="tag cat-2">SEO &amp; growth</span>
+        <span class="meta"><a class="src" href="https://github.com/every-app/open-seo" target="_blank" rel="noopener">every-app/open-seo</a><span class="lic">MIT</span><span class="commit">e00d5d6</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="SEO &amp; growth" data-search="keyword-research keyword-research discover keyword opportunities, evaluate metrics and serps, and save/tag promising terms. every-app/open-seo">
+      <header class="card-top">
+        <h3>keyword-research</h3>
+        <code class="id">keyword-research</code>
+      </header>
+      <p class="desc">Discover keyword opportunities, evaluate metrics and SERPs, and save/tag promising terms.</p>
+      <footer class="card-bottom">
+        <span class="tag cat-2">SEO &amp; growth</span>
+        <span class="meta"><a class="src" href="https://github.com/every-app/open-seo" target="_blank" rel="noopener">every-app/open-seo</a><span class="lic">MIT</span><span class="commit">e00d5d6</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="SEO &amp; growth" data-search="link-prospecting link-prospecting find link prospects, discover contact paths, and draft outreach from serps and backlink signals. every-app/open-seo">
+      <header class="card-top">
+        <h3>link-prospecting</h3>
+        <code class="id">link-prospecting</code>
+      </header>
+      <p class="desc">Find link prospects, discover contact paths, and draft outreach from SERPs and backlink signals.</p>
+      <footer class="card-bottom">
+        <span class="tag cat-2">SEO &amp; growth</span>
+        <span class="meta"><a class="src" href="https://github.com/every-app/open-seo" target="_blank" rel="noopener">every-app/open-seo</a><span class="lic">MIT</span><span class="commit">e00d5d6</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="SEO &amp; growth" data-search="local-seo local-seo audit a google business profile, compare it to local competitors, and map maps visibility around a location. every-app/open-seo">
+      <header class="card-top">
+        <h3>local-seo</h3>
+        <code class="id">local-seo</code>
+      </header>
+      <p class="desc">Audit a Google Business Profile, compare it to local competitors, and map Maps visibility around a location.</p>
+      <footer class="card-bottom">
+        <span class="tag cat-2">SEO &amp; growth</span>
+        <span class="meta"><a class="src" href="https://github.com/every-app/open-seo" target="_blank" rel="noopener">every-app/open-seo</a><span class="lic">MIT</span><span class="commit">e00d5d6</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="SEO &amp; growth" data-search="openseo-seo-audit openseo-seo-audit audit a website, investigate its real search opportunities, and deliver a short data-backed report on the few changes most likely to grow organic traffic that converts. every-app/open-seo">
+      <header class="card-top">
+        <h3>openseo-seo-audit</h3>
+        <code class="id">openseo-seo-audit</code>
+      </header>
+      <p class="desc">Audit a website, investigate its real search opportunities, and deliver a short data-backed report on the few changes most likely to grow organic traffic that converts.</p>
+      <footer class="card-bottom">
+        <span class="tag cat-2">SEO &amp; growth</span>
+        <span class="meta"><a class="src" href="https://github.com/every-app/open-seo" target="_blank" rel="noopener">every-app/open-seo</a><span class="lic">MIT</span><span class="commit">e00d5d6</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="SEO &amp; growth" data-search="seo seo comprehensive seo analysis for any website or business type. full site audits, single-page analysis, technical seo (crawlability, indexability, core web vitals with inp), schema markup, content quality (e-e-a-t), image optimization, sitemap analysis, and geo for ai overviews/chatgpt/perplexity. industry detection for saas, e-commerce, local, publishers, agencies. triggers on: seo, audit, schema, c agricidaniel/claude-seo">
+      <header class="card-top">
+        <h3>seo</h3>
+        <code class="id">seo</code>
+      </header>
+      <p class="desc">Comprehensive SEO analysis for any website or business type. Full site audits, single-page analysis, technical SEO (crawlability, indexability, Core Web Vitals with INP), schema markup, content quality (E-E-A-T), image optimization, sitemap analysis, and GEO for AI Overviews/ChatGPT/Perplexity. Industry detection for SaaS, e-commerce, local, publishers, agencies. Triggers on: SEO, audit, schema, C</p>
+      <footer class="card-bottom">
+        <span class="tag cat-2">SEO &amp; growth</span>
+        <span class="meta"><a class="src" href="https://github.com/AgriciDaniel/claude-seo" target="_blank" rel="noopener">AgriciDaniel/claude-seo</a><span class="lic">MIT</span><span class="commit">b209a09</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="SEO &amp; growth" data-search="seo-agentic seo-agentic audit and fix agent readiness: the lighthouse agentic browsing fraction, accessibility tree for agents, robots.txt and content-signal for ai agents, waf treatment of agent traffic, llms.txt, markdown delivery, ai-catalog.json, /.well-known discovery files, and webmcp tools. use when the user asks whether ai agents can use or browse the site, or about llms.txt or webmcp. exclude ai citability and agricidaniel/claude-seo">
+      <header class="card-top">
+        <h3>seo-agentic</h3>
+        <code class="id">seo-agentic</code>
+      </header>
+      <p class="desc">Audit and fix agent readiness: the Lighthouse Agentic Browsing fraction, accessibility tree for agents, robots.txt and Content-Signal for AI agents, WAF treatment of agent traffic, llms.txt, Markdown delivery, ai-catalog.json, /.well-known discovery files, and WebMCP tools. Use when the user asks whether AI agents can use or browse the site, or about llms.txt or WebMCP. Exclude AI citability and</p>
+      <footer class="card-bottom">
+        <span class="tag cat-2">SEO &amp; growth</span>
+        <span class="meta"><a class="src" href="https://github.com/AgriciDaniel/claude-seo" target="_blank" rel="noopener">AgriciDaniel/claude-seo</a><span class="lic">MIT</span><span class="commit">b209a09</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="SEO &amp; growth" data-search="seo-audit seo-audit run a full-site seo audit and return a scored, prioritized report. use only for site-wide checks; use seo-page for one url or seo-technical for a technical-only review. agricidaniel/claude-seo">
+      <header class="card-top">
+        <h3>seo-audit</h3>
+        <code class="id">seo-audit</code>
+      </header>
+      <p class="desc">Run a full-site SEO audit and return a scored, prioritized report. Use only for site-wide checks; use seo-page for one URL or seo-technical for a technical-only review.</p>
+      <footer class="card-bottom">
+        <span class="tag cat-2">SEO &amp; growth</span>
+        <span class="meta"><a class="src" href="https://github.com/AgriciDaniel/claude-seo" target="_blank" rel="noopener">AgriciDaniel/claude-seo</a><span class="lic">MIT</span><span class="commit">b209a09</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="SEO &amp; growth" data-search="seo-backlinks seo-backlinks analyze a site's backlink profile, anchors, toxic signals, competitors, gaps, and disavow candidates. use only when links or referring domains are the requested focus. agricidaniel/claude-seo">
+      <header class="card-top">
+        <h3>seo-backlinks</h3>
+        <code class="id">seo-backlinks</code>
+      </header>
+      <p class="desc">Analyze a site's backlink profile, anchors, toxic signals, competitors, gaps, and disavow candidates. Use only when links or referring domains are the requested focus.</p>
+      <footer class="card-bottom">
+        <span class="tag cat-2">SEO &amp; growth</span>
+        <span class="meta"><a class="src" href="https://github.com/AgriciDaniel/claude-seo" target="_blank" rel="noopener">AgriciDaniel/claude-seo</a><span class="lic">MIT</span><span class="commit">b209a09</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="SEO &amp; growth" data-search="seo-bing seo-bing bing webmaster tools + indexnow extension. microsoft copilot citations are fed by the bing index; this skill makes bing visibility, link data, and indexnow url submission first-class. agricidaniel/claude-seo">
+      <header class="card-top">
+        <h3>seo-bing</h3>
+        <code class="id">seo-bing</code>
+      </header>
+      <p class="desc">Bing Webmaster Tools + IndexNow extension. Microsoft Copilot citations are fed by the Bing index; this skill makes Bing visibility, link data, and IndexNow URL submission first-class.</p>
+      <footer class="card-bottom">
+        <span class="tag cat-2">SEO &amp; growth</span>
+        <span class="meta"><a class="src" href="https://github.com/AgriciDaniel/claude-seo" target="_blank" rel="noopener">AgriciDaniel/claude-seo</a><span class="lic">MIT</span><span class="commit">b209a09</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="SEO &amp; growth" data-search="seo-cluster seo-cluster cluster keywords by serp overlap and design hub-and-spoke content architecture with internal links. use for planning; `/seo cluster execute` then writes the posts with claude-blog's blog-write skill when it is installed, or content briefs when it is not. agricidaniel/claude-seo">
+      <header class="card-top">
+        <h3>seo-cluster</h3>
+        <code class="id">seo-cluster</code>
+      </header>
+      <p class="desc">Cluster keywords by SERP overlap and design hub-and-spoke content architecture with internal links. Use for planning; <code>/seo cluster execute</code> then writes the posts with claude-blog's blog-write skill when it is installed, or content briefs when it is not.</p>
+      <footer class="card-bottom">
+        <span class="tag cat-2">SEO &amp; growth</span>
+        <span class="meta"><a class="src" href="https://github.com/AgriciDaniel/claude-seo" target="_blank" rel="noopener">AgriciDaniel/claude-seo</a><span class="lic">MIT</span><span class="commit">b209a09</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="SEO &amp; growth" data-search="seo-coach seo-coach enter a friendly openseo coach mode that explains workflows, recommends next steps, and helps users use agents, web search, scraping, and mcp data effectively. every-app/open-seo">
+      <header class="card-top">
+        <h3>seo-coach</h3>
+        <code class="id">seo-coach</code>
+      </header>
+      <p class="desc">Enter a friendly OpenSEO coach mode that explains workflows, recommends next steps, and helps users use agents, web search, scraping, and MCP data effectively.</p>
+      <footer class="card-bottom">
+        <span class="tag cat-2">SEO &amp; growth</span>
+        <span class="meta"><a class="src" href="https://github.com/every-app/open-seo" target="_blank" rel="noopener">every-app/open-seo</a><span class="lic">MIT</span><span class="commit">e00d5d6</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="SEO &amp; growth" data-search="seo-competitor-pages seo-competitor-pages generate seo-optimized competitor comparison and alternatives pages. covers &quot;x vs y&quot; layouts, &quot;alternatives to x&quot; pages, feature matrices, schema markup, and conversion optimization. use when user says &quot;comparison page&quot;, &quot;vs page&quot;, &quot;alternatives page&quot;, &quot;competitor comparison&quot;, &quot;x vs y&quot;, &quot;versus&quot;, &quot;compare competitors&quot;, or &quot;alternative to&quot;. agricidaniel/claude-seo">
+      <header class="card-top">
+        <h3>seo-competitor-pages</h3>
+        <code class="id">seo-competitor-pages</code>
+      </header>
+      <p class="desc">Generate SEO-optimized competitor comparison and alternatives pages. Covers &quot;X vs Y&quot; layouts, &quot;alternatives to X&quot; pages, feature matrices, schema markup, and conversion optimization. Use when user says &quot;comparison page&quot;, &quot;vs page&quot;, &quot;alternatives page&quot;, &quot;competitor comparison&quot;, &quot;X vs Y&quot;, &quot;versus&quot;, &quot;compare competitors&quot;, or &quot;alternative to&quot;.</p>
+      <footer class="card-bottom">
+        <span class="tag cat-2">SEO &amp; growth</span>
+        <span class="meta"><a class="src" href="https://github.com/AgriciDaniel/claude-seo" target="_blank" rel="noopener">AgriciDaniel/claude-seo</a><span class="lic">MIT</span><span class="commit">b209a09</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="SEO &amp; growth" data-search="seo-content seo-content evaluate page content for usefulness, e-e-a-t, readability, thinness, and ai citation readiness, plus last-mile draft cleanup (ai-typical phrasing and invisible unicode watermark characters). use for content-only analysis, not full-page technical checks. agricidaniel/claude-seo">
+      <header class="card-top">
+        <h3>seo-content</h3>
+        <code class="id">seo-content</code>
+      </header>
+      <p class="desc">Evaluate page content for usefulness, E-E-A-T, readability, thinness, and AI citation readiness, plus last-mile draft cleanup (AI-typical phrasing and invisible Unicode watermark characters). Use for content-only analysis, not full-page technical checks.</p>
+      <footer class="card-bottom">
+        <span class="tag cat-2">SEO &amp; growth</span>
+        <span class="meta"><a class="src" href="https://github.com/AgriciDaniel/claude-seo" target="_blank" rel="noopener">AgriciDaniel/claude-seo</a><span class="lic">MIT</span><span class="commit">b209a09</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="SEO &amp; growth" data-search="seo-content-brief seo-content-brief generate competitive seo content briefs with per-section word counts, competitor scoring, keyword placement guidance, and page-type templates. supports both new page briefs and improve-existing-page briefs. use when user says &quot;content brief&quot;, &quot;write a brief&quot;, &quot;content outline&quot;, &quot;blog brief&quot;, &quot;service page brief&quot;, &quot;brief for&quot;, &quot;writing brief&quot;, &quot;content plan&quot;, or &quot;outline for&quot;. agricidaniel/claude-seo">
+      <header class="card-top">
+        <h3>seo-content-brief</h3>
+        <code class="id">seo-content-brief</code>
+      </header>
+      <p class="desc">Generate competitive SEO content briefs with per-section word counts, competitor scoring, keyword placement guidance, and page-type templates. Supports both new page briefs and improve-existing-page briefs. Use when user says &quot;content brief&quot;, &quot;write a brief&quot;, &quot;content outline&quot;, &quot;blog brief&quot;, &quot;service page brief&quot;, &quot;brief for&quot;, &quot;writing brief&quot;, &quot;content plan&quot;, or &quot;outline for&quot;.</p>
+      <footer class="card-bottom">
+        <span class="tag cat-2">SEO &amp; growth</span>
+        <span class="meta"><a class="src" href="https://github.com/AgriciDaniel/claude-seo" target="_blank" rel="noopener">AgriciDaniel/claude-seo</a><span class="lic">MIT</span><span class="commit">b209a09</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="SEO &amp; growth" data-search="seo-dataforseo seo-dataforseo live seo data via dataforseo mcp server: serp analysis, keyword research (volume, difficulty, intent, trends), backlink profiles, on-page analysis, competitor and content analysis, business listings, ai visibility (llm mention tracking), and domain analytics. requires dataforseo extension installed. use when user says &quot;dataforseo&quot;, &quot;live serp&quot;, &quot;keyword volume&quot;, &quot;backlink data&quot;, &quot;ai visibility c agricidaniel/claude-seo">
+      <header class="card-top">
+        <h3>seo-dataforseo</h3>
+        <code class="id">seo-dataforseo</code>
+      </header>
+      <p class="desc">Live SEO data via DataForSEO MCP server: SERP analysis, keyword research (volume, difficulty, intent, trends), backlink profiles, on-page analysis, competitor and content analysis, business listings, AI visibility (LLM mention tracking), and domain analytics. Requires DataForSEO extension installed. Use when user says &quot;dataforseo&quot;, &quot;live SERP&quot;, &quot;keyword volume&quot;, &quot;backlink data&quot;, &quot;AI visibility c</p>
+      <footer class="card-bottom">
+        <span class="tag cat-2">SEO &amp; growth</span>
+        <span class="meta"><a class="src" href="https://github.com/AgriciDaniel/claude-seo" target="_blank" rel="noopener">AgriciDaniel/claude-seo</a><span class="lic">MIT</span><span class="commit">b209a09</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="SEO &amp; growth" data-search="seo-drift seo-drift seo drift monitoring: capture baselines of seo-critical elements, detect changes, and track regressions over time. git for seo: baseline, diff, and track changes to your on-page seo. use when user says &quot;seo drift&quot;, &quot;baseline&quot;, &quot;track changes&quot;, &quot;did anything break&quot;, &quot;seo regression&quot;, &quot;compare seo&quot;, &quot;before and after&quot;, &quot;monitor seo changes&quot;, or &quot;deployment check&quot;. agricidaniel/claude-seo">
+      <header class="card-top">
+        <h3>seo-drift</h3>
+        <code class="id">seo-drift</code>
+      </header>
+      <p class="desc">SEO drift monitoring: capture baselines of SEO-critical elements, detect changes, and track regressions over time. Git for SEO: baseline, diff, and track changes to your on-page SEO. Use when user says &quot;SEO drift&quot;, &quot;baseline&quot;, &quot;track changes&quot;, &quot;did anything break&quot;, &quot;SEO regression&quot;, &quot;compare SEO&quot;, &quot;before and after&quot;, &quot;monitor SEO changes&quot;, or &quot;deployment check&quot;.</p>
+      <footer class="card-bottom">
+        <span class="tag cat-2">SEO &amp; growth</span>
+        <span class="meta"><a class="src" href="https://github.com/AgriciDaniel/claude-seo" target="_blank" rel="noopener">AgriciDaniel/claude-seo</a><span class="lic">MIT</span><span class="commit">b209a09</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="SEO &amp; growth" data-search="seo-ecommerce seo-ecommerce analyze ecommerce seo across product pages, product schema, shopping visibility, marketplace signals, and keyword gaps. use only for stores, catalogs, or product listings. agricidaniel/claude-seo">
+      <header class="card-top">
+        <h3>seo-ecommerce</h3>
+        <code class="id">seo-ecommerce</code>
+      </header>
+      <p class="desc">Analyze ecommerce SEO across product pages, product schema, Shopping visibility, marketplace signals, and keyword gaps. Use only for stores, catalogs, or product listings.</p>
+      <footer class="card-bottom">
+        <span class="tag cat-2">SEO &amp; growth</span>
+        <span class="meta"><a class="src" href="https://github.com/AgriciDaniel/claude-seo" target="_blank" rel="noopener">AgriciDaniel/claude-seo</a><span class="lic">MIT</span><span class="commit">b209a09</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="SEO &amp; growth" data-search="seo-flow seo-flow flow framework integration: evidence-led seo using the find → leverage → optimize → win loop. surfaces stage-specific ai prompts from the flow knowledge base (41 prompts, cc by 4.0). use when user says &quot;flow&quot;, &quot;flow framework&quot;, &quot;seo flow&quot;, &quot;evidence-led seo&quot;, &quot;find leverage optimize win&quot;, or wants stage-specific seo prompts. agricidaniel/claude-seo">
+      <header class="card-top">
+        <h3>seo-flow</h3>
+        <code class="id">seo-flow</code>
+      </header>
+      <p class="desc">FLOW framework integration: evidence-led SEO using the Find → Leverage → Optimize → Win loop. Surfaces stage-specific AI prompts from the FLOW knowledge base (41 prompts, CC BY 4.0). Use when user says &quot;FLOW&quot;, &quot;FLOW framework&quot;, &quot;seo flow&quot;, &quot;evidence-led SEO&quot;, &quot;find leverage optimize win&quot;, or wants stage-specific SEO prompts.</p>
+      <footer class="card-bottom">
+        <span class="tag cat-2">SEO &amp; growth</span>
+        <span class="meta"><a class="src" href="https://github.com/AgriciDaniel/claude-seo" target="_blank" rel="noopener">AgriciDaniel/claude-seo</a><span class="lic">MIT</span><span class="commit">b209a09</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="SEO &amp; growth" data-search="seo-geo seo-geo audit and improve content for ai overviews and answer engines, including citability, entity clarity, crawler access, brand signals, and passage structure. use when the user asks about ai overviews, ai mode, chatgpt, perplexity or gemini citations, geo, or ai search visibility. agricidaniel/claude-seo">
+      <header class="card-top">
+        <h3>seo-geo</h3>
+        <code class="id">seo-geo</code>
+      </header>
+      <p class="desc">Audit and improve content for AI Overviews and answer engines, including citability, entity clarity, crawler access, brand signals, and passage structure. Use when the user asks about AI Overviews, AI Mode, ChatGPT, Perplexity or Gemini citations, GEO, or AI search visibility.</p>
+      <footer class="card-bottom">
+        <span class="tag cat-2">SEO &amp; growth</span>
+        <span class="meta"><a class="src" href="https://github.com/AgriciDaniel/claude-seo" target="_blank" rel="noopener">AgriciDaniel/claude-seo</a><span class="lic">MIT</span><span class="commit">b209a09</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="SEO &amp; growth" data-search="seo-google seo-google google seo apis: search console (search analytics, url inspection, sitemaps), pagespeed insights v5, crux field data with 25-week history, indexing api v3, and ga4 organic traffic. provides real google field data for core web vitals, indexation status, search performance, and organic traffic trends. use when user says &quot;search console&quot;, &quot;gsc&quot;, &quot;pagespeed&quot;, &quot;crux&quot;, &quot;field data&quot;, &quot;indexing api&quot;, &quot;g agricidaniel/claude-seo">
+      <header class="card-top">
+        <h3>seo-google</h3>
+        <code class="id">seo-google</code>
+      </header>
+      <p class="desc">Google SEO APIs: Search Console (Search Analytics, URL Inspection, Sitemaps), PageSpeed Insights v5, CrUX field data with 25-week history, Indexing API v3, and GA4 organic traffic. Provides real Google field data for Core Web Vitals, indexation status, search performance, and organic traffic trends. Use when user says &quot;search console&quot;, &quot;GSC&quot;, &quot;PageSpeed&quot;, &quot;CrUX&quot;, &quot;field data&quot;, &quot;indexing API&quot;, &quot;G</p>
+      <footer class="card-bottom">
+        <span class="tag cat-2">SEO &amp; growth</span>
+        <span class="meta"><a class="src" href="https://github.com/AgriciDaniel/claude-seo" target="_blank" rel="noopener">AgriciDaniel/claude-seo</a><span class="lic">MIT</span><span class="commit">b209a09</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="SEO &amp; growth" data-search="seo-hreflang seo-hreflang hreflang and international seo audit, validation, and generation. detects common mistakes, validates language/region codes, and generates correct hreflang implementations. use when user says &quot;hreflang&quot;, &quot;i18n seo&quot;, &quot;international seo&quot;, &quot;multi-language&quot;, &quot;multi-region&quot;, or &quot;language tags&quot;. agricidaniel/claude-seo">
+      <header class="card-top">
+        <h3>seo-hreflang</h3>
+        <code class="id">seo-hreflang</code>
+      </header>
+      <p class="desc">Hreflang and international SEO audit, validation, and generation. Detects common mistakes, validates language/region codes, and generates correct hreflang implementations. Use when user says &quot;hreflang&quot;, &quot;i18n SEO&quot;, &quot;international SEO&quot;, &quot;multi-language&quot;, &quot;multi-region&quot;, or &quot;language tags&quot;.</p>
+      <footer class="card-bottom">
+        <span class="tag cat-2">SEO &amp; growth</span>
+        <span class="meta"><a class="src" href="https://github.com/AgriciDaniel/claude-seo" target="_blank" rel="noopener">AgriciDaniel/claude-seo</a><span class="lic">MIT</span><span class="commit">b209a09</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="SEO &amp; growth" data-search="seo-image-gen seo-image-gen ai image generation for seo assets: og/social preview images, blog hero images, schema images, product photography, infographics. powered by gemini via nanobanana-mcp. requires banana extension installed. use when the user wants an seo asset and says \&quot;og image\&quot;, \&quot;social preview\&quot;, \&quot;hero image\&quot;, \&quot;blog image\&quot;, \&quot;product photo\&quot;, \&quot;infographic\&quot;, \&quot;seo image\&quot;, \&quot;image-gen\&quot;, \&quot;favicon\&quot;, \&quot;sc agricidaniel/claude-seo">
+      <header class="card-top">
+        <h3>seo-image-gen</h3>
+        <code class="id">seo-image-gen</code>
+      </header>
+      <p class="desc">AI image generation for SEO assets: OG/social preview images, blog hero images, schema images, product photography, infographics. Powered by Gemini via nanobanana-mcp. Requires banana extension installed. Use when the user wants an SEO asset and says \&quot;OG image\&quot;, \&quot;social preview\&quot;, \&quot;hero image\&quot;, \&quot;blog image\&quot;, \&quot;product photo\&quot;, \&quot;infographic\&quot;, \&quot;seo image\&quot;, \&quot;image-gen\&quot;, \&quot;favicon\&quot;, \&quot;sc</p>
+      <footer class="card-bottom">
+        <span class="tag cat-2">SEO &amp; growth</span>
+        <span class="meta"><a class="src" href="https://github.com/AgriciDaniel/claude-seo" target="_blank" rel="noopener">AgriciDaniel/claude-seo</a><span class="lic">MIT</span><span class="commit">b209a09</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="SEO &amp; growth" data-search="seo-images seo-images image optimization analysis for seo and performance. checks alt text, file sizes, formats, responsive images, lazy loading, cls prevention, image serp rankings (via dataforseo), and image file optimization (webp/avif conversion, iptc/xmp metadata injection). use when user says &quot;image optimization&quot;, &quot;alt text&quot;, &quot;image seo&quot;, &quot;image size&quot;, &quot;image audit&quot;, &quot;optimize images&quot;, &quot;image metadata&quot;, &quot;image agricidaniel/claude-seo">
+      <header class="card-top">
+        <h3>seo-images</h3>
+        <code class="id">seo-images</code>
+      </header>
+      <p class="desc">Image optimization analysis for SEO and performance. Checks alt text, file sizes, formats, responsive images, lazy loading, CLS prevention, image SERP rankings (via DataForSEO), and image file optimization (WebP/AVIF conversion, IPTC/XMP metadata injection). Use when user says &quot;image optimization&quot;, &quot;alt text&quot;, &quot;image SEO&quot;, &quot;image size&quot;, &quot;image audit&quot;, &quot;optimize images&quot;, &quot;image metadata&quot;, &quot;image</p>
+      <footer class="card-bottom">
+        <span class="tag cat-2">SEO &amp; growth</span>
+        <span class="meta"><a class="src" href="https://github.com/AgriciDaniel/claude-seo" target="_blank" rel="noopener">AgriciDaniel/claude-seo</a><span class="lic">MIT</span><span class="commit">b209a09</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="SEO &amp; growth" data-search="seo-local seo-local audit local seo, including google business profile, nap consistency, citations, reviews, local schema, location pages, and multi-location structure. use when the user asks about local seo, a local business, the map pack, or a gbp profile; use seo-maps for geo-grid rank tracking. agricidaniel/claude-seo">
+      <header class="card-top">
+        <h3>seo-local</h3>
+        <code class="id">seo-local</code>
+      </header>
+      <p class="desc">Audit local SEO, including Google Business Profile, NAP consistency, citations, reviews, local schema, location pages, and multi-location structure. Use when the user asks about local SEO, a local business, the map pack, or a GBP profile; use seo-maps for geo-grid rank tracking.</p>
+      <footer class="card-bottom">
+        <span class="tag cat-2">SEO &amp; growth</span>
+        <span class="meta"><a class="src" href="https://github.com/AgriciDaniel/claude-seo" target="_blank" rel="noopener">AgriciDaniel/claude-seo</a><span class="lic">MIT</span><span class="commit">b209a09</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="SEO &amp; growth" data-search="seo-maps seo-maps maps intelligence for local seo: geo-grid rank tracking, gbp profile auditing via api, review intelligence across google/tripadvisor/trustpilot, cross-platform nap verification, competitor radius mapping, and localbusiness schema generation. three tiers: free (overpass + geoapify), dataforseo, and dataforseo + google. use when user says &quot;maps&quot;, &quot;geo-grid&quot;, &quot;rank tracking&quot;, &quot;gbp audit&quot;, &quot;review v agricidaniel/claude-seo">
+      <header class="card-top">
+        <h3>seo-maps</h3>
+        <code class="id">seo-maps</code>
+      </header>
+      <p class="desc">Maps intelligence for local SEO: geo-grid rank tracking, GBP profile auditing via API, review intelligence across Google/Tripadvisor/Trustpilot, cross-platform NAP verification, competitor radius mapping, and LocalBusiness schema generation. Three tiers: free (Overpass + Geoapify), DataForSEO, and DataForSEO + Google. Use when user says &quot;maps&quot;, &quot;geo-grid&quot;, &quot;rank tracking&quot;, &quot;GBP audit&quot;, &quot;review v</p>
+      <footer class="card-bottom">
+        <span class="tag cat-2">SEO &amp; growth</span>
+        <span class="meta"><a class="src" href="https://github.com/AgriciDaniel/claude-seo" target="_blank" rel="noopener">AgriciDaniel/claude-seo</a><span class="lic">MIT</span><span class="commit">b209a09</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="SEO &amp; growth" data-search="seo-page seo-page analyze one supplied url across on-page, content, technical metadata, schema, images, and performance. use only for a single-page review. agricidaniel/claude-seo">
+      <header class="card-top">
+        <h3>seo-page</h3>
+        <code class="id">seo-page</code>
+      </header>
+      <p class="desc">Analyze one supplied URL across on-page, content, technical metadata, schema, images, and performance. Use only for a single-page review.</p>
+      <footer class="card-bottom">
+        <span class="tag cat-2">SEO &amp; growth</span>
+        <span class="meta"><a class="src" href="https://github.com/AgriciDaniel/claude-seo" target="_blank" rel="noopener">AgriciDaniel/claude-seo</a><span class="lic">MIT</span><span class="commit">b209a09</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="SEO &amp; growth" data-search="seo-plan seo-plan strategic seo planning for new or existing websites. industry-specific templates, competitive analysis, content strategy, and implementation roadmap. use when user says &quot;seo plan&quot;, &quot;seo strategy&quot;, &quot;seo planning&quot;, &quot;content strategy&quot;, &quot;keyword strategy&quot;, &quot;content calendar&quot;, &quot;site architecture&quot;, or &quot;seo roadmap&quot;. agricidaniel/claude-seo">
+      <header class="card-top">
+        <h3>seo-plan</h3>
+        <code class="id">seo-plan</code>
+      </header>
+      <p class="desc">Strategic SEO planning for new or existing websites. Industry-specific templates, competitive analysis, content strategy, and implementation roadmap. Use when user says &quot;SEO plan&quot;, &quot;SEO strategy&quot;, &quot;SEO planning&quot;, &quot;content strategy&quot;, &quot;keyword strategy&quot;, &quot;content calendar&quot;, &quot;site architecture&quot;, or &quot;SEO roadmap&quot;.</p>
+      <footer class="card-bottom">
+        <span class="tag cat-2">SEO &amp; growth</span>
+        <span class="meta"><a class="src" href="https://github.com/AgriciDaniel/claude-seo" target="_blank" rel="noopener">AgriciDaniel/claude-seo</a><span class="lic">MIT</span><span class="commit">b209a09</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="SEO &amp; growth" data-search="seo-posthog seo-posthog posthog mcp extension. posthog analytics as a ga4 alternative or complement. organic traffic, landing pages, device / country breakdowns, referrers, via the posthog mcp server. triggers on &quot;posthog&quot;, &quot;posthog analytics&quot;, &quot;ga4 alternative&quot;, &quot;product analytics seo&quot;. agricidaniel/claude-seo">
+      <header class="card-top">
+        <h3>seo-posthog</h3>
+        <code class="id">seo-posthog</code>
+      </header>
+      <p class="desc">PostHog MCP extension. PostHog analytics as a GA4 alternative or complement. Organic traffic, landing pages, device / country breakdowns, referrers, via the PostHog MCP server. Triggers on &quot;PostHog&quot;, &quot;posthog analytics&quot;, &quot;GA4 alternative&quot;, &quot;product analytics SEO&quot;.</p>
+      <footer class="card-bottom">
+        <span class="tag cat-2">SEO &amp; growth</span>
+        <span class="meta"><a class="src" href="https://github.com/AgriciDaniel/claude-seo" target="_blank" rel="noopener">AgriciDaniel/claude-seo</a><span class="lic">MIT</span><span class="commit">b209a09</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="SEO &amp; growth" data-search="seo-programmatic seo-programmatic programmatic seo planning and analysis for pages generated at scale from data sources. covers template engines, url patterns, internal linking automation, thin content safeguards, and index bloat prevention. use when user says &quot;programmatic seo&quot;, &quot;pages at scale&quot;, &quot;dynamic pages&quot;, &quot;template pages&quot;, &quot;generated pages&quot;, or &quot;data-driven seo&quot;. agricidaniel/claude-seo">
+      <header class="card-top">
+        <h3>seo-programmatic</h3>
+        <code class="id">seo-programmatic</code>
+      </header>
+      <p class="desc">Programmatic SEO planning and analysis for pages generated at scale from data sources. Covers template engines, URL patterns, internal linking automation, thin content safeguards, and index bloat prevention. Use when user says &quot;programmatic SEO&quot;, &quot;pages at scale&quot;, &quot;dynamic pages&quot;, &quot;template pages&quot;, &quot;generated pages&quot;, or &quot;data-driven SEO&quot;.</p>
+      <footer class="card-bottom">
+        <span class="tag cat-2">SEO &amp; growth</span>
+        <span class="meta"><a class="src" href="https://github.com/AgriciDaniel/claude-seo" target="_blank" rel="noopener">AgriciDaniel/claude-seo</a><span class="lic">MIT</span><span class="commit">b209a09</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="SEO &amp; growth" data-search="seo-project-setup seo-project-setup populate a project's shared openseo context — site scope, goals, positioning, competitors, key pages, and preferences — plus mcp checks and search console intake. every-app/open-seo">
+      <header class="card-top">
+        <h3>seo-project-setup</h3>
+        <code class="id">seo-project-setup</code>
+      </header>
+      <p class="desc">Populate a project's shared OpenSEO context — site scope, goals, positioning, competitors, key pages, and preferences — plus MCP checks and Search Console intake.</p>
+      <footer class="card-bottom">
+        <span class="tag cat-2">SEO &amp; growth</span>
+        <span class="meta"><a class="src" href="https://github.com/every-app/open-seo" target="_blank" rel="noopener">every-app/open-seo</a><span class="lic">MIT</span><span class="commit">e00d5d6</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="SEO &amp; growth" data-search="seo-report seo-report write and save an openseo report as one self-contained html page. use when a skill has finished its research, and whenever the user asks for a report, check-in, or summary, or names a report template. every-app/open-seo">
+      <header class="card-top">
+        <h3>seo-report</h3>
+        <code class="id">seo-report</code>
+      </header>
+      <p class="desc">Write and save an OpenSEO report as one self-contained HTML page. Use when a skill has finished its research, and whenever the user asks for a report, check-in, or summary, or names a report template.</p>
+      <footer class="card-bottom">
+        <span class="tag cat-2">SEO &amp; growth</span>
+        <span class="meta"><a class="src" href="https://github.com/every-app/open-seo" target="_blank" rel="noopener">every-app/open-seo</a><span class="lic">MIT</span><span class="commit">e00d5d6</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="SEO &amp; growth" data-search="seo-schema seo-schema detect, validate, or generate schema.org json-ld for a supplied page or entity. use only when structured data or rich-result markup is requested. agricidaniel/claude-seo">
+      <header class="card-top">
+        <h3>seo-schema</h3>
+        <code class="id">seo-schema</code>
+      </header>
+      <p class="desc">Detect, validate, or generate Schema.org JSON-LD for a supplied page or entity. Use only when structured data or rich-result markup is requested.</p>
+      <footer class="card-bottom">
+        <span class="tag cat-2">SEO &amp; growth</span>
+        <span class="meta"><a class="src" href="https://github.com/AgriciDaniel/claude-seo" target="_blank" rel="noopener">AgriciDaniel/claude-seo</a><span class="lic">MIT</span><span class="commit">b209a09</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="SEO &amp; growth" data-search="seo-shopify seo-shopify uncapped, sitemap-complete crawl of a shopify storefront using the merchant's crawler access signature from a project-local .shopify-env, feeding the standard seo-audit pipeline. use when the user says 'shopify audit', 'crawl the whole store', 'crawler access', 'signature-agent', 'web-bot-auth', 'rate limited while crawling', or audits a host listed in .shopify-env. agricidaniel/claude-seo">
+      <header class="card-top">
+        <h3>seo-shopify</h3>
+        <code class="id">seo-shopify</code>
+      </header>
+      <p class="desc">Uncapped, sitemap-complete crawl of a Shopify storefront using the merchant's Crawler Access signature from a project-local .shopify-env, feeding the standard seo-audit pipeline. Use when the user says 'Shopify audit', 'crawl the whole store', 'Crawler access', 'signature-agent', 'web-bot-auth', 'rate limited while crawling', or audits a host listed in .shopify-env.</p>
+      <footer class="card-bottom">
+        <span class="tag cat-2">SEO &amp; growth</span>
+        <span class="meta"><a class="src" href="https://github.com/AgriciDaniel/claude-seo" target="_blank" rel="noopener">AgriciDaniel/claude-seo</a><span class="lic">MIT</span><span class="commit">b209a09</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="SEO &amp; growth" data-search="seo-sitemap seo-sitemap analyze existing xml sitemaps or generate new ones with industry templates. validates format, urls, and structure. use when user says &quot;sitemap&quot;, &quot;generate sitemap&quot;, &quot;sitemap issues&quot;, or &quot;xml sitemap&quot;. agricidaniel/claude-seo">
+      <header class="card-top">
+        <h3>seo-sitemap</h3>
+        <code class="id">seo-sitemap</code>
+      </header>
+      <p class="desc">Analyze existing XML sitemaps or generate new ones with industry templates. Validates format, URLs, and structure. Use when user says &quot;sitemap&quot;, &quot;generate sitemap&quot;, &quot;sitemap issues&quot;, or &quot;XML sitemap&quot;.</p>
+      <footer class="card-bottom">
+        <span class="tag cat-2">SEO &amp; growth</span>
+        <span class="meta"><a class="src" href="https://github.com/AgriciDaniel/claude-seo" target="_blank" rel="noopener">AgriciDaniel/claude-seo</a><span class="lic">MIT</span><span class="commit">b209a09</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="SEO &amp; growth" data-search="seo-sxo seo-sxo diagnose search-experience and intent mismatches using serp page types, user stories, and persona scoring. use when ranking problems appear intent- or layout-driven. agricidaniel/claude-seo">
+      <header class="card-top">
+        <h3>seo-sxo</h3>
+        <code class="id">seo-sxo</code>
+      </header>
+      <p class="desc">Diagnose search-experience and intent mismatches using SERP page types, user stories, and persona scoring. Use when ranking problems appear intent- or layout-driven.</p>
+      <footer class="card-bottom">
+        <span class="tag cat-2">SEO &amp; growth</span>
+        <span class="meta"><a class="src" href="https://github.com/AgriciDaniel/claude-seo" target="_blank" rel="noopener">AgriciDaniel/claude-seo</a><span class="lic">MIT</span><span class="commit">b209a09</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="SEO &amp; growth" data-search="seo-technical seo-technical audit technical seo across crawlability, indexability, security, urls, mobile, core web vitals, rendering, structured data, and indexnow. use when the user asks for a technical seo audit or about crawling, indexing, rendering, or site speed. exclude content strategy and backlinks. agricidaniel/claude-seo">
+      <header class="card-top">
+        <h3>seo-technical</h3>
+        <code class="id">seo-technical</code>
+      </header>
+      <p class="desc">Audit technical SEO across crawlability, indexability, security, URLs, mobile, Core Web Vitals, rendering, structured data, and IndexNow. Use when the user asks for a technical SEO audit or about crawling, indexing, rendering, or site speed. Exclude content strategy and backlinks.</p>
+      <footer class="card-bottom">
+        <span class="tag cat-2">SEO &amp; growth</span>
+        <span class="meta"><a class="src" href="https://github.com/AgriciDaniel/claude-seo" target="_blank" rel="noopener">AgriciDaniel/claude-seo</a><span class="lic">MIT</span><span class="commit">b209a09</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="SEO &amp; growth" data-search="setup-openseo setup-openseo set up openseo in the current ai agent. use when a user pastes the openseo installation prompt or asks to connect its plugin, mcp, and skills. every-app/open-seo">
+      <header class="card-top">
+        <h3>setup-openseo</h3>
+        <code class="id">setup-openseo</code>
+      </header>
+      <p class="desc">Set up OpenSEO in the current AI agent. Use when a user pastes the OpenSEO installation prompt or asks to connect its plugin, MCP, and skills.</p>
+      <footer class="card-bottom">
+        <span class="tag cat-2">SEO &amp; growth</span>
+        <span class="meta"><a class="src" href="https://github.com/every-app/open-seo" target="_blank" rel="noopener">every-app/open-seo</a><span class="lic">MIT</span><span class="commit">e00d5d6</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="Engineering" data-search="gravitas gravitas use for software implementation, debugging, refactoring, review, migration, and other repository-changing engineering work where correctness must be verified. enforces scoped reconnaissance, adaptive planning, evidence-backed verification, requirement tracking, failure recovery, and budget-aware delegation. model-agnostic reliability runtime for coding agents -- measured, not claimed. udaysharmadev/gravitas">
+      <header class="card-top">
+        <h3>gravitas</h3>
+        <code class="id">gravitas</code>
+      </header>
+      <p class="desc">Use for software implementation, debugging, refactoring, review, migration, and other repository-changing engineering work where correctness must be verified. Enforces scoped reconnaissance, adaptive planning, evidence-backed verification, requirement tracking, failure recovery, and budget-aware delegation. Model-agnostic reliability runtime for coding agents -- measured, not claimed.</p>
+      <footer class="card-bottom">
+        <span class="tag cat-3">Engineering</span>
+        <span class="meta"><a class="src" href="https://github.com/udaysharmadev/Gravitas" target="_blank" rel="noopener">udaysharmadev/Gravitas</a><span class="lic">MIT</span><span class="commit">8fb3947</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="Backdrops" data-search="light-tunnel lighttunnel backdrop reuse react bits' lighttunnel (swirling fibre-optic tunnel with comet pulses, cursor steering and click surge) as a site backdrop or framed intro stage. use when a project wants the lighttunnel light effect, its props/colors, the react bits install command `npx shadcn@latest add @react-bits/lighttunnel-js-css`, or wallora's vanilla webgl2 port and glass-stage clip reveal. for the older red/wine pr manavportfolio/rull-book">
+      <header class="card-top">
+        <h3>LightTunnel backdrop</h3>
+        <code class="id">light-tunnel</code>
+      </header>
+      <p class="desc">Reuse React Bits' LightTunnel (swirling fibre-optic tunnel with comet pulses, cursor steering and click surge) as a site backdrop or framed intro stage. Use when a project wants the LightTunnel light effect, its props/colors, the React Bits install command <code>npx shadcn@latest add @react-bits/LightTunnel-JS-CSS</code>, or Wallora's vanilla WebGL2 port and glass-stage clip reveal. For the older red/wine Pr</p>
+      <footer class="card-bottom">
+        <span class="tag cat-4">Backdrops</span>
+        <span class="meta"><span class="src">Local · this book · built on React Bits (MIT)</span><span class="lic">Book-owned</span></span>
+      </footer>
+    </article>
+
+    <article class="card" data-cat="Backdrops" data-search="prism prism backdrop reuse wallora's archived prism webgl2 backdrop (vanilla port of react bits prism) as a full-page animated background or framed intro stage. use when a project needs the red/wine prism light, its glass-stage clip reveal, fallback gradient, pointer tilt, or reduced-motion behavior. manavportfolio/rull-book">
+      <header class="card-top">
+        <h3>Prism backdrop</h3>
+        <code class="id">prism</code>
+      </header>
+      <p class="desc">Reuse Wallora's archived Prism WebGL2 backdrop (vanilla port of React Bits Prism) as a full-page animated background or framed intro stage. Use when a project needs the red/wine Prism light, its glass-stage clip reveal, fallback gradient, pointer tilt, or reduced-motion behavior.</p>
+      <footer class="card-bottom">
+        <span class="tag cat-4">Backdrops</span>
+        <span class="meta"><span class="src">Local · this book · built on React Bits (MIT)</span><span class="lic">Book-owned</span></span>
+      </footer>
+    </article>
+  </div>
+  <p class="empty" id="empty">No skill matches that search.</p>
+</main>
+
+<footer class="page">
+  <div class="wrap" style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;width:100%">
+    <span>Generated from <code>skills-lock.json</code> and each <code>SKILL.md</code> · 2026-12-18</span>
+    <span>© Manav Tyagi · <a href="https://manavportfolio.in">manavportfolio.in</a> · <a href="https://github.com/Manav9495/Manav-Design-Rull-Book">Manav-Design-Rull-Book</a></span>
+  </div>
+</footer>
+
+<script>
+  const q = document.getElementById('q');
+  const chips = [...document.querySelectorAll('.chip')];
+  const cards = [...document.querySelectorAll('.card')];
+  const count = document.getElementById('count');
+  const empty = document.getElementById('empty');
+  let filter = 'all';
+
+  function render() {
+    const term = q.value.trim().toLowerCase();
+    let shown = 0;
+    for (const card of cards) {
+      const okCat = filter === 'all' || card.dataset.cat === filter;
+      const okTerm = !term || card.dataset.search.includes(term);
+      const show = okCat && okTerm;
+      card.style.display = show ? '' : 'none';
+      if (show) shown++;
+    }
+    count.textContent = shown === cards.length ? cards.length + ' skills' : shown + ' of ' + cards.length + ' skills';
+    empty.style.display = shown ? 'none' : 'block';
+  }
+
+  q.addEventListener('input', render);
+  for (const chip of chips) {
+    chip.addEventListener('click', () => {
+      chips.forEach((c) => c.classList.toggle('on', c === chip));
+      filter = chip.dataset.filter;
+      render();
+    });
+  }
+  render();
+</script>
+</body>
+</html>

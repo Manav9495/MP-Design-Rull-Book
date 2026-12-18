@@ -16,6 +16,7 @@ Start with [`FULL-BOOK.md`](FULL-BOOK.md).
 |---|---|
 | [`FULL-BOOK.md`](FULL-BOOK.md) | The main book (~5.1k lines): project overview, technology + architecture, identity + contact, design system, skills, project rules, page inventory, complete page contents, documentation inventory, SEO/AI discovery, assets + wiring, verification findings and the update workflow |
 | [`SKILL-INDEX.md`](SKILL-INDEX.md) | Index of every registered skill (61) with its description and files |
+| [`SKILLS.html`](SKILLS.html) | Browsable skill catalogue: every skill with its description, source repo and license, with search and group filters |
 | [`CONTENT-INDEX.md`](CONTENT-INDEX.md) | Index of all site content and markdown sources |
 | [`PROJECT-INVENTORY.md`](PROJECT-INVENTORY.md) | Full file inventory of the source project with sizes and counts |
 | [`PROJECTS-REGISTRY.md`](PROJECTS-REGISTRY.md) | Every project under `Projects/`, the skills it carries, and how skills flow from this book |
@@ -55,6 +56,7 @@ See [`UPDATE-GUIDE.md`](UPDATE-GUIDE.md) for the full workflow and [`UPDATES.md`
 Manav-Design-Rull-Book/
 ├── FULL-BOOK.md              # The book itself
 ├── SKILL-INDEX.md            # Skills chapter
+├── SKILLS.html               # Browsable skill catalogue (search + filters)
 ├── CONTENT-INDEX.md          # Content chapter
 ├── PROJECT-INVENTORY.md      # File inventory
 ├── PROJECTS-REGISTRY.md      # Every project + its skills + the sync flow
