@@ -1,0 +1,8 @@
+{
+  "$schema": "https://wrangler.dev/config.json",
+  "name": "manav-design-rull-book",
+  "compatibility_date": "2026-12-18",
+  "assets": {
+    "directory": "./"
+  }
+}
