@@ -15,7 +15,7 @@ copies, never originals.
 
 ```
                  ┌────────────────────────────────────────────┐
-   new skill ──► │  Manav-Design-Rull-Book/skills/       │ ◄── --import
+   new skill ──► │  Manav-Design-Rull-Book/skills/            │ ◄── --import
                  │  (canonical registry, skills-lock.json)    │
                  └───────────────────┬────────────────────────┘
                                      │  scripts/sync-skills.mjs --apply
@@ -33,7 +33,7 @@ copies, never originals.
 
 | Project | What it is | Skills | Skill locations | Latest recorded commit |
 | --- | --- | ---: | --- | --- |
-| **Manav-Design-Rull-Book** (this book) | Canonical skill registry + complete book of the portfolio | 61 | `skills/` | not a git repo |
+| **Manav-Design-Rull-Book** (this book) | Canonical skill registry + complete book of the portfolio | 61 | `skills/` | 2026-12-18 · [Manav9495/Manav-Design-Rull-Book](https://github.com/Manav9495/Manav-Design-Rull-Book) |
 | Ayushi | Ayushi Elevators company website (static HTML/CSS/JS) | 2 + 2 | `skills/` (light-tunnel, prism), `.agents/skills/` (apple-design, gravitas), `skills-lock.json` | 2026-12-18 · add light-tunnel and prism skills |
 | Manav A.I. | Private local AI assistant (Ollama, frontend + backend) | 2 | `skills/` | 2026-12-18 · merge from GitHub |
 | Momentra | Event booking website | 2 | `skills/` | 2026-12-18 · add LightTunnel and Prism skills |
