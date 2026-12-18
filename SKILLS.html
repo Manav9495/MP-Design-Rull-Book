@@ -78,6 +78,12 @@
     transition: border-color .15s ease, background .15s ease;
   }
   .card:hover { border-color: rgba(255,255,255,.18); background: var(--panel-2); }
+  .visual { background: #0a0a0a; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+  .visual svg { display: block; width: 100%; height: auto; }
+  .nbox { fill: rgba(255,255,255,.03); stroke: rgba(255,255,255,.12); stroke-width: 1; }
+  .nbox-skill { fill: rgba(255,255,255,.05); }
+  .nlabel { font: 500 8.5px var(--sans); fill: #b5b0a6; letter-spacing: .01em; }
+  .nid { font-family: var(--mono); font-weight: 500; letter-spacing: -.02em; }
   .card-top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
   .card h3 { margin: 0; font: 600 16px/1.3 var(--display); letter-spacing: -.01em; }
   .id { color: var(--muted); background: rgba(255,255,255,.05); border-radius: 4px; padding: 2px 7px; white-space: nowrap; font-size: 11px; }
@@ -167,6 +173,30 @@
   <div class="grid" id="grid">
 
     <article class="card" data-cat="21st &amp; UI" data-search="21st-ai 21st-ai generate and iterate on ui with 21st ai from the terminal via the `21st` cli (`@21st-dev/cli`): sketch a ui from a prompt, preview the variants in the browser, edit any variant in place with a natural-language change, and pull the final code into the project. use whenever the user wants to build / sketch new ui (&quot;sketch a pricing page&quot;, &quot;generate a hero with 21st&quot;, &quot;make me a &lt;x&gt; section&quot;), ite 21st-dev/magic-mcp @21st-ai sketch a pricing page with three tiers">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How 21st-ai works: UI idea in, UI variants out">
+        <defs>
+          <radialGradient id="glow-0" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#b9a8e8" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#b9a8e8" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-0" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-0" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-0)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-0)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">UI idea</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#b9a8e866"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#b9a8e8">@21st-ai</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="49" text-anchor="middle">UI variants</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-0)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-0)"/>
+      </svg></div>
       <header class="card-top">
         <h3>21st-ai</h3>
         <code class="id">21st-ai</code>
@@ -183,6 +213,30 @@
     </article>
 
     <article class="card" data-cat="21st &amp; UI" data-search="21st-cli-use 21st-cli-use find one component, theme or template on 21st.dev and fetch its code or install it, through the 21st mcp tools (`search`, `get_component`, `get_theme`) or the `21st` cli (`@21st-dev/cli`). use whenever the user asks to &quot;find a pricing section on 21st&quot;, &quot;get that component's code&quot;, &quot;install our team's button&quot;, &quot;add @user/slug&quot;, &quot;найди компонент на 21st&quot;, &quot;поставь наш компонент&quot;, or wants to scri 21st-dev/magic-mcp @21st-cli-use find a testimonial section on 21st and install it">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How 21st-cli-use works: component name in, installed code out">
+        <defs>
+          <radialGradient id="glow-1" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#b9a8e8" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#b9a8e8" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-1" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-1" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-1)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-1)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">component name</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#b9a8e866"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#b9a8e8">@21st-cli-use</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="49" text-anchor="middle">installed code</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-1)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-1)"/>
+      </svg></div>
       <header class="card-top">
         <h3>21st-cli-use</h3>
         <code class="id">21st-cli-use</code>
@@ -199,6 +253,30 @@
     </article>
 
     <article class="card" data-cat="21st &amp; UI" data-search="21st-design-sync 21st-design-sync look at the current project's design (its shadcn / tailwind css variables and color tokens) and publish it to the 21st.dev community as a shareable theme, using `21st publish-theme`. use when the user says &quot;publish my theme&quot;, &quot;share our design as a 21st theme&quot;, &quot;sync my design to 21st&quot;, &quot;turn my globals.css into a theme&quot;, &quot;залей наш дизайн темой&quot;, &quot;опубликуй тему&quot;. this is the 21st equivalent o 21st-dev/magic-mcp @21st-design-sync publish this project's theme to 21st">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How 21st-design-sync works: project tokens in, 21st theme out">
+        <defs>
+          <radialGradient id="glow-2" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#b9a8e8" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#b9a8e8" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-2" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-2" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-2)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-2)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">project tokens</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#b9a8e866"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#b9a8e8">@21st-design-sync</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="49" text-anchor="middle">21st theme</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-2)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-2)"/>
+      </svg></div>
       <header class="card-top">
         <h3>21st-design-sync</h3>
         <code class="id">21st-design-sync</code>
@@ -215,6 +293,30 @@
     </article>
 
     <article class="card" data-cat="21st &amp; UI" data-search="21st-registry 21st-registry publish your own work to 21st.dev and manage it from the terminal with the `21st` cli (`@21st-dev/cli`): publish a react component to a team library, publish a css theme or a template listing, edit / unpublish / delete your published items, list and reopen existing component work, and read/replace your public profile page (bento board). triggers when the user says &quot;publish/share/upload this to 21st-dev/magic-mcp @21st-registry publish this component to our team library">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How 21st-registry works: your component in, published item out">
+        <defs>
+          <radialGradient id="glow-3" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#b9a8e8" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#b9a8e8" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-3" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-3" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-3)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-3)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">your component</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#b9a8e866"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#b9a8e8">@21st-registry</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="49" text-anchor="middle">published item</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-3)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-3)"/>
+      </svg></div>
       <header class="card-top">
         <h3>21st-registry</h3>
         <code class="id">21st-registry</code>
@@ -231,6 +333,30 @@
     </article>
 
     <article class="card" data-cat="21st &amp; UI" data-search="21st-ui-build 21st-ui-build build or substantially change production ui using the current project's design context, existing components, and grounded 21st inspiration. use when implementing a page, section, component, responsive redesign, or visual polish in an existing web project. trigger for requests such as &quot;build this ui&quot;, &quot;implement this screen&quot;, &quot;make this page production-ready&quot;, or &quot;use 21st to create the interface&quot;. 21st-dev/magic-mcp @21st-ui-build build the settings page for this app">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How 21st-ui-build works: page request in, production UI out">
+        <defs>
+          <radialGradient id="glow-4" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#b9a8e8" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#b9a8e8" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-4" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-4" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-4)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-4)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">page request</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#b9a8e866"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#b9a8e8">@21st-ui-build</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="49" text-anchor="middle">production UI</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-4)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-4)"/>
+      </svg></div>
       <header class="card-top">
         <h3>21st-ui-build</h3>
         <code class="id">21st-ui-build</code>
@@ -247,6 +373,30 @@
     </article>
 
     <article class="card" data-cat="21st &amp; UI" data-search="21st-ui-explore 21st-ui-explore explore and compare multiple meaningfully different ui directions grounded in the current project's design system and 21st inspiration. use when the user wants options, variants, concepts, a redesign direction, visual experimentation, or is unsure how a new interface should look. trigger for requests such as &quot;show me three directions&quot;, &quot;explore alternatives&quot;, &quot;what could this page look like&quot;, or &quot; 21st-dev/magic-mcp @21st-ui-explore show me three directions for the landing hero">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How 21st-ui-explore works: open direction in, 3 concepts out">
+        <defs>
+          <radialGradient id="glow-5" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#b9a8e8" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#b9a8e8" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-5" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-5" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-5)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-5)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">open direction</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#b9a8e866"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#b9a8e8">@21st-ui-explore</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="49" text-anchor="middle">3 concepts</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-5)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-5)"/>
+      </svg></div>
       <header class="card-top">
         <h3>21st-ui-explore</h3>
         <code class="id">21st-ui-explore</code>
@@ -263,6 +413,30 @@
     </article>
 
     <article class="card" data-cat="21st &amp; UI" data-search="21st-ui-reference 21st-ui-reference research how real interfaces solve a ui problem on 21st before designing or changing any screen, section or component, then build from what the references agree on and cite them. use at the start of ui work and whenever a visual or layout decision needs evidence instead of taste. trigger for requests such as &quot;find references&quot;, &quot;how do others do this&quot;, &quot;show me examples&quot;, &quot;what does a good pricing 21st-dev/magic-mcp @21st-ui-reference how do good pricing sections look?">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How 21st-ui-reference works: UI problem in, references out">
+        <defs>
+          <radialGradient id="glow-6" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#b9a8e8" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#b9a8e8" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-6" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-6" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-6)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-6)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">UI problem</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#b9a8e866"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#b9a8e8">@21st-ui-reference</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="49" text-anchor="middle">references</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-6)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-6)"/>
+      </svg></div>
       <header class="card-top">
         <h3>21st-ui-reference</h3>
         <code class="id">21st-ui-reference</code>
@@ -279,6 +453,30 @@
     </article>
 
     <article class="card" data-cat="21st &amp; UI" data-search="21st-ui-review 21st-ui-review review existing ui against the project's design context, accessibility expectations, responsive behavior, interaction quality, and high-confidence production rules. use for ui audits, design qa, frontend review, accessibility review, consistency checks, or requests to find and safely fix visual defects. trigger for requests such as &quot;review this ui&quot;, &quot;audit this page&quot;, &quot;find design issues&quot;, &quot;check 21st-dev/magic-mcp @21st-ui-review audit the checkout page">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How 21st-ui-review works: existing UI in, review + fixes out">
+        <defs>
+          <radialGradient id="glow-7" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#b9a8e8" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#b9a8e8" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-7" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-7" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-7)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-7)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">existing UI</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#b9a8e866"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#b9a8e8">@21st-ui-review</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="49" text-anchor="middle">review + fixes</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-7)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-7)"/>
+      </svg></div>
       <header class="card-top">
         <h3>21st-ui-review</h3>
         <code class="id">21st-ui-review</code>
@@ -295,6 +493,30 @@
     </article>
 
     <article class="card" data-cat="21st &amp; UI" data-search="21st-video 21st-video create and edit a product, launch, demo, or social video from the current project with 21st video mcp tools. open the editable project alongside the chat, apply small revision-aware edits, check rendered frames, offer visual variants, and export the result. use when the user asks for a video, says &quot;make a launch video for this repo&quot;, &quot;edit this video&quot;, or points to a selected layer in the 21st 21st-dev/magic-mcp @21st-video make a 20s launch video for this repo">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How 21st-video works: project brief in, launch video out">
+        <defs>
+          <radialGradient id="glow-8" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#b9a8e8" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#b9a8e8" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-8" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-8" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-8)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-8)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">project brief</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#b9a8e866"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#b9a8e8">@21st-video</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="49" text-anchor="middle">launch video</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-8)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-8)"/>
+      </svg></div>
       <header class="card-top">
         <h3>21st-video</h3>
         <code class="id">21st-video</code>
@@ -311,6 +533,30 @@
     </article>
 
     <article class="card" data-cat="Design &amp; frontend" data-search="apple-design apple-design reviews and improves ios, macos, and cross-platform ui/ux designs using apple's human interface guidelines. evaluates accessibility, typography, color, layout, navigation, components, dark mode, liquid glass, and visual consistency. supports screenshots, figma designs, wireframes, and source code. provides actionable design recommendations. dickwu/apple-design-skill @apple-design review this ios onboarding screen">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How apple-design works: screen / code in, HIG review out">
+        <defs>
+          <radialGradient id="glow-9" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#f0b48a" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#f0b48a" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-9" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-9" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-9)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-9)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">screen / code</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#f0b48a66"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#f0b48a">@apple-design</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="49" text-anchor="middle">HIG review</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-9)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-9)"/>
+      </svg></div>
       <header class="card-top">
         <h3>apple-design</h3>
         <code class="id">apple-design</code>
@@ -327,6 +573,30 @@
     </article>
 
     <article class="card" data-cat="Design &amp; frontend" data-search="astryx astryx astryx, a design system and ui library, is available on this computer through the astryx command; use it when building or changing ui, choosing components, layout, styling or theming, working with a design system, or in any project that depends on @astryxdesign packages or mentions astryx. meta/astryx @astryx pick the right button and dialog components for this page">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How astryx works: UI need in, right components out">
+        <defs>
+          <radialGradient id="glow-10" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#f0b48a" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#f0b48a" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-10" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-10" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-10)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-10)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">UI need</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#f0b48a66"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#f0b48a">@astryx</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="44" text-anchor="middle">right</text><text class="nlabel" x="288" y="54" text-anchor="middle">components</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-10)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-10)"/>
+      </svg></div>
       <header class="card-top">
         <h3>astryx</h3>
         <code class="id">astryx</code>
@@ -343,6 +613,30 @@
     </article>
 
     <article class="card" data-cat="Design &amp; frontend" data-search="hairline-adopt hairline-adopt use when someone has an svg (an icon, a logo, an illustration) and wants it as a hairline figure, or runs /hairline-adopt with a file. reads the drawing, rebuilds its object as an isometric line figure on the engine of @lucasmarkes/hairline, and gives it a gesture that answers the pointer. lucasmarkes/hairline @hairline-adopt turn this logo svg into a hairline figure">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How hairline-adopt works: SVG drawing in, isometric figure out">
+        <defs>
+          <radialGradient id="glow-11" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#f0b48a" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#f0b48a" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-11" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-11" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-11)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-11)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">SVG drawing</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#f0b48a66"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#f0b48a">@hairline-adopt</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="44" text-anchor="middle">isometric</text><text class="nlabel" x="288" y="54" text-anchor="middle">figure</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-11)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-11)"/>
+      </svg></div>
       <header class="card-top">
         <h3>hairline-adopt</h3>
         <code class="id">hairline-adopt</code>
@@ -359,6 +653,30 @@
     </article>
 
     <article class="card" data-cat="Design &amp; frontend" data-search="hairline-create hairline-create use when someone asks for a new hairline figure, or runs /hairline-create with an idea. draws one isometric line figure that answers the pointer, in the style and on the engine of @lucasmarkes/hairline, and hands it over as a single self-contained html file. lucasmarkes/hairline @hairline-create draw a coffee machine that reacts to the pointer">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How hairline-create works: figure idea in, HTML figure out">
+        <defs>
+          <radialGradient id="glow-12" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#f0b48a" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#f0b48a" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-12" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-12" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-12)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-12)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">figure idea</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#f0b48a66"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#f0b48a">@hairline-create</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="49" text-anchor="middle">HTML figure</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-12)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-12)"/>
+      </svg></div>
       <header class="card-top">
         <h3>hairline-create</h3>
         <code class="id">hairline-create</code>
@@ -375,6 +693,30 @@
     </article>
 
     <article class="card" data-cat="Design &amp; frontend" data-search="hallmark hallmark design skill for websites and new pages that look designed, not generated. use when the user asks to build or design something new, or names hallmark. never use it on an existing design unless the user names hallmark, as in `/hallmark redesign &lt;path&gt;`. nutlope/hallmark @hallmark design a pricing page for this product">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How hallmark works: design brief in, designed page out">
+        <defs>
+          <radialGradient id="glow-13" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#f0b48a" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#f0b48a" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-13" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-13" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-13)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-13)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">design brief</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#f0b48a66"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#f0b48a">@hallmark</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="49" text-anchor="middle">designed page</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-13)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-13)"/>
+      </svg></div>
       <header class="card-top">
         <h3>hallmark</h3>
         <code class="id">hallmark</code>
@@ -391,6 +733,30 @@
     </article>
 
     <article class="card" data-cat="Design &amp; frontend" data-search="unslop unslop turns vibecoded, ai-looking ui into a designed interface with its own character. finds a direction from the product itself, then fixes spacing, color, icons, copy, type, layout, details, visuals and motion in that order, and can generate a real hero visual with an image tool when one is available. use when the user asks to unslop, polish, clean up or redesign a screen so it stops looking ai-genera heydamir/unslop @unslop clean up this dashboard so it stops looking ai-generated">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How unslop works: AI-looking UI in, designed UI out">
+        <defs>
+          <radialGradient id="glow-14" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#f0b48a" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#f0b48a" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-14" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-14" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-14)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-14)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">AI-looking UI</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#f0b48a66"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#f0b48a">@unslop</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="49" text-anchor="middle">designed UI</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-14)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-14)"/>
+      </svg></div>
       <header class="card-top">
         <h3>unslop</h3>
         <code class="id">unslop</code>
@@ -407,6 +773,30 @@
     </article>
 
     <article class="card" data-cat="SEO &amp; growth" data-search="ai-prompt-research ai-prompt-research find the questions people ask about a market, how chatgpt answers them, and which sites get cited in the answers. use when the user asks what people ask ai about their niche, wants prompt ideas, or wants to know where their brand is missing before choosing prompts to track. research only; it never saves tracking or starts answer collection. every-app/open-seo @ai-prompt-research what do people ask ai about ui/ux design?">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How ai-prompt-research works: market / niche in, prompt map out">
+        <defs>
+          <radialGradient id="glow-15" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#ff5757" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#ff5757" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-15" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-15" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-15)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-15)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">market / niche</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#ff575766"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="8.8" style="fill:#ff5757">@ai-prompt-research</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="49" text-anchor="middle">prompt map</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-15)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-15)"/>
+      </svg></div>
       <header class="card-top">
         <h3>ai-prompt-research</h3>
         <code class="id">ai-prompt-research</code>
@@ -423,6 +813,30 @@
     </article>
 
     <article class="card" data-cat="SEO &amp; growth" data-search="ai-visibility-audit ai-visibility-audit audit how a brand shows up in ai answers about its market and deliver a short report on the few changes most likely to get it mentioned or cited, such as a third-party page to get onto, an owned page to improve, or an access problem to fix. use when the user asks for an ai visibility audit, a geo or aeo audit, why ai recommends competitors instead of them, or how to show up in chatgpt, gemini or g every-app/open-seo @ai-visibility-audit where does manavportfolio.in show up in ai answers?">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How ai-visibility-audit works: brand in, visibility report out">
+        <defs>
+          <radialGradient id="glow-16" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#ff5757" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#ff5757" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-16" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-16" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-16)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-16)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">brand</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#ff575766"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="8.4" style="fill:#ff5757">@ai-visibility-audit</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="44" text-anchor="middle">visibility</text><text class="nlabel" x="288" y="54" text-anchor="middle">report</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-16)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-16)"/>
+      </svg></div>
       <header class="card-top">
         <h3>ai-visibility-audit</h3>
         <code class="id">ai-visibility-audit</code>
@@ -439,6 +853,30 @@
     </article>
 
     <article class="card" data-cat="SEO &amp; growth" data-search="competitive-landscape competitive-landscape map seo market leaders, winning content themes, keyword coverage, backlinks, and strategic gaps. every-app/open-seo @competitive-landscape map the market leaders for invoicing software">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How competitive-landscape works: market in, landscape map out">
+        <defs>
+          <radialGradient id="glow-17" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#ff5757" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#ff5757" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-17" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-17" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-17)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-17)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">market</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#ff575766"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="7.6" style="fill:#ff5757">@competitive-landscape</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="49" text-anchor="middle">landscape map</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-17)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-17)"/>
+      </svg></div>
       <header class="card-top">
         <h3>competitive-landscape</h3>
         <code class="id">competitive-landscape</code>
@@ -455,6 +893,30 @@
     </article>
 
     <article class="card" data-cat="SEO &amp; growth" data-search="competitor-analysis competitor-analysis analyze one competitor's organic footprint, ranking keywords, content themes, backlinks, and gaps. every-app/open-seo @competitor-analysis analyze stripe.com">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How competitor-analysis works: competitor URL in, organic footprint out">
+        <defs>
+          <radialGradient id="glow-18" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#ff5757" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#ff5757" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-18" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-18" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-18)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-18)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">competitor URL</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#ff575766"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="8.4" style="fill:#ff5757">@competitor-analysis</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="44" text-anchor="middle">organic</text><text class="nlabel" x="288" y="54" text-anchor="middle">footprint</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-18)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-18)"/>
+      </svg></div>
       <header class="card-top">
         <h3>competitor-analysis</h3>
         <code class="id">competitor-analysis</code>
@@ -471,6 +933,30 @@
     </article>
 
     <article class="card" data-cat="SEO &amp; growth" data-search="geo-optimizer geo-optimizer audit and fix a website for ai search visibility (generative engine optimization). use when asked to check whether a site or page can be found and cited by chatgpt search, perplexity, claude or google ai overviews, to score it 0-100 with `geo audit`, or to fix robots.txt ai crawler rules, llms.txt, json-ld schema, meta tags and citability of the content before publishing. auriti-labs/geo-optimizer-skill @geo-optimizer audit manavportfolio.in for ai search">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How geo-optimizer works: site URL in, GEO score + fixes out">
+        <defs>
+          <radialGradient id="glow-19" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#ff5757" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#ff5757" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-19" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-19" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-19)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-19)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">site URL</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#ff575766"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#ff5757">@geo-optimizer</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="44" text-anchor="middle">GEO score +</text><text class="nlabel" x="288" y="54" text-anchor="middle">fixes</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-19)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-19)"/>
+      </svg></div>
       <header class="card-top">
         <h3>geo-optimizer</h3>
         <code class="id">geo-optimizer</code>
@@ -487,6 +973,30 @@
     </article>
 
     <article class="card" data-cat="SEO &amp; growth" data-search="keyword-clustering keyword-clustering cluster keywords by intent and map them to existing or proposed pages. every-app/open-seo @keyword-clustering cluster these 200 keywords and map them to pages">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How keyword-clustering works: keyword list in, clusters + pages out">
+        <defs>
+          <radialGradient id="glow-20" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#ff5757" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#ff5757" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-20" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-20" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-20)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-20)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">keyword list</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#ff575766"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="8.8" style="fill:#ff5757">@keyword-clustering</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="44" text-anchor="middle">clusters +</text><text class="nlabel" x="288" y="54" text-anchor="middle">pages</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-20)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-20)"/>
+      </svg></div>
       <header class="card-top">
         <h3>keyword-clustering</h3>
         <code class="id">keyword-clustering</code>
@@ -503,6 +1013,30 @@
     </article>
 
     <article class="card" data-cat="SEO &amp; growth" data-search="keyword-research keyword-research discover keyword opportunities, evaluate metrics and serps, and save/tag promising terms. every-app/open-seo @keyword-research find low-competition keywords for a ui/ux portfolio">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How keyword-research works: topic in, keyword set out">
+        <defs>
+          <radialGradient id="glow-21" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#ff5757" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#ff5757" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-21" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-21" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-21)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-21)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">topic</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#ff575766"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#ff5757">@keyword-research</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="49" text-anchor="middle">keyword set</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-21)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-21)"/>
+      </svg></div>
       <header class="card-top">
         <h3>keyword-research</h3>
         <code class="id">keyword-research</code>
@@ -519,6 +1053,30 @@
     </article>
 
     <article class="card" data-cat="SEO &amp; growth" data-search="link-prospecting link-prospecting find link prospects, discover contact paths, and draft outreach from serps and backlink signals. every-app/open-seo @link-prospecting find link opportunities for manavportfolio.in">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How link-prospecting works: site in, outreach list out">
+        <defs>
+          <radialGradient id="glow-22" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#ff5757" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#ff5757" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-22" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-22" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-22)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-22)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">site</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#ff575766"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#ff5757">@link-prospecting</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="49" text-anchor="middle">outreach list</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-22)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-22)"/>
+      </svg></div>
       <header class="card-top">
         <h3>link-prospecting</h3>
         <code class="id">link-prospecting</code>
@@ -535,6 +1093,30 @@
     </article>
 
     <article class="card" data-cat="SEO &amp; growth" data-search="local-seo local-seo audit a google business profile, compare it to local competitors, and map maps visibility around a location. every-app/open-seo @local-seo audit my google business profile">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How local-seo works: business in, local audit out">
+        <defs>
+          <radialGradient id="glow-23" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#ff5757" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#ff5757" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-23" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-23" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-23)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-23)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">business</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#ff575766"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#ff5757">@local-seo</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="49" text-anchor="middle">local audit</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-23)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-23)"/>
+      </svg></div>
       <header class="card-top">
         <h3>local-seo</h3>
         <code class="id">local-seo</code>
@@ -551,6 +1133,30 @@
     </article>
 
     <article class="card" data-cat="SEO &amp; growth" data-search="openseo-seo-audit openseo-seo-audit audit a website, investigate its real search opportunities, and deliver a short data-backed report on the few changes most likely to grow organic traffic that converts. every-app/open-seo @openseo-seo-audit run a full seo audit of manavportfolio.in">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How openseo-seo-audit works: website in, SEO report out">
+        <defs>
+          <radialGradient id="glow-24" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#ff5757" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#ff5757" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-24" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-24" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-24)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-24)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">website</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#ff575766"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#ff5757">@openseo-seo-audit</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="49" text-anchor="middle">SEO report</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-24)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-24)"/>
+      </svg></div>
       <header class="card-top">
         <h3>openseo-seo-audit</h3>
         <code class="id">openseo-seo-audit</code>
@@ -567,6 +1173,30 @@
     </article>
 
     <article class="card" data-cat="SEO &amp; growth" data-search="seo seo comprehensive seo analysis for any website or business type. full site audits, single-page analysis, technical seo (crawlability, indexability, core web vitals with inp), schema markup, content quality (e-e-a-t), image optimization, sitemap analysis, and geo for ai overviews/chatgpt/perplexity. industry detection for saas, e-commerce, local, publishers, agencies. triggers on: seo, audit, schema, c agricidaniel/claude-seo @seo check this site's technical basics">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How seo works: website in, SEO analysis out">
+        <defs>
+          <radialGradient id="glow-25" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#ff5757" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#ff5757" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-25" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-25" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-25)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-25)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">website</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#ff575766"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#ff5757">@seo</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="49" text-anchor="middle">SEO analysis</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-25)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-25)"/>
+      </svg></div>
       <header class="card-top">
         <h3>seo</h3>
         <code class="id">seo</code>
@@ -583,6 +1213,30 @@
     </article>
 
     <article class="card" data-cat="SEO &amp; growth" data-search="seo-agentic seo-agentic audit and fix agent readiness: the lighthouse agentic browsing fraction, accessibility tree for agents, robots.txt and content-signal for ai agents, waf treatment of agent traffic, llms.txt, markdown delivery, ai-catalog.json, /.well-known discovery files, and webmcp tools. use when the user asks whether ai agents can use or browse the site, or about llms.txt or webmcp. exclude ai citability and agricidaniel/claude-seo @seo-agentic check if ai agents can browse this site">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How seo-agentic works: site in, agent readiness out">
+        <defs>
+          <radialGradient id="glow-26" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#ff5757" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#ff5757" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-26" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-26" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-26)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-26)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">site</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#ff575766"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#ff5757">@seo-agentic</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="44" text-anchor="middle">agent</text><text class="nlabel" x="288" y="54" text-anchor="middle">readiness</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-26)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-26)"/>
+      </svg></div>
       <header class="card-top">
         <h3>seo-agentic</h3>
         <code class="id">seo-agentic</code>
@@ -599,6 +1253,30 @@
     </article>
 
     <article class="card" data-cat="SEO &amp; growth" data-search="seo-audit seo-audit run a full-site seo audit and return a scored, prioritized report. use only for site-wide checks; use seo-page for one url or seo-technical for a technical-only review. agricidaniel/claude-seo @seo-audit audit wallora.com">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How seo-audit works: site URL in, scored audit out">
+        <defs>
+          <radialGradient id="glow-27" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#ff5757" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#ff5757" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-27" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-27" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-27)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-27)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">site URL</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#ff575766"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#ff5757">@seo-audit</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="49" text-anchor="middle">scored audit</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-27)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-27)"/>
+      </svg></div>
       <header class="card-top">
         <h3>seo-audit</h3>
         <code class="id">seo-audit</code>
@@ -615,6 +1293,30 @@
     </article>
 
     <article class="card" data-cat="SEO &amp; growth" data-search="seo-backlinks seo-backlinks analyze a site's backlink profile, anchors, toxic signals, competitors, gaps, and disavow candidates. use only when links or referring domains are the requested focus. agricidaniel/claude-seo @seo-backlinks review the backlink profile of pulse.care">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How seo-backlinks works: domain in, link profile out">
+        <defs>
+          <radialGradient id="glow-28" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#ff5757" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#ff5757" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-28" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-28" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-28)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-28)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">domain</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#ff575766"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#ff5757">@seo-backlinks</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="49" text-anchor="middle">link profile</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-28)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-28)"/>
+      </svg></div>
       <header class="card-top">
         <h3>seo-backlinks</h3>
         <code class="id">seo-backlinks</code>
@@ -631,6 +1333,30 @@
     </article>
 
     <article class="card" data-cat="SEO &amp; growth" data-search="seo-bing seo-bing bing webmaster tools + indexnow extension. microsoft copilot citations are fed by the bing index; this skill makes bing visibility, link data, and indexnow url submission first-class. agricidaniel/claude-seo @seo-bing submit the new urls to bing with indexnow">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How seo-bing works: new URLs in, Bing + IndexNow out">
+        <defs>
+          <radialGradient id="glow-29" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#ff5757" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#ff5757" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-29" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-29" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-29)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-29)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">new URLs</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#ff575766"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#ff5757">@seo-bing</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="44" text-anchor="middle">Bing +</text><text class="nlabel" x="288" y="54" text-anchor="middle">IndexNow</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-29)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-29)"/>
+      </svg></div>
       <header class="card-top">
         <h3>seo-bing</h3>
         <code class="id">seo-bing</code>
@@ -647,6 +1373,30 @@
     </article>
 
     <article class="card" data-cat="SEO &amp; growth" data-search="seo-cluster seo-cluster cluster keywords by serp overlap and design hub-and-spoke content architecture with internal links. use for planning; `/seo cluster execute` then writes the posts with claude-blog's blog-write skill when it is installed, or content briefs when it is not. agricidaniel/claude-seo @seo-cluster plan a hub-and-spoke cluster for 'design system'">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How seo-cluster works: keyword set in, cluster plan out">
+        <defs>
+          <radialGradient id="glow-30" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#ff5757" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#ff5757" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-30" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-30" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-30)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-30)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">keyword set</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#ff575766"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#ff5757">@seo-cluster</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="49" text-anchor="middle">cluster plan</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-30)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-30)"/>
+      </svg></div>
       <header class="card-top">
         <h3>seo-cluster</h3>
         <code class="id">seo-cluster</code>
@@ -663,6 +1413,30 @@
     </article>
 
     <article class="card" data-cat="SEO &amp; growth" data-search="seo-coach seo-coach enter a friendly openseo coach mode that explains workflows, recommends next steps, and helps users use agents, web search, scraping, and mcp data effectively. every-app/open-seo @seo-coach what should i do next to grow organic traffic?">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How seo-coach works: your goal in, next steps out">
+        <defs>
+          <radialGradient id="glow-31" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#ff5757" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#ff5757" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-31" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-31" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-31)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-31)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">your goal</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#ff575766"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#ff5757">@seo-coach</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="49" text-anchor="middle">next steps</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-31)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-31)"/>
+      </svg></div>
       <header class="card-top">
         <h3>seo-coach</h3>
         <code class="id">seo-coach</code>
@@ -679,6 +1453,30 @@
     </article>
 
     <article class="card" data-cat="SEO &amp; growth" data-search="seo-competitor-pages seo-competitor-pages generate seo-optimized competitor comparison and alternatives pages. covers &quot;x vs y&quot; layouts, &quot;alternatives to x&quot; pages, feature matrices, schema markup, and conversion optimization. use when user says &quot;comparison page&quot;, &quot;vs page&quot;, &quot;alternatives page&quot;, &quot;competitor comparison&quot;, &quot;x vs y&quot;, &quot;versus&quot;, &quot;compare competitors&quot;, or &quot;alternative to&quot;. agricidaniel/claude-seo @seo-competitor-pages write a wallora vs unsplash page">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How seo-competitor-pages works: you vs rival in, comparison page out">
+        <defs>
+          <radialGradient id="glow-32" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#ff5757" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#ff5757" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-32" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-32" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-32)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-32)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">you vs rival</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#ff575766"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="8.0" style="fill:#ff5757">@seo-competitor-pages</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="44" text-anchor="middle">comparison</text><text class="nlabel" x="288" y="54" text-anchor="middle">page</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-32)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-32)"/>
+      </svg></div>
       <header class="card-top">
         <h3>seo-competitor-pages</h3>
         <code class="id">seo-competitor-pages</code>
@@ -695,6 +1493,30 @@
     </article>
 
     <article class="card" data-cat="SEO &amp; growth" data-search="seo-content seo-content evaluate page content for usefulness, e-e-a-t, readability, thinness, and ai citation readiness, plus last-mile draft cleanup (ai-typical phrasing and invisible unicode watermark characters). use for content-only analysis, not full-page technical checks. agricidaniel/claude-seo @seo-content score this blog post for e-e-a-t">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How seo-content works: draft / page in, content score out">
+        <defs>
+          <radialGradient id="glow-33" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#ff5757" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#ff5757" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-33" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-33" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-33)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-33)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">draft / page</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#ff575766"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#ff5757">@seo-content</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="49" text-anchor="middle">content score</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-33)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-33)"/>
+      </svg></div>
       <header class="card-top">
         <h3>seo-content</h3>
         <code class="id">seo-content</code>
@@ -711,6 +1533,30 @@
     </article>
 
     <article class="card" data-cat="SEO &amp; growth" data-search="seo-content-brief seo-content-brief generate competitive seo content briefs with per-section word counts, competitor scoring, keyword placement guidance, and page-type templates. supports both new page briefs and improve-existing-page briefs. use when user says &quot;content brief&quot;, &quot;write a brief&quot;, &quot;content outline&quot;, &quot;blog brief&quot;, &quot;service page brief&quot;, &quot;brief for&quot;, &quot;writing brief&quot;, &quot;content plan&quot;, or &quot;outline for&quot;. agricidaniel/claude-seo @seo-content-brief write a brief for 'what is a design system'">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How seo-content-brief works: target keyword in, content brief out">
+        <defs>
+          <radialGradient id="glow-34" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#ff5757" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#ff5757" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-34" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-34" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-34)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-34)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">target keyword</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#ff575766"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#ff5757">@seo-content-brief</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="49" text-anchor="middle">content brief</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-34)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-34)"/>
+      </svg></div>
       <header class="card-top">
         <h3>seo-content-brief</h3>
         <code class="id">seo-content-brief</code>
@@ -727,6 +1573,30 @@
     </article>
 
     <article class="card" data-cat="SEO &amp; growth" data-search="seo-dataforseo seo-dataforseo live seo data via dataforseo mcp server: serp analysis, keyword research (volume, difficulty, intent, trends), backlink profiles, on-page analysis, competitor and content analysis, business listings, ai visibility (llm mention tracking), and domain analytics. requires dataforseo extension installed. use when user says &quot;dataforseo&quot;, &quot;live serp&quot;, &quot;keyword volume&quot;, &quot;backlink data&quot;, &quot;ai visibility c agricidaniel/claude-seo @seo-dataforseo pull keyword volume for these 50 terms">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How seo-dataforseo works: keywords in, live SERP data out">
+        <defs>
+          <radialGradient id="glow-35" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#ff5757" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#ff5757" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-35" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-35" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-35)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-35)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">keywords</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#ff575766"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#ff5757">@seo-dataforseo</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="49" text-anchor="middle">live SERP data</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-35)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-35)"/>
+      </svg></div>
       <header class="card-top">
         <h3>seo-dataforseo</h3>
         <code class="id">seo-dataforseo</code>
@@ -743,6 +1613,30 @@
     </article>
 
     <article class="card" data-cat="SEO &amp; growth" data-search="seo-drift seo-drift seo drift monitoring: capture baselines of seo-critical elements, detect changes, and track regressions over time. git for seo: baseline, diff, and track changes to your on-page seo. use when user says &quot;seo drift&quot;, &quot;baseline&quot;, &quot;track changes&quot;, &quot;did anything break&quot;, &quot;seo regression&quot;, &quot;compare seo&quot;, &quot;before and after&quot;, &quot;monitor seo changes&quot;, or &quot;deployment check&quot;. agricidaniel/claude-seo @seo-drift baseline this site before the deploy">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How seo-drift works: deployed site in, baseline + diff out">
+        <defs>
+          <radialGradient id="glow-36" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#ff5757" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#ff5757" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-36" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-36" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-36)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-36)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">deployed site</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#ff575766"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#ff5757">@seo-drift</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="44" text-anchor="middle">baseline +</text><text class="nlabel" x="288" y="54" text-anchor="middle">diff</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-36)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-36)"/>
+      </svg></div>
       <header class="card-top">
         <h3>seo-drift</h3>
         <code class="id">seo-drift</code>
@@ -759,6 +1653,30 @@
     </article>
 
     <article class="card" data-cat="SEO &amp; growth" data-search="seo-ecommerce seo-ecommerce analyze ecommerce seo across product pages, product schema, shopping visibility, marketplace signals, and keyword gaps. use only for stores, catalogs, or product listings. agricidaniel/claude-seo @seo-ecommerce audit the product pages in my store">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How seo-ecommerce works: store in, ecommerce audit out">
+        <defs>
+          <radialGradient id="glow-37" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#ff5757" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#ff5757" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-37" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-37" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-37)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-37)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">store</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#ff575766"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#ff5757">@seo-ecommerce</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="44" text-anchor="middle">ecommerce</text><text class="nlabel" x="288" y="54" text-anchor="middle">audit</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-37)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-37)"/>
+      </svg></div>
       <header class="card-top">
         <h3>seo-ecommerce</h3>
         <code class="id">seo-ecommerce</code>
@@ -775,6 +1693,30 @@
     </article>
 
     <article class="card" data-cat="SEO &amp; growth" data-search="seo-flow seo-flow flow framework integration: evidence-led seo using the find → leverage → optimize → win loop. surfaces stage-specific ai prompts from the flow knowledge base (41 prompts, cc by 4.0). use when user says &quot;flow&quot;, &quot;flow framework&quot;, &quot;seo flow&quot;, &quot;evidence-led seo&quot;, &quot;find leverage optimize win&quot;, or wants stage-specific seo prompts. agricidaniel/claude-seo @seo-flow show me the flow prompts for the optimize stage">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How seo-flow works: SEO stage in, FLOW prompts out">
+        <defs>
+          <radialGradient id="glow-38" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#ff5757" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#ff5757" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-38" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-38" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-38)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-38)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">SEO stage</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#ff575766"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#ff5757">@seo-flow</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="49" text-anchor="middle">FLOW prompts</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-38)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-38)"/>
+      </svg></div>
       <header class="card-top">
         <h3>seo-flow</h3>
         <code class="id">seo-flow</code>
@@ -791,6 +1733,30 @@
     </article>
 
     <article class="card" data-cat="SEO &amp; growth" data-search="seo-geo seo-geo audit and improve content for ai overviews and answer engines, including citability, entity clarity, crawler access, brand signals, and passage structure. use when the user asks about ai overviews, ai mode, chatgpt, perplexity or gemini citations, geo, or ai search visibility. agricidaniel/claude-seo @seo-geo make this article more citable in ai overviews">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How seo-geo works: page content in, AI-citable page out">
+        <defs>
+          <radialGradient id="glow-39" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#ff5757" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#ff5757" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-39" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-39" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-39)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-39)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">page content</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#ff575766"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#ff5757">@seo-geo</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="44" text-anchor="middle">AI-citable</text><text class="nlabel" x="288" y="54" text-anchor="middle">page</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-39)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-39)"/>
+      </svg></div>
       <header class="card-top">
         <h3>seo-geo</h3>
         <code class="id">seo-geo</code>
@@ -807,6 +1773,30 @@
     </article>
 
     <article class="card" data-cat="SEO &amp; growth" data-search="seo-google seo-google google seo apis: search console (search analytics, url inspection, sitemaps), pagespeed insights v5, crux field data with 25-week history, indexing api v3, and ga4 organic traffic. provides real google field data for core web vitals, indexation status, search performance, and organic traffic trends. use when user says &quot;search console&quot;, &quot;gsc&quot;, &quot;pagespeed&quot;, &quot;crux&quot;, &quot;field data&quot;, &quot;indexing api&quot;, &quot;g agricidaniel/claude-seo @seo-google pull my top queries from search console">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How seo-google works: property in, GSC / PSI data out">
+        <defs>
+          <radialGradient id="glow-40" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#ff5757" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#ff5757" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-40" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-40" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-40)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-40)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">property</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#ff575766"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#ff5757">@seo-google</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="49" text-anchor="middle">GSC / PSI data</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-40)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-40)"/>
+      </svg></div>
       <header class="card-top">
         <h3>seo-google</h3>
         <code class="id">seo-google</code>
@@ -823,6 +1813,30 @@
     </article>
 
     <article class="card" data-cat="SEO &amp; growth" data-search="seo-hreflang seo-hreflang hreflang and international seo audit, validation, and generation. detects common mistakes, validates language/region codes, and generates correct hreflang implementations. use when user says &quot;hreflang&quot;, &quot;i18n seo&quot;, &quot;international seo&quot;, &quot;multi-language&quot;, &quot;multi-region&quot;, or &quot;language tags&quot;. agricidaniel/claude-seo @seo-hreflang validate the hreflang tags on this site">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How seo-hreflang works: multi-locale site in, valid hreflang out">
+        <defs>
+          <radialGradient id="glow-41" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#ff5757" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#ff5757" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-41" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-41" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-41)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-41)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="44" text-anchor="middle">multi-locale</text><text class="nlabel" x="52" y="54" text-anchor="middle">site</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#ff575766"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#ff5757">@seo-hreflang</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="49" text-anchor="middle">valid hreflang</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-41)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-41)"/>
+      </svg></div>
       <header class="card-top">
         <h3>seo-hreflang</h3>
         <code class="id">seo-hreflang</code>
@@ -839,6 +1853,30 @@
     </article>
 
     <article class="card" data-cat="SEO &amp; growth" data-search="seo-image-gen seo-image-gen ai image generation for seo assets: og/social preview images, blog hero images, schema images, product photography, infographics. powered by gemini via nanobanana-mcp. requires banana extension installed. use when the user wants an seo asset and says \&quot;og image\&quot;, \&quot;social preview\&quot;, \&quot;hero image\&quot;, \&quot;blog image\&quot;, \&quot;product photo\&quot;, \&quot;infographic\&quot;, \&quot;seo image\&quot;, \&quot;image-gen\&quot;, \&quot;favicon\&quot;, \&quot;sc agricidaniel/claude-seo @seo-image-gen make an og image for this blog post">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How seo-image-gen works: post / page in, OG + hero art out">
+        <defs>
+          <radialGradient id="glow-42" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#ff5757" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#ff5757" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-42" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-42" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-42)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-42)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">post / page</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#ff575766"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#ff5757">@seo-image-gen</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="49" text-anchor="middle">OG + hero art</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-42)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-42)"/>
+      </svg></div>
       <header class="card-top">
         <h3>seo-image-gen</h3>
         <code class="id">seo-image-gen</code>
@@ -855,6 +1893,30 @@
     </article>
 
     <article class="card" data-cat="SEO &amp; growth" data-search="seo-images seo-images image optimization analysis for seo and performance. checks alt text, file sizes, formats, responsive images, lazy loading, cls prevention, image serp rankings (via dataforseo), and image file optimization (webp/avif conversion, iptc/xmp metadata injection). use when user says &quot;image optimization&quot;, &quot;alt text&quot;, &quot;image seo&quot;, &quot;image size&quot;, &quot;image audit&quot;, &quot;optimize images&quot;, &quot;image metadata&quot;, &quot;image agricidaniel/claude-seo @seo-images audit and optimize every image on this page">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How seo-images works: page images in, optimized set out">
+        <defs>
+          <radialGradient id="glow-43" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#ff5757" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#ff5757" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-43" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-43" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-43)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-43)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">page images</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#ff575766"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#ff5757">@seo-images</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="49" text-anchor="middle">optimized set</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-43)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-43)"/>
+      </svg></div>
       <header class="card-top">
         <h3>seo-images</h3>
         <code class="id">seo-images</code>
@@ -871,6 +1933,30 @@
     </article>
 
     <article class="card" data-cat="SEO &amp; growth" data-search="seo-local seo-local audit local seo, including google business profile, nap consistency, citations, reviews, local schema, location pages, and multi-location structure. use when the user asks about local seo, a local business, the map pack, or a gbp profile; use seo-maps for geo-grid rank tracking. agricidaniel/claude-seo @seo-local audit the local seo for my clinic in ghaziabad">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How seo-local works: local business in, local SEO plan out">
+        <defs>
+          <radialGradient id="glow-44" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#ff5757" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#ff5757" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-44" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-44" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-44)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-44)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">local business</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#ff575766"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#ff5757">@seo-local</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="49" text-anchor="middle">local SEO plan</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-44)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-44)"/>
+      </svg></div>
       <header class="card-top">
         <h3>seo-local</h3>
         <code class="id">seo-local</code>
@@ -887,6 +1973,30 @@
     </article>
 
     <article class="card" data-cat="SEO &amp; growth" data-search="seo-maps seo-maps maps intelligence for local seo: geo-grid rank tracking, gbp profile auditing via api, review intelligence across google/tripadvisor/trustpilot, cross-platform nap verification, competitor radius mapping, and localbusiness schema generation. three tiers: free (overpass + geoapify), dataforseo, and dataforseo + google. use when user says &quot;maps&quot;, &quot;geo-grid&quot;, &quot;rank tracking&quot;, &quot;gbp audit&quot;, &quot;review v agricidaniel/claude-seo @seo-maps track my map-pack ranking on a 5x5 grid">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How seo-maps works: GBP + location in, map-pack view out">
+        <defs>
+          <radialGradient id="glow-45" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#ff5757" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#ff5757" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-45" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-45" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-45)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-45)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">GBP + location</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#ff575766"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#ff5757">@seo-maps</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="49" text-anchor="middle">map-pack view</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-45)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-45)"/>
+      </svg></div>
       <header class="card-top">
         <h3>seo-maps</h3>
         <code class="id">seo-maps</code>
@@ -903,6 +2013,30 @@
     </article>
 
     <article class="card" data-cat="SEO &amp; growth" data-search="seo-page seo-page analyze one supplied url across on-page, content, technical metadata, schema, images, and performance. use only for a single-page review. agricidaniel/claude-seo @seo-page analyze https://manavportfolio.in/">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How seo-page works: one URL in, page report out">
+        <defs>
+          <radialGradient id="glow-46" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#ff5757" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#ff5757" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-46" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-46" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-46)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-46)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">one URL</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#ff575766"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#ff5757">@seo-page</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="49" text-anchor="middle">page report</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-46)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-46)"/>
+      </svg></div>
       <header class="card-top">
         <h3>seo-page</h3>
         <code class="id">seo-page</code>
@@ -919,6 +2053,30 @@
     </article>
 
     <article class="card" data-cat="SEO &amp; growth" data-search="seo-plan seo-plan strategic seo planning for new or existing websites. industry-specific templates, competitive analysis, content strategy, and implementation roadmap. use when user says &quot;seo plan&quot;, &quot;seo strategy&quot;, &quot;seo planning&quot;, &quot;content strategy&quot;, &quot;keyword strategy&quot;, &quot;content calendar&quot;, &quot;site architecture&quot;, or &quot;seo roadmap&quot;. agricidaniel/claude-seo @seo-plan build a 6-month seo roadmap for my portfolio">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How seo-plan works: site + goals in, SEO roadmap out">
+        <defs>
+          <radialGradient id="glow-47" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#ff5757" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#ff5757" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-47" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-47" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-47)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-47)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">site + goals</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#ff575766"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#ff5757">@seo-plan</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="49" text-anchor="middle">SEO roadmap</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-47)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-47)"/>
+      </svg></div>
       <header class="card-top">
         <h3>seo-plan</h3>
         <code class="id">seo-plan</code>
@@ -935,6 +2093,30 @@
     </article>
 
     <article class="card" data-cat="SEO &amp; growth" data-search="seo-posthog seo-posthog posthog mcp extension. posthog analytics as a ga4 alternative or complement. organic traffic, landing pages, device / country breakdowns, referrers, via the posthog mcp server. triggers on &quot;posthog&quot;, &quot;posthog analytics&quot;, &quot;ga4 alternative&quot;, &quot;product analytics seo&quot;. agricidaniel/claude-seo @seo-posthog which pages bring organic traffic in posthog?">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How seo-posthog works: PostHog data in, organic insights out">
+        <defs>
+          <radialGradient id="glow-48" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#ff5757" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#ff5757" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-48" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-48" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-48)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-48)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">PostHog data</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#ff575766"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#ff5757">@seo-posthog</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="44" text-anchor="middle">organic</text><text class="nlabel" x="288" y="54" text-anchor="middle">insights</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-48)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-48)"/>
+      </svg></div>
       <header class="card-top">
         <h3>seo-posthog</h3>
         <code class="id">seo-posthog</code>
@@ -951,6 +2133,30 @@
     </article>
 
     <article class="card" data-cat="SEO &amp; growth" data-search="seo-programmatic seo-programmatic programmatic seo planning and analysis for pages generated at scale from data sources. covers template engines, url patterns, internal linking automation, thin content safeguards, and index bloat prevention. use when user says &quot;programmatic seo&quot;, &quot;pages at scale&quot;, &quot;dynamic pages&quot;, &quot;template pages&quot;, &quot;generated pages&quot;, or &quot;data-driven seo&quot;. agricidaniel/claude-seo @seo-programmatic plan 500 city pages from this dataset">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How seo-programmatic works: dataset in, 500-page plan out">
+        <defs>
+          <radialGradient id="glow-49" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#ff5757" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#ff5757" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-49" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-49" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-49)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-49)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">dataset</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#ff575766"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#ff5757">@seo-programmatic</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="49" text-anchor="middle">500-page plan</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-49)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-49)"/>
+      </svg></div>
       <header class="card-top">
         <h3>seo-programmatic</h3>
         <code class="id">seo-programmatic</code>
@@ -967,6 +2173,30 @@
     </article>
 
     <article class="card" data-cat="SEO &amp; growth" data-search="seo-project-setup seo-project-setup populate a project's shared openseo context — site scope, goals, positioning, competitors, key pages, and preferences — plus mcp checks and search console intake. every-app/open-seo @seo-project-setup set up openseo for this website">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How seo-project-setup works: website in, OpenSEO context out">
+        <defs>
+          <radialGradient id="glow-50" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#ff5757" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#ff5757" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-50" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-50" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-50)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-50)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">website</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#ff575766"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#ff5757">@seo-project-setup</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="44" text-anchor="middle">OpenSEO</text><text class="nlabel" x="288" y="54" text-anchor="middle">context</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-50)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-50)"/>
+      </svg></div>
       <header class="card-top">
         <h3>seo-project-setup</h3>
         <code class="id">seo-project-setup</code>
@@ -983,6 +2213,30 @@
     </article>
 
     <article class="card" data-cat="SEO &amp; growth" data-search="seo-report seo-report write and save an openseo report as one self-contained html page. use when a skill has finished its research, and whenever the user asks for a report, check-in, or summary, or names a report template. every-app/open-seo @seo-report turn this audit into a shareable html report">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How seo-report works: audit data in, HTML report out">
+        <defs>
+          <radialGradient id="glow-51" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#ff5757" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#ff5757" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-51" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-51" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-51)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-51)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">audit data</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#ff575766"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#ff5757">@seo-report</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="49" text-anchor="middle">HTML report</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-51)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-51)"/>
+      </svg></div>
       <header class="card-top">
         <h3>seo-report</h3>
         <code class="id">seo-report</code>
@@ -999,6 +2253,30 @@
     </article>
 
     <article class="card" data-cat="SEO &amp; growth" data-search="seo-schema seo-schema detect, validate, or generate schema.org json-ld for a supplied page or entity. use only when structured data or rich-result markup is requested. agricidaniel/claude-seo @seo-schema add faq schema to this page">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How seo-schema works: page / entity in, JSON-LD out">
+        <defs>
+          <radialGradient id="glow-52" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#ff5757" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#ff5757" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-52" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-52" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-52)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-52)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">page / entity</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#ff575766"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#ff5757">@seo-schema</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="49" text-anchor="middle">JSON-LD</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-52)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-52)"/>
+      </svg></div>
       <header class="card-top">
         <h3>seo-schema</h3>
         <code class="id">seo-schema</code>
@@ -1015,6 +2293,30 @@
     </article>
 
     <article class="card" data-cat="SEO &amp; growth" data-search="seo-shopify seo-shopify uncapped, sitemap-complete crawl of a shopify storefront using the merchant's crawler access signature from a project-local .shopify-env, feeding the standard seo-audit pipeline. use when the user says 'shopify audit', 'crawl the whole store', 'crawler access', 'signature-agent', 'web-bot-auth', 'rate limited while crawling', or audits a host listed in .shopify-env. agricidaniel/claude-seo @seo-shopify crawl my whole shopify store">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How seo-shopify works: Shopify store in, full crawl out">
+        <defs>
+          <radialGradient id="glow-53" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#ff5757" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#ff5757" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-53" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-53" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-53)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-53)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">Shopify store</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#ff575766"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#ff5757">@seo-shopify</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="49" text-anchor="middle">full crawl</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-53)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-53)"/>
+      </svg></div>
       <header class="card-top">
         <h3>seo-shopify</h3>
         <code class="id">seo-shopify</code>
@@ -1031,6 +2333,30 @@
     </article>
 
     <article class="card" data-cat="SEO &amp; growth" data-search="seo-sitemap seo-sitemap analyze existing xml sitemaps or generate new ones with industry templates. validates format, urls, and structure. use when user says &quot;sitemap&quot;, &quot;generate sitemap&quot;, &quot;sitemap issues&quot;, or &quot;xml sitemap&quot;. agricidaniel/claude-seo @seo-sitemap generate a sitemap for this site">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How seo-sitemap works: site in, sitemap out">
+        <defs>
+          <radialGradient id="glow-54" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#ff5757" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#ff5757" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-54" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-54" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-54)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-54)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">site</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#ff575766"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#ff5757">@seo-sitemap</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="49" text-anchor="middle">sitemap</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-54)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-54)"/>
+      </svg></div>
       <header class="card-top">
         <h3>seo-sitemap</h3>
         <code class="id">seo-sitemap</code>
@@ -1047,6 +2373,30 @@
     </article>
 
     <article class="card" data-cat="SEO &amp; growth" data-search="seo-sxo seo-sxo diagnose search-experience and intent mismatches using serp page types, user stories, and persona scoring. use when ranking problems appear intent- or layout-driven. agricidaniel/claude-seo @seo-sxo why is this page ranking but not converting?">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How seo-sxo works: ranking page in, intent diagnosis out">
+        <defs>
+          <radialGradient id="glow-55" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#ff5757" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#ff5757" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-55" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-55" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-55)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-55)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">ranking page</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#ff575766"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#ff5757">@seo-sxo</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="44" text-anchor="middle">intent</text><text class="nlabel" x="288" y="54" text-anchor="middle">diagnosis</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-55)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-55)"/>
+      </svg></div>
       <header class="card-top">
         <h3>seo-sxo</h3>
         <code class="id">seo-sxo</code>
@@ -1063,6 +2413,30 @@
     </article>
 
     <article class="card" data-cat="SEO &amp; growth" data-search="seo-technical seo-technical audit technical seo across crawlability, indexability, security, urls, mobile, core web vitals, rendering, structured data, and indexnow. use when the user asks for a technical seo audit or about crawling, indexing, rendering, or site speed. exclude content strategy and backlinks. agricidaniel/claude-seo @seo-technical run a technical seo audit">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How seo-technical works: site in, technical audit out">
+        <defs>
+          <radialGradient id="glow-56" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#ff5757" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#ff5757" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-56" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-56" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-56)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-56)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">site</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#ff575766"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#ff5757">@seo-technical</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="44" text-anchor="middle">technical</text><text class="nlabel" x="288" y="54" text-anchor="middle">audit</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-56)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-56)"/>
+      </svg></div>
       <header class="card-top">
         <h3>seo-technical</h3>
         <code class="id">seo-technical</code>
@@ -1079,6 +2453,30 @@
     </article>
 
     <article class="card" data-cat="SEO &amp; growth" data-search="setup-openseo setup-openseo set up openseo in the current ai agent. use when a user pastes the openseo installation prompt or asks to connect its plugin, mcp, and skills. every-app/open-seo @setup-openseo install openseo in this agent">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How setup-openseo works: agent in, OpenSEO ready out">
+        <defs>
+          <radialGradient id="glow-57" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#ff5757" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#ff5757" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-57" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-57" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-57)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-57)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">agent</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#ff575766"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#ff5757">@setup-openseo</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="49" text-anchor="middle">OpenSEO ready</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-57)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-57)"/>
+      </svg></div>
       <header class="card-top">
         <h3>setup-openseo</h3>
         <code class="id">setup-openseo</code>
@@ -1095,6 +2493,30 @@
     </article>
 
     <article class="card" data-cat="Engineering" data-search="gravitas gravitas use for software implementation, debugging, refactoring, review, migration, and other repository-changing engineering work where correctness must be verified. enforces scoped reconnaissance, adaptive planning, evidence-backed verification, requirement tracking, failure recovery, and budget-aware delegation. model-agnostic reliability runtime for coding agents -- measured, not claimed. udaysharmadev/gravitas @gravitas implement the booking form and verify it">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How gravitas works: engineering task in, verified change out">
+        <defs>
+          <radialGradient id="glow-58" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#9db8e8" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#9db8e8" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-58" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-58" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-58)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-58)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="44" text-anchor="middle">engineering</text><text class="nlabel" x="52" y="54" text-anchor="middle">task</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#9db8e866"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#9db8e8">@gravitas</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="44" text-anchor="middle">verified</text><text class="nlabel" x="288" y="54" text-anchor="middle">change</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-58)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-58)"/>
+      </svg></div>
       <header class="card-top">
         <h3>gravitas</h3>
         <code class="id">gravitas</code>
@@ -1111,6 +2533,30 @@
     </article>
 
     <article class="card" data-cat="Backdrops" data-search="light-tunnel lighttunnel backdrop reuse react bits' lighttunnel (swirling fibre-optic tunnel with comet pulses, cursor steering and click surge) as a site backdrop or framed intro stage. use when a project wants the lighttunnel light effect, its props/colors, the react bits install command `npx shadcn@latest add @react-bits/lighttunnel-js-css`, or wallora's vanilla webgl2 port and glass-stage clip reveal. for the older red/wine pr manavportfolio/rull-book @light-tunnel add the lighttunnel backdrop to the hero">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How light-tunnel works: backdrop need in, live tunnel out">
+        <defs>
+          <radialGradient id="glow-59" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#e8a3a0" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#e8a3a0" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-59" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-59" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-59)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-59)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">backdrop need</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#e8a3a066"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#e8a3a0">@light-tunnel</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="49" text-anchor="middle">live tunnel</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-59)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-59)"/>
+      </svg></div>
       <header class="card-top">
         <h3>LightTunnel backdrop</h3>
         <code class="id">light-tunnel</code>
@@ -1122,11 +2568,35 @@
       </div>
       <footer class="card-bottom">
         <span class="tag cat-4">Backdrops</span>
-        <span class="meta"><span class="src">Local · this book · built on React Bits (MIT)</span><span class="lic">Book-owned</span></span>
+        <span class="meta"><span class="src">Local · React Bits (MIT)</span><span class="lic">Book-owned</span></span>
       </footer>
     </article>
 
     <article class="card" data-cat="Backdrops" data-search="prism prism backdrop reuse wallora's archived prism webgl2 backdrop (vanilla port of react bits prism) as a full-page animated background or framed intro stage. use when a project needs the red/wine prism light, its glass-stage clip reveal, fallback gradient, pointer tilt, or reduced-motion behavior. manavportfolio/rull-book @prism use the prism backdrop on the 404 page">
+      <div class="visual"><svg viewBox="0 0 340 92" role="img" aria-label="How prism works: backdrop need in, live prism out">
+        <defs>
+          <radialGradient id="glow-60" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#e8a3a0" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#e8a3a0" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-60" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(255,255,255,.055)"/>
+          </pattern>
+          <marker id="arw-60" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L6 3 L0 6 Z" fill="rgba(255,255,255,.30)"/>
+          </marker>
+        </defs>
+        <rect width="340" height="92" fill="url(#dots-60)"/>
+        <ellipse cx="170" cy="46" rx="82" ry="28" fill="url(#glow-60)"/>
+        <rect class="nbox" x="8" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="52" y="49" text-anchor="middle">backdrop need</text>
+        <rect class="nbox nbox-skill" x="110" y="26" width="120" height="40" rx="8" style="stroke:#e8a3a066"/>
+        <text class="nid" x="170" y="49" text-anchor="middle" font-size="9.0" style="fill:#e8a3a0">@prism</text>
+        <rect class="nbox" x="244" y="26" width="88" height="40" rx="8"/>
+        <text class="nlabel" x="288" y="49" text-anchor="middle">live prism</text>
+        <line x1="96" y1="46" x2="106" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-60)"/>
+        <line x1="230" y1="46" x2="240" y2="46" stroke="rgba(255,255,255,.30)" marker-end="url(#arw-60)"/>
+      </svg></div>
       <header class="card-top">
         <h3>Prism backdrop</h3>
         <code class="id">prism</code>
@@ -1138,7 +2608,7 @@
       </div>
       <footer class="card-bottom">
         <span class="tag cat-4">Backdrops</span>
-        <span class="meta"><span class="src">Local · this book · built on React Bits (MIT)</span><span class="lic">Book-owned</span></span>
+        <span class="meta"><span class="src">Local · React Bits (MIT)</span><span class="lic">Book-owned</span></span>
       </footer>
     </article>
   </div>
