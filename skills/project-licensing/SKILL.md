@@ -10,6 +10,11 @@ contact: contact@manavportfolio.in
 
 # Project Licensing
 
+> **Mandatory first rule:** apply
+> [`references/MDB-IP-001-LICENSE-IP-COMPLIANCE.md`](references/MDB-IP-001-LICENSE-IP-COMPLIANCE.md)
+> before importing or reusing any resource. Every imported resource keeps its
+> own license and attribution.
+
 Every project in this book ships with an explicit license. No project is left
 "unlicensed" (which legally means all rights reserved, but says nothing to the
 person reading it).
@@ -136,6 +141,8 @@ right license the same way: replace the file and adapt only the description.
 
 ## References
 
+- `references/MDB-IP-001-LICENSE-IP-COMPLIANCE.md` - mandatory license/IP
+  compliance rule (runs first)
 - `references/ManavPortfolio-Proprietary.txt`
 - `references/PolyForm-Noncommercial-1.0.0.txt`
 - `references/CC-BY-NC-4.0.txt`
