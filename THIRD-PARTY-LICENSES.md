@@ -1,0 +1,84 @@
+# Third-Party Licenses - Directory Record
+
+Directory-wise record of every third-party resource and its license.
+Audited 2026-12-21.
+
+| Skill directory | Upstream project | License | Official reference | Stored text |
+|---|---|---|---|---|
+| `skills/21st-ai/` | 21st.dev Magic MCP | ISC | https://github.com/21st-dev/magic-mcp | `LICENSES/third-party/21st-dev-magic-mcp-ISC.txt` |
+| `skills/21st-cli-use/` | 21st.dev Magic MCP | ISC | https://github.com/21st-dev/magic-mcp | `LICENSES/third-party/21st-dev-magic-mcp-ISC.txt` |
+| `skills/21st-design-sync/` | 21st.dev Magic MCP | ISC | https://github.com/21st-dev/magic-mcp | `LICENSES/third-party/21st-dev-magic-mcp-ISC.txt` |
+| `skills/21st-registry/` | 21st.dev Magic MCP | ISC | https://github.com/21st-dev/magic-mcp | `LICENSES/third-party/21st-dev-magic-mcp-ISC.txt` |
+| `skills/21st-ui-build/` | 21st.dev Magic MCP | ISC | https://github.com/21st-dev/magic-mcp | `LICENSES/third-party/21st-dev-magic-mcp-ISC.txt` |
+| `skills/21st-ui-explore/` | 21st.dev Magic MCP | ISC | https://github.com/21st-dev/magic-mcp | `LICENSES/third-party/21st-dev-magic-mcp-ISC.txt` |
+| `skills/21st-ui-reference/` | 21st.dev Magic MCP | ISC | https://github.com/21st-dev/magic-mcp | `LICENSES/third-party/21st-dev-magic-mcp-ISC.txt` |
+| `skills/21st-ui-review/` | 21st.dev Magic MCP | ISC | https://github.com/21st-dev/magic-mcp | `LICENSES/third-party/21st-dev-magic-mcp-ISC.txt` |
+| `skills/21st-video/` | 21st.dev Magic MCP | ISC | https://github.com/21st-dev/magic-mcp | `LICENSES/third-party/21st-dev-magic-mcp-ISC.txt` |
+| `skills/ai-prompt-research/` | OpenSEO | MIT | https://github.com/every-app/open-seo | `LICENSES/third-party/every-app-open-seo-MIT.txt` |
+| `skills/ai-visibility-audit/` | OpenSEO | MIT | https://github.com/every-app/open-seo | `LICENSES/third-party/every-app-open-seo-MIT.txt` |
+| `skills/competitive-landscape/` | OpenSEO | MIT | https://github.com/every-app/open-seo | `LICENSES/third-party/every-app-open-seo-MIT.txt` |
+| `skills/competitor-analysis/` | OpenSEO | MIT | https://github.com/every-app/open-seo | `LICENSES/third-party/every-app-open-seo-MIT.txt` |
+| `skills/keyword-clustering/` | OpenSEO | MIT | https://github.com/every-app/open-seo | `LICENSES/third-party/every-app-open-seo-MIT.txt` |
+| `skills/keyword-research/` | OpenSEO | MIT | https://github.com/every-app/open-seo | `LICENSES/third-party/every-app-open-seo-MIT.txt` |
+| `skills/link-prospecting/` | OpenSEO | MIT | https://github.com/every-app/open-seo | `LICENSES/third-party/every-app-open-seo-MIT.txt` |
+| `skills/local-seo/` | OpenSEO | MIT | https://github.com/every-app/open-seo | `LICENSES/third-party/every-app-open-seo-MIT.txt` |
+| `skills/openseo-seo-audit/` | OpenSEO | MIT | https://github.com/every-app/open-seo | `LICENSES/third-party/every-app-open-seo-MIT.txt` |
+| `skills/seo-coach/` | OpenSEO | MIT | https://github.com/every-app/open-seo | `LICENSES/third-party/every-app-open-seo-MIT.txt` |
+| `skills/seo-project-setup/` | OpenSEO | MIT | https://github.com/every-app/open-seo | `LICENSES/third-party/every-app-open-seo-MIT.txt` |
+| `skills/seo-report/` | OpenSEO | MIT | https://github.com/every-app/open-seo | `LICENSES/third-party/every-app-open-seo-MIT.txt` |
+| `skills/setup-openseo/` | OpenSEO | MIT | https://github.com/every-app/open-seo | `LICENSES/third-party/every-app-open-seo-MIT.txt` |
+| `skills/apple-design/` | Apple Design Skill | MIT | https://github.com/dickwu/apple-design-skill | `LICENSES/third-party/dickwu-apple-design-skill-MIT.txt` |
+| `skills/astryx/` | Astryx Design System | MIT | https://github.com/meta/astryx | `LICENSES/third-party/meta-astryx-MIT.txt` |
+| `skills/geo-optimizer/` | Geo Optimizer | MIT | https://github.com/Auriti-Labs/geo-optimizer-skill | `LICENSES/third-party/Auriti-Labs-geo-optimizer-skill-MIT.txt` |
+| `skills/gravitas/` | Gravitas | MIT | https://github.com/udaysharmadev/Gravitas | `LICENSES/third-party/udaysharmadev-Gravitas-MIT.txt` |
+| `skills/hairline-adopt/` | Hairline | MIT | https://github.com/lucasmarkes/hairline | `LICENSES/third-party/lucasmarkes-hairline-MIT.txt` |
+| `skills/hairline-create/` | Hairline | MIT | https://github.com/lucasmarkes/hairline | `LICENSES/third-party/lucasmarkes-hairline-MIT.txt` |
+| `skills/hallmark/` | Hallmark | MIT | https://github.com/Nutlope/hallmark | `LICENSES/third-party/Nutlope-hallmark-MIT.txt` |
+| `skills/seo/` | Claude SEO | MIT | https://github.com/AgriciDaniel/claude-seo | `LICENSES/third-party/AgriciDaniel-claude-seo-MIT.txt` |
+| `skills/seo-agentic/` | Claude SEO | MIT | https://github.com/AgriciDaniel/claude-seo | `LICENSES/third-party/AgriciDaniel-claude-seo-MIT.txt` |
+| `skills/seo-audit/` | Claude SEO | MIT | https://github.com/AgriciDaniel/claude-seo | `LICENSES/third-party/AgriciDaniel-claude-seo-MIT.txt` |
+| `skills/seo-backlinks/` | Claude SEO | MIT | https://github.com/AgriciDaniel/claude-seo | `LICENSES/third-party/AgriciDaniel-claude-seo-MIT.txt` |
+| `skills/seo-bing/` | Claude SEO | MIT | https://github.com/AgriciDaniel/claude-seo | `LICENSES/third-party/AgriciDaniel-claude-seo-MIT.txt` |
+| `skills/seo-cluster/` | Claude SEO | MIT | https://github.com/AgriciDaniel/claude-seo | `LICENSES/third-party/AgriciDaniel-claude-seo-MIT.txt` |
+| `skills/seo-competitor-pages/` | Claude SEO | MIT | https://github.com/AgriciDaniel/claude-seo | `LICENSES/third-party/AgriciDaniel-claude-seo-MIT.txt` |
+| `skills/seo-content/` | Claude SEO | MIT | https://github.com/AgriciDaniel/claude-seo | `LICENSES/third-party/AgriciDaniel-claude-seo-MIT.txt` |
+| `skills/seo-content-brief/` | Claude SEO | MIT | https://github.com/AgriciDaniel/claude-seo | `LICENSES/third-party/AgriciDaniel-claude-seo-MIT.txt` |
+| `skills/seo-dataforseo/` | Claude SEO | MIT | https://github.com/AgriciDaniel/claude-seo | `LICENSES/third-party/AgriciDaniel-claude-seo-MIT.txt` |
+| `skills/seo-drift/` | Claude SEO | MIT | https://github.com/AgriciDaniel/claude-seo | `LICENSES/third-party/AgriciDaniel-claude-seo-MIT.txt` |
+| `skills/seo-ecommerce/` | Claude SEO | MIT | https://github.com/AgriciDaniel/claude-seo | `LICENSES/third-party/AgriciDaniel-claude-seo-MIT.txt` |
+| `skills/seo-flow/` | Claude SEO | MIT | https://github.com/AgriciDaniel/claude-seo | `LICENSES/third-party/AgriciDaniel-claude-seo-MIT.txt` |
+| `skills/seo-geo/` | Claude SEO | MIT | https://github.com/AgriciDaniel/claude-seo | `LICENSES/third-party/AgriciDaniel-claude-seo-MIT.txt` |
+| `skills/seo-google/` | Claude SEO | MIT | https://github.com/AgriciDaniel/claude-seo | `LICENSES/third-party/AgriciDaniel-claude-seo-MIT.txt` |
+| `skills/seo-hreflang/` | Claude SEO | MIT | https://github.com/AgriciDaniel/claude-seo | `LICENSES/third-party/AgriciDaniel-claude-seo-MIT.txt` |
+| `skills/seo-image-gen/` | Claude SEO | MIT | https://github.com/AgriciDaniel/claude-seo | `LICENSES/third-party/AgriciDaniel-claude-seo-MIT.txt` |
+| `skills/seo-images/` | Claude SEO | MIT | https://github.com/AgriciDaniel/claude-seo | `LICENSES/third-party/AgriciDaniel-claude-seo-MIT.txt` |
+| `skills/seo-local/` | Claude SEO | MIT | https://github.com/AgriciDaniel/claude-seo | `LICENSES/third-party/AgriciDaniel-claude-seo-MIT.txt` |
+| `skills/seo-maps/` | Claude SEO | MIT | https://github.com/AgriciDaniel/claude-seo | `LICENSES/third-party/AgriciDaniel-claude-seo-MIT.txt` |
+| `skills/seo-page/` | Claude SEO | MIT | https://github.com/AgriciDaniel/claude-seo | `LICENSES/third-party/AgriciDaniel-claude-seo-MIT.txt` |
+| `skills/seo-plan/` | Claude SEO | MIT | https://github.com/AgriciDaniel/claude-seo | `LICENSES/third-party/AgriciDaniel-claude-seo-MIT.txt` |
+| `skills/seo-posthog/` | Claude SEO | MIT | https://github.com/AgriciDaniel/claude-seo | `LICENSES/third-party/AgriciDaniel-claude-seo-MIT.txt` |
+| `skills/seo-programmatic/` | Claude SEO | MIT | https://github.com/AgriciDaniel/claude-seo | `LICENSES/third-party/AgriciDaniel-claude-seo-MIT.txt` |
+| `skills/seo-schema/` | Claude SEO | MIT | https://github.com/AgriciDaniel/claude-seo | `LICENSES/third-party/AgriciDaniel-claude-seo-MIT.txt` |
+| `skills/seo-shopify/` | Claude SEO | MIT | https://github.com/AgriciDaniel/claude-seo | `LICENSES/third-party/AgriciDaniel-claude-seo-MIT.txt` |
+| `skills/seo-sitemap/` | Claude SEO | MIT | https://github.com/AgriciDaniel/claude-seo | `LICENSES/third-party/AgriciDaniel-claude-seo-MIT.txt` |
+| `skills/seo-sxo/` | Claude SEO | MIT | https://github.com/AgriciDaniel/claude-seo | `LICENSES/third-party/AgriciDaniel-claude-seo-MIT.txt` |
+| `skills/seo-technical/` | Claude SEO | MIT | https://github.com/AgriciDaniel/claude-seo | `LICENSES/third-party/AgriciDaniel-claude-seo-MIT.txt` |
+| `skills/react-bits/` | React Bits | MIT + Commons Clause License Condition v1.0 | https://github.com/DavidHDev/react-bits | `LICENSES/third-party/DavidHDev-react-bits-MIT-Commons-Clause.md` |
+| `skills/unslop/` | Unslop | CC BY 4.0 | https://github.com/heydamir/unslop | `LICENSES/third-party/heydamir-unslop-CC-BY-4.0.txt` |
+
+## Derived skills kept in this book
+
+| Skill directory | Origin | Status |
+|---|---|---|
+| `skills/prism/` | Vanilla port of React Bits "Prism" (David Haz, MIT + Commons Clause) | Needs manual review - registered as local but third-party-derived |
+| `skills/light-tunnel/` | React Bits "LightTunnel" (David Haz, MIT + Commons Clause) | Needs manual review - registered as local but third-party-derived |
+
+## Needs manual ownership verification
+
+| Resource | Why |
+|---|---|
+| `skills/unslop/` | Upstream CC BY 4.0 text names no copyright holder; the creator is recorded as heyDamir only from the repository. |
+| Images, icons and fonts inside third-party skill folders | 50 jpg, 5 webp, 5 svg, 4 gif and font files are bundled by upstream skills; their individual ownership is not verified here. Covered by the upstream skill licenses until confirmed. |
+| Reel-derived skills (`footer-animations`, `menu-animations`, `page-transitions`, `button-microinteractions`, `motion-effects`, `text-animations`, `service-section-patterns`, `hero-section-patterns`, `premium-web-effects`, `loading-animations`, `theme-switching`, `design-reference-workflow`, `agent-design-toolkit`) | Distilled from public Instagram captions; creators are credited in each skill's Sources section. Confirm this counts as original expression before asserting sole ownership. |
+| `skills/lightfall/` | Manav Tyagi's own shader extracted from manavportfolio.in - confirm ownership before an open license. |
+| `skills/folder-structure/`, `skills/sliced-letters/` | Manav's own work; already carry "© Manav Tyagi. All rights reserved." frontmatter. |

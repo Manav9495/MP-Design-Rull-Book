@@ -471,10 +471,45 @@
       "source": "heydamir/unslop",
       "sourceType": "github"
     },
+    "agent-design-toolkit": {
+      "computedHash": "a3986ec79b6f88ada0d4358ea9ac4ef6fcf2682cb4766f08dee0fee47d768e2e",
+      "installMode": "copy",
+      "skillPath": "skills/agent-design-toolkit/SKILL.md",
+      "source": "manavportfolio/rull-book",
+      "sourceType": "local"
+    },
+    "button-microinteractions": {
+      "computedHash": "7e223ba8477686bfe925c46892fe6f1403359e5cc8545c740fc0cb7352b8cebf",
+      "installMode": "copy",
+      "skillPath": "skills/button-microinteractions/SKILL.md",
+      "source": "manavportfolio/rull-book",
+      "sourceType": "local"
+    },
+    "design-reference-workflow": {
+      "computedHash": "73e7c21143cf449507f8a1a3f48d8f1dcd0a0ab3f733c80d88310c3da6719307",
+      "installMode": "copy",
+      "skillPath": "skills/design-reference-workflow/SKILL.md",
+      "source": "manavportfolio/rull-book",
+      "sourceType": "local"
+    },
     "folder-structure": {
-      "computedHash": "e2b0e8ac2228411c1762904971b33b617e0161bf94242207adca85ed8749f65e",
+      "computedHash": "1271301b67f3dfde5bd089c071bfe9dddf4874ee3ac61eeae950e30dd2439912",
       "installMode": "copy",
       "skillPath": "skills/folder-structure/SKILL.md",
+      "source": "manavportfolio/rull-book",
+      "sourceType": "local"
+    },
+    "footer-animations": {
+      "computedHash": "1dd653dc57a404b12117ded884396f5bd56c60d6a5fdaf7efdf9f04c95d3aedd",
+      "installMode": "copy",
+      "skillPath": "skills/footer-animations/SKILL.md",
+      "source": "manavportfolio/rull-book",
+      "sourceType": "local"
+    },
+    "hero-section-patterns": {
+      "computedHash": "549ee2a16ccf6d9d9bb19c0ab91f2595743e442d330a9db45007da6b06f734e6",
+      "installMode": "copy",
+      "skillPath": "skills/hero-section-patterns/SKILL.md",
       "source": "manavportfolio/rull-book",
       "sourceType": "local"
     },
@@ -492,10 +527,87 @@
       "source": "manavportfolio/rull-book",
       "sourceType": "local"
     },
+    "loading-animations": {
+      "computedHash": "470eaec908179938482af305325bc738f89d603c87e98959a31cb3f01588dd29",
+      "installMode": "copy",
+      "skillPath": "skills/loading-animations/SKILL.md",
+      "source": "manavportfolio/rull-book",
+      "sourceType": "local"
+    },
+    "menu-animations": {
+      "computedHash": "f9efdc7a60194fc58aa6af7f4b4d7b47a11aef28551e5c94706537a937ad389a",
+      "installMode": "copy",
+      "skillPath": "skills/menu-animations/SKILL.md",
+      "source": "manavportfolio/rull-book",
+      "sourceType": "local"
+    },
+    "motion-effects": {
+      "computedHash": "f523db120307bf6ec469ad51228b516fa976d2dc54d64d28a6c6ab1252bf654f",
+      "installMode": "copy",
+      "skillPath": "skills/motion-effects/SKILL.md",
+      "source": "manavportfolio/rull-book",
+      "sourceType": "local"
+    },
+    "page-transitions": {
+      "computedHash": "0bd48e53cc98d374aa9fdc43617c11dcc271d35a3dbd63e8c66969935ca325ac",
+      "installMode": "copy",
+      "skillPath": "skills/page-transitions/SKILL.md",
+      "source": "manavportfolio/rull-book",
+      "sourceType": "local"
+    },
+    "premium-web-effects": {
+      "computedHash": "84e1c05a856ae2c7ddd74c65580762e386b1bf7f06c37071ca2707a310c40131",
+      "installMode": "copy",
+      "skillPath": "skills/premium-web-effects/SKILL.md",
+      "source": "manavportfolio/rull-book",
+      "sourceType": "local"
+    },
     "prism": {
       "computedHash": "ff370f0c63693c22c05c2c7e15af2ac2e4da97532f2bcc25a54c75b16dcff145",
       "installMode": "copy",
       "skillPath": "skills/prism/SKILL.md",
+      "source": "manavportfolio/rull-book",
+      "sourceType": "local"
+    },
+    "project-licensing": {
+      "computedHash": "89b75b0bdc9a067c4cb29f267ef8c1127787ed214a0ed20509a8fc169859401e",
+      "installMode": "copy",
+      "skillPath": "skills/project-licensing/SKILL.md",
+      "source": "manavportfolio/rull-book",
+      "sourceType": "local"
+    },
+    "react-bits": {
+      "computedHash": "7a822f12238430b8111e688620301b6374613c28ab85505a8e12351a4396d54d",
+      "installMode": "copy",
+      "skillPath": "skills/react-bits/SKILL.md",
+      "source": "DavidHDev/react-bits",
+      "sourceType": "local"
+    },
+    "service-section-patterns": {
+      "computedHash": "2eff6c3cdbe4b94c4ffafab687e3fef8ea2b213b7105331e067acf6e33a5906a",
+      "installMode": "copy",
+      "skillPath": "skills/service-section-patterns/SKILL.md",
+      "source": "manavportfolio/rull-book",
+      "sourceType": "local"
+    },
+    "sliced-letters": {
+      "computedHash": "7ddf3a08e2b69b9d2aca55772ba8734134ddb977cf225b6800fef6572dfc368a",
+      "installMode": "copy",
+      "skillPath": "skills/sliced-letters/SKILL.md",
+      "source": "manavportfolio/rull-book",
+      "sourceType": "local"
+    },
+    "text-animations": {
+      "computedHash": "ec9f522a46091f74907ba9a432b8f0571d1c5647c0774b95820b5c65ca3a4a35",
+      "installMode": "copy",
+      "skillPath": "skills/text-animations/SKILL.md",
+      "source": "manavportfolio/rull-book",
+      "sourceType": "local"
+    },
+    "theme-switching": {
+      "computedHash": "8299b9eea5ecc0ae3906ee9e7f85ad93549dbf30b4965dca89a5914313edc0f4",
+      "installMode": "copy",
+      "skillPath": "skills/theme-switching/SKILL.md",
       "source": "manavportfolio/rull-book",
       "sourceType": "local"
     }

@@ -24,6 +24,8 @@ const SOURCE = path.resolve(projectArg || process.env.PROJECT_SOURCE || '/Users/
 const SNAPSHOT = path.join(BOOK_ROOT, 'project-snapshot');
 const SKILLS_SOURCE = path.join(SOURCE, '.agents', 'skills');
 const SKILLS_DEST = path.join(BOOK_ROOT, 'skills');
+const DOCS_DIR = path.join(BOOK_ROOT, 'docs');
+fs.mkdirSync(DOCS_DIR, { recursive: true });
 const PREVIOUS_STATE_PATH = path.join(BOOK_ROOT, 'BOOK-STATE.json');
 const previousState = readJson(PREVIOUS_STATE_PATH, {});
 const generatedAt = new Date().toISOString();
@@ -381,7 +383,7 @@ for (const skill of skillInfo) {
   skillMd += `| **${escapeMd(skill.name)}** (\`${skill.id}\`) | ${escapeMd(skill.description)} | ${escapeMd(skill.source)} | ${skill.fileCount} | ${skill.referenceCount} | ${skill.scriptCount} | \`${skill.installedPath}/SKILL.md\` |\n`;
 }
 skillMd += `\n## Full registry metadata\n\n\`\`\`json\n${JSON.stringify(skillInfo, null, 2)}\n\`\`\`\n`;
-fs.writeFileSync(path.join(BOOK_ROOT, 'SKILL-INDEX.md'), skillMd);
+fs.writeFileSync(path.join(DOCS_DIR, 'SKILL-INDEX.md'), skillMd);
 
 // ---------- Content chapter ----------
 let contentMd = `# Complete Content Index
@@ -400,7 +402,7 @@ for (const page of pageInfo) {
   if (page.internalLinks.length) contentMd += `### Internal links\n\n${unique(page.internalLinks).map((href) => `- \`${href}\``).join('\n')}\n\n`;
   if (page.externalLinks.length) contentMd += `### External links\n\n${unique(page.externalLinks).map((href) => `- ${href}`).join('\n')}\n\n`;
 }
-fs.writeFileSync(path.join(BOOK_ROOT, 'CONTENT-INDEX.md'), contentMd);
+fs.writeFileSync(path.join(DOCS_DIR, 'CONTENT-INDEX.md'), contentMd);
 
 // ---------- Asset + Markdown inventories ----------
 let assetsMd = `# Asset Index
@@ -413,7 +415,7 @@ All files under \`Images/\`, with byte size. Empty sources injected by runtime a
 | --- | ---: | --- |
 `;
 for (const file of imagesSource) assetsMd += `| \`${escapeMd(file.file)}\` | ${file.bytes} | ${file.extension} |\n`;
-fs.writeFileSync(path.join(BOOK_ROOT, 'ASSETS-INDEX.md'), assetsMd);
+fs.writeFileSync(path.join(DOCS_DIR, 'ASSETS-INDEX.md'), assetsMd);
 
 let inventoryMd = `# Full Project Inventory
 
@@ -432,7 +434,7 @@ ${snapshotInventory.length ? `- Snapshot files: **${snapshotInventory.length}**\
 `;
 for (const file of projectInventory) inventoryMd += `| \`${escapeMd(file.file)}\` | ${file.bytes} | ${file.extension} |\n`;
 inventoryMd += `\n## Project Markdown outside skills\n\n${projectMarkdown.map((file) => `- \`${file}\``).join('\n')}\n`;
-fs.writeFileSync(path.join(BOOK_ROOT, 'PROJECT-INVENTORY.md'), inventoryMd);
+fs.writeFileSync(path.join(DOCS_DIR, 'PROJECT-INVENTORY.md'), inventoryMd);
 
 // ---------- Full book ----------
 const rootAgents = readText(path.join(SOURCE, 'AGENTS.md'));
@@ -666,7 +668,7 @@ After adding/removing pages, sections, components, assets, content, docs, skills
 
 See ${WITH_SNAPSHOT ? '`project-snapshot/AGENTS.md`, `project-snapshot/.agents/rules/`' : `the source project's \`AGENTS.md\`, \`.agents/rules/\``}, and \`skills/\`. Original project remains source of truth.
 `;
-fs.writeFileSync(path.join(BOOK_ROOT, 'FULL-BOOK.md'), book);
+fs.writeFileSync(path.join(DOCS_DIR, 'FULL-BOOK.md'), book);
 
 // ---------- Portable update guide ----------
 const updateGuide = `# Continuously Updating This Full Book
@@ -687,13 +689,13 @@ PROJECT_SOURCE="/Users/manavtyagi/Documents/My CV" node scripts/update-full-book
 
 ## Generated outputs
 
-- \`FULL-BOOK.md\`
-- \`SKILL-INDEX.md\`
-- \`CONTENT-INDEX.md\`
-- \`PROJECT-INVENTORY.md\`
-- \`ASSETS-INDEX.md\`
+- \`docs/FULL-BOOK.md\`
+- \`docs/SKILL-INDEX.md\`
+- \`docs/CONTENT-INDEX.md\`
+- \`docs/PROJECT-INVENTORY.md\`
+- \`docs/ASSETS-INDEX.md\`
 - \`BOOK-STATE.json\`
-- \`UPDATES.md\`
+- \`docs/UPDATES.md\`
 ${WITH_SNAPSHOT ? '- `project-snapshot/`\n' : ''}- \`skills/\`
 
 ## Update checklist
@@ -714,7 +716,7 @@ The generated update log is append-only. Manual notes can be added. Re-running r
 
 No build step is needed for the website. No extra packages are needed for this book.
 `;
-const updateGuidePath = path.join(BOOK_ROOT, 'UPDATE-GUIDE.md');
+const updateGuidePath = path.join(DOCS_DIR, 'UPDATE-GUIDE.md');
 if (!exists(updateGuidePath)) fs.writeFileSync(updateGuidePath, updateGuide);
 
 // ---------- Book README ----------
@@ -722,14 +724,14 @@ const readme = `# Manav-Design-Rull-Book
 
 Complete, continuously updateable **full book** for **Manav Tyagi — UI/UX Designer**, sourced from \`${SOURCE}\`. Actual website: https://manavportfolio.in/
 
-Start with [FULL-BOOK.md](FULL-BOOK.md).
+Start with [FULL-BOOK.md](docs/FULL-BOOK.md).
 
-- [Complete Skills Index](SKILL-INDEX.md)
-- [Complete Content Index](CONTENT-INDEX.md)
-- [Full Project Inventory](PROJECT-INVENTORY.md)
-- [Asset Index](ASSETS-INDEX.md)
-- [Updates](UPDATES.md)
-- [Update Guide](UPDATE-GUIDE.md)
+- [Complete Skills Index](docs/SKILL-INDEX.md)
+- [Complete Content Index](docs/CONTENT-INDEX.md)
+- [Full Project Inventory](docs/PROJECT-INVENTORY.md)
+- [Asset Index](docs/ASSETS-INDEX.md)
+- [Updates](docs/UPDATES.md)
+- [Update Guide](docs/UPDATE-GUIDE.md)
 ${WITH_SNAPSHOT ? '- [Project Snapshot](project-snapshot/)\n' : ''}- [All Skills](skills/)
 
 Update: \`node scripts/update-full-book.mjs --project="${SOURCE}"\`.
@@ -763,10 +765,10 @@ const state = {
 };
 fs.writeFileSync(PREVIOUS_STATE_PATH, JSON.stringify(state, null, 2) + '\n');
 
-const updatesPath = path.join(BOOK_ROOT, 'UPDATES.md');
+const updatesPath = path.join(DOCS_DIR, 'UPDATES.md');
 if (!exists(updatesPath)) fs.writeFileSync(updatesPath, '# Updates\n\nContinuously appended sync + verification log.\n');
 const changed = state.sourceFingerprintChangedSincePreviousRun;
-const updateEntry = `\n## ${generatedAt} — Full project + skills sync\n\n- Source: \`${SOURCE}\`\n- Pages: ${pageInfo.length}\n- Registered skills: ${skillInfo.length}\n- Skill \`SKILL.md\` files incl. nested copies: ${allSkillMarkdown.length}\n- Total skill files: ${allSkillFiles.length}\n- Skill files pruned: ${prunedSkillFiles.length} entries, ${prunedSkillFiles.reduce((sum, entry) => sum + entry.bytes, 0)} bytes\n${snapshotInventory.length ? `- Snapshot files: ${snapshotInventory.length}\n` : ''}- Project Markdown outside skills: ${projectMarkdown.length}\n- Source fingerprint: \`${sourceFingerprint}\`\n- Fingerprint changed since previous run: ${changed === null ? 'initial run' : changed ? 'yes' : 'no'}\n- Regenerated: FULL-BOOK.md, SKILL-INDEX.md, CONTENT-INDEX.md, PROJECT-INVENTORY.md, ASSETS-INDEX.md, BOOK-STATE.json, ${WITH_SNAPSHOT ? 'project-snapshot/, ' : ''}skills/\n- Original project modified: no\n- Secrets intentionally excluded: yes\n\n### Source git status at sync\n\n\`\`\`text\n${git || '(clean)'}\n\`\`\`\n`;
+const updateEntry = `\n## ${generatedAt} — Full project + skills sync\n\n- Source: \`${SOURCE}\`\n- Pages: ${pageInfo.length}\n- Registered skills: ${skillInfo.length}\n- Skill \`SKILL.md\` files incl. nested copies: ${allSkillMarkdown.length}\n- Total skill files: ${allSkillFiles.length}\n- Skill files pruned: ${prunedSkillFiles.length} entries, ${prunedSkillFiles.reduce((sum, entry) => sum + entry.bytes, 0)} bytes\n${snapshotInventory.length ? `- Snapshot files: ${snapshotInventory.length}\n` : ''}- Project Markdown outside skills: ${projectMarkdown.length}\n- Source fingerprint: \`${sourceFingerprint}\`\n- Fingerprint changed since previous run: ${changed === null ? 'initial run' : changed ? 'yes' : 'no'}\n- Regenerated: docs/FULL-BOOK.md, docs/SKILL-INDEX.md, docs/CONTENT-INDEX.md, docs/PROJECT-INVENTORY.md, docs/ASSETS-INDEX.md, BOOK-STATE.json, ${WITH_SNAPSHOT ? 'project-snapshot/, ' : ''}skills/\n- Original project modified: no\n- Secrets intentionally excluded: yes\n\n### Source git status at sync\n\n\`\`\`text\n${git || '(clean)'}\n\`\`\`\n`;
 fs.appendFileSync(updatesPath, updateEntry);
 
 console.log(JSON.stringify(state, null, 2));

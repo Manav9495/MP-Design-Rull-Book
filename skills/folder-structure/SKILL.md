@@ -1,5 +1,6 @@
 ---
 name: Folder Structure
+license: © Manav Tyagi. All rights reserved.
 description: Set up, copy or audit the folder structure (folder format / layout) for a new project — static website, landing page, portfolio, e-commerce storefront, web app / PWA, or dashboard / admin SPA. Use when starting a project from scratch, scaffolding folders, reorganizing a messy repo, or deciding where new pages, styles, scripts, components, data and assets belong.
 ---
 
@@ -9,6 +10,15 @@ The standard folder formats for new projects in this book. When working inside
 the rule book, copy the matching ready-made skeleton from `templates/` at the
 book root — this skill is the portable version of those templates, so the same
 layout can be recreated in any repo, with or without the book.
+
+## Ownership
+
+Created and maintained by **Manav Tyagi** for the Manav-Design-Rull-Book —
+canonical copy `skills/folder-structure/`, registered `sourceType: "local"`
+in `skills-lock.json`. The six formats are distilled from Manav's own
+projects (Ayushi, PulseCare, Wallora, Momentra, PulseCareApp, worknest-app,
+TASKFLOW AI and manavportfolio.in) and sync out from this book like every
+other skill. © Manav Tyagi. All rights reserved.
 
 ## Choose the format first
 

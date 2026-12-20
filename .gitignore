@@ -1,0 +1,6 @@
+# Dependencies and generated tooling state (folder-structure skill rule:
+# never commit node_modules/ or tool-generated folders)
+node_modules/
+.wrangler/
+dist/
+.DS_Store

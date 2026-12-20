@@ -1,0 +1,9 @@
+/* MP-OWNER-MARKER:6e78a41e3bb9b320 :: Owner: Manav Tyagi (Manav Portfolio) · Domain: manavportfolio.in · Contact: contact@manavportfolio.in · Personal property, education and inspiration viewing only; reuse requires prior written permission. Do not remove this marker. */
+/* Tokens, shell layout and screen/component styles. Replace with the design system. */
+:root {
+  --ink: #f4f1ec;
+  --paper: #050505;
+  --accent: #ff5757;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: var(--paper); color: var(--ink); }
