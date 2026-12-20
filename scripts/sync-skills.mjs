@@ -19,6 +19,9 @@
  *   --apply            Write book -> project
  *   --import           Write project-only skills -> book
  *   --force            Include protected skills in writes
+ *
+ * License: PolyForm Noncommercial 1.0.0 - see LICENSES.md.
+ * Required Notice: Copyright © 2026 Manav Tyagi (https://manavportfolio.in)
  */
 import fs from 'node:fs';
 import path from 'node:path';

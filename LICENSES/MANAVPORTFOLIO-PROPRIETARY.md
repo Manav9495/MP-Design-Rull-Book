@@ -1,21 +1,76 @@
-ManavPortfolio Proprietary License
+# ManavPortfolio Proprietary License
 
-Copyright (c) 2026 Manav Tyagi (Manav Portfolio, manavportfolio.in). All rights reserved.
+**Project:** Manav Design Rule Book  
+**Description:** Design rule book and canonical skill registry.
 
-This repository and the work it contains are published under the manavportfolio.in domain
-and are the property of Manav Portfolio.
+Copyright © 2026 Manav Tyagi (ManavPortfolio.in). All Rights Reserved.
 
-UI/UX case studies, product design concepts and design systems in this repository are
-imaginary concept projects created by Manav Tyagi from his professional experience.
-Project names, screens, copy and visual design are proprietary to Manav Portfolio.
+## 1. Ownership
 
-Unless otherwise stated in writing, no part of this work may be copied, reproduced,
-republished, adapted, distributed or used commercially without prior written permission.
+Original materials independently created by Manav Tyagi and published through ManavPortfolio.in are protected by applicable intellectual property and copyright laws.
 
-Educational and inspirational use is welcome: you may view, study and take
-inspiration from this portfolio for learning purposes. Copying screens, code
-or copy into your own work, redistribution and commercial use are not permitted
-without prior written permission - contact contact@manavportfolio.in first.
+These materials may include original:
+- UI/UX designs and product concepts.
+- Design systems and visual guidelines.
+- AI instructions, prompts and workflows.
+- Documentation, templates and written resources.
+- Original illustrations and visual assets.
+- Independently developed source code.
 
-For licensing, collaboration or commercial use enquiries, contact:
-contact@manavportfolio.in
+The copyright ownership of individual materials is subject to their respective license notices.
+
+## 2. Project Concepts
+
+UI/UX case studies, product design concepts, interfaces and design explorations published in this repository may represent independently developed conceptual projects inspired by professional experience, industry research and creative exploration.
+
+Unless explicitly stated otherwise, these concepts are not official products, services or representations of third-party organizations.
+
+Original project names, creative content, visual designs and independently developed implementations are protected to the extent that they are owned by the copyright holder.
+
+## 3. Permitted Use
+
+Visitors may:
+- View and study publicly available materials.
+- Reference the repository for educational purposes.
+- Draw general inspiration from design approaches and methodologies.
+- Share links to the original repository with appropriate attribution.
+
+These permissions do not grant ownership or reproduction rights over original creative materials.
+
+## 4. Restricted Use
+
+Unless expressly permitted by an applicable license or prior written authorization, you may not:
+- Copy or reproduce original designs and creative materials.
+- Republish or redistribute proprietary content.
+- Reuse original visual assets or design components.
+- Commercially exploit proprietary materials.
+- Claim original work as your own.
+- Remove applicable copyright and attribution notices.
+
+## 5. Third-Party Materials
+
+This repository may contain or reference third-party skills, documentation, icons, illustrations, images, fonts, scripts, libraries and other resources.
+
+Such materials remain the property of their respective authors and rights holders and are governed by their original licenses and terms.
+
+This license does not override, replace or restrict any applicable third-party license.
+
+## 6. Separate Licensing Terms
+
+Certain repository materials may be distributed under separate licenses, including Creative Commons licenses, software licenses and third-party licenses.
+
+The applicable license specified for an individual file, directory or resource takes precedence for that material.
+
+## 7. Commercial Permissions
+
+Commercial reproduction, redistribution, adaptation or exploitation of original proprietary materials requires prior written authorization from the copyright holder.
+
+For licensing, collaboration and commercial permissions, contact:
+
+**Manav Tyagi**  
+Website: https://manavportfolio.in  
+Email: contact@manavportfolio.in
+
+---
+
+© 2026 ManavPortfolio.in. All Rights Reserved, subject to applicable third-party rights and separate licensing terms.

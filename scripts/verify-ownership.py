@@ -6,6 +6,9 @@ when files are viewed or rendered, but present in the source. Run without
 arguments to verify every file still carries it; run with --stamp to
 (re)insert missing markers. Owner tooling for Manav Portfolio
 (manavportfolio.in, contact@manavportfolio.in).
+
+License: PolyForm Noncommercial 1.0.0 - see LICENSES.md.
+Required Notice: Copyright © 2026 Manav Tyagi (https://manavportfolio.in)
 """
 import hashlib
 import sys

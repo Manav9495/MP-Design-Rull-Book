@@ -3,6 +3,10 @@
 Directory-wise record of every third-party resource and its license.
 Audited 2026-12-21.
 
+Some upstream skills ship a short `LICENSE.txt` pointer that refers to *their own*
+repository root license. Those pointers are kept exactly as received. The full
+text each one refers to is stored in `LICENSES/third-party/` and listed below.
+
 | Skill directory | Upstream project | License | Official reference | Stored text |
 |---|---|---|---|---|
 | `skills/21st-ai/` | 21st.dev Magic MCP | ISC | https://github.com/21st-dev/magic-mcp | `LICENSES/third-party/21st-dev-magic-mcp-ISC.txt` |
@@ -68,17 +72,24 @@ Audited 2026-12-21.
 
 ## Derived skills kept in this book
 
-| Skill directory | Origin | Status |
-|---|---|---|
-| `skills/prism/` | Vanilla port of React Bits "Prism" (David Haz, MIT + Commons Clause) | Needs manual review - registered as local but third-party-derived |
-| `skills/light-tunnel/` | React Bits "LightTunnel" (David Haz, MIT + Commons Clause) | Needs manual review - registered as local but third-party-derived |
+| Skill directory | Origin | License | Stored text |
+|---|---|---|---|
+| `skills/prism/` | Vanilla port of React Bits "Prism" by David Haz | MIT + Commons Clause License Condition v1.0 (upstream terms retained) | `LICENSES/third-party/DavidHDev-react-bits-MIT-Commons-Clause.md` |
+| `skills/light-tunnel/` | Port of React Bits "LightTunnel" by David Haz | MIT + Commons Clause License Condition v1.0 (upstream terms retained) | `LICENSES/third-party/DavidHDev-react-bits-MIT-Commons-Clause.md` |
+
+The Manav-written documentation around these two skills belongs to Manav
+Portfolio, but the derived code stays under the React Bits terms. Neither is
+covered by CC BY-NC or PolyForm.
 
 ## Needs manual ownership verification
 
 | Resource | Why |
 |---|---|
 | `skills/unslop/` | Upstream CC BY 4.0 text names no copyright holder; the creator is recorded as heyDamir only from the repository. |
-| Images, icons and fonts inside third-party skill folders | 50 jpg, 5 webp, 5 svg, 4 gif and font files are bundled by upstream skills; their individual ownership is not verified here. Covered by the upstream skill licenses until confirmed. |
+| `skills/seo-content-brief/LICENSE.txt` | Upstream pointer names `puneetindersingh` as copyright holder, unlike the other Claude SEO skills (`AgriciDaniel`). Confirm before reuse. |
+| `skills/hallmark/references/themes/*.jpg` | 50 theme preview images with no per-image credit. The upstream `photos.json` documents its Wikimedia photo library separately; these previews may not come from it. Covered by the Hallmark MIT license until confirmed. |
+| `skills/geo-optimizer/src/geo_optimizer/cli/report_assets/stack-sans-*.woff2` | Two `Stack Sans` font files with no bundled font license. Fonts are often licensed separately from the code; confirm the font license. |
+| `skills/geo-optimizer/assets/*`, `skills/unslop/references/refs/*.webp` | Images, icons, GIFs and SVG logos bundled by upstream skills; individual ownership is not verified here. Covered by the upstream skill licenses until confirmed. |
 | Reel-derived skills (`footer-animations`, `menu-animations`, `page-transitions`, `button-microinteractions`, `motion-effects`, `text-animations`, `service-section-patterns`, `hero-section-patterns`, `premium-web-effects`, `loading-animations`, `theme-switching`, `design-reference-workflow`, `agent-design-toolkit`) | Distilled from public Instagram captions; creators are credited in each skill's Sources section. Confirm this counts as original expression before asserting sole ownership. |
 | `skills/lightfall/` | Manav Tyagi's own shader extracted from manavportfolio.in - confirm ownership before an open license. |
 | `skills/folder-structure/`, `skills/sliced-letters/` | Manav's own work; already carry "© Manav Tyagi. All rights reserved." frontmatter. |

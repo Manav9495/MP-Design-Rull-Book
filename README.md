@@ -128,7 +128,12 @@ were created by other people. Commercial licensing enquiries go to
 **Manav Tyagi** at [contact@manavportfolio.in](mailto:contact@manavportfolio.in).
 
 The complete texts are in [`LICENSES/`](LICENSES/) and the structure is
-explained in [`LICENSES.md`](LICENSES.md).
+explained in [`LICENSES.md`](LICENSES.md). For PolyForm Noncommercial, the
+required notice is:
+
+```text
+Required Notice: Copyright © 2026 Manav Tyagi (https://manavportfolio.in)
+```
 
 Copyright © 2026 Manav Tyagi · https://manavportfolio.in · contact@manavportfolio.in · Maintained by ManavPortfolio.in
 
@@ -136,19 +141,18 @@ Copyright © 2026 Manav Tyagi · https://manavportfolio.in · contact@manavportf
 
 **Property of [manavportfolio.in](https://manavportfolio.in)**
 
-## Licences
+### Licence pages on the portfolio
 
-This repository is governed by the licence in the root [`LICENSE`](LICENSE) file
-(ManavPortfolio Proprietary). Other Manav Portfolio licences are maintained on the
-portfolio and apply only as described for this project below — they do not all
-govern the same files at the same time.
+| Licence | Page |
+| --- | --- |
+| ManavPortfolio Proprietary | [licensing-proprietary](https://manavportfolio.in/licensing-proprietary.html) |
+| PolyForm Noncommercial | [licensing-polyform](https://manavportfolio.in/licensing-polyform.html) |
+| CC BY-NC 4.0 | [licensing-cc-by-nc](https://manavportfolio.in/licensing-cc-by-nc.html) |
+| CC BY-NC-ND 4.0 | [licensing-cc-by-nc-nd](https://manavportfolio.in/licensing-cc-by-nc-nd.html) |
 
-| Licence | How it applies to this project | Details |
-| --- | --- | --- |
-| ManavPortfolio Proprietary | Book structure, curation, branding and presentation are Manav Portfolio property. Educational and inspirational viewing is welcome; reuse requires prior written permission. | [licensing-proprietary](https://manavportfolio.in/licensing-proprietary.html) |
-| PolyForm Noncommercial | Website rendering code for this book may be run, copied and modified for noncommercial purposes. Commercial use requires prior written permission. | [licensing-polyform](https://manavportfolio.in/licensing-polyform.html) |
-| CC BY-NC 4.0 | The skills and prompt collections in this repository are shared under CC BY-NC 4.0 — reuse noncommercially with attribution to Manav Portfolio. | [licensing-cc-by-nc](https://manavportfolio.in/licensing-cc-by-nc.html) |
-| CC BY-NC-ND 4.0 | Reference only — applies to original illustrations if any are added to this repository. | [licensing-cc-by-nc-nd](https://manavportfolio.in/licensing-cc-by-nc-nd.html) |
+These pages describe the Manav Portfolio licence family. Which licence applies
+to a given file in this repository is decided by the table above, and
+third-party material always follows its upstream licence.
 
 For licensing or collaboration enquiries, write to
 [contact@manavportfolio.in](mailto:contact@manavportfolio.in).

@@ -10,13 +10,16 @@ Maintained by ManavPortfolio.in
 
 ## 1 · Primary licenses
 
-| Content | License | Text |
-|---|---|---|
-| Book structure, creative curation, branding, proprietary creative materials | ManavPortfolio Proprietary License | [`MANAVPORTFOLIO-PROPRIETARY.md`](LICENSES/MANAVPORTFOLIO-PROPRIETARY.md) |
-| Original AI agent skills, `SKILL.md` instructions, prompts, workflows, design guidelines, written documentation | CC BY-NC 4.0 | [`CC-BY-NC-4.0.txt`](LICENSES/CC-BY-NC-4.0.txt) |
-| Original website rendering code, JavaScript, Python scripts and software utilities | PolyForm Noncommercial 1.0.0 | [`POLYFORM-NONCOMMERCIAL-1.0.0.txt`](LICENSES/POLYFORM-NONCOMMERCIAL-1.0.0.txt) |
-| Original illustrations and visual creative works | CC BY-NC-ND 4.0 | [`CC-BY-NC-ND-4.0.txt`](LICENSES/CC-BY-NC-ND-4.0.txt) |
-| Third-party skills, images, icons, fonts, scripts and libraries | Their original licenses | [`THIRD-PARTY-NOTICES.md`](THIRD-PARTY-NOTICES.md) · [`THIRD-PARTY-LICENSES.md`](THIRD-PARTY-LICENSES.md) |
+| Content | License | Text | Official source |
+|---|---|---|---|
+| Book structure, creative curation, branding, proprietary creative materials | ManavPortfolio Proprietary License | [`MANAVPORTFOLIO-PROPRIETARY.md`](LICENSES/MANAVPORTFOLIO-PROPRIETARY.md) (identical to the root [`LICENSE`](LICENSE)) | This repository - custom license, not open source |
+| Original AI agent skills, `SKILL.md` instructions, prompts, workflows, design guidelines, written documentation | CC BY-NC 4.0 | [`CC-BY-NC-4.0.txt`](LICENSES/CC-BY-NC-4.0.txt) | https://creativecommons.org/licenses/by-nc/4.0/ |
+| Original website rendering code, JavaScript, Python scripts and software utilities | PolyForm Noncommercial 1.0.0 | [`POLYFORM-NONCOMMERCIAL-1.0.0.txt`](LICENSES/POLYFORM-NONCOMMERCIAL-1.0.0.txt) | https://polyformproject.org/licenses/noncommercial/1.0.0/ |
+| Original illustrations and visual creative works | CC BY-NC-ND 4.0 | [`CC-BY-NC-ND-4.0.txt`](LICENSES/CC-BY-NC-ND-4.0.txt) | https://creativecommons.org/licenses/by-nc-nd/4.0/ |
+| Third-party skills, images, icons, fonts, scripts and libraries | Their original licenses | [`THIRD-PARTY-NOTICES.md`](THIRD-PARTY-NOTICES.md) · [`THIRD-PARTY-LICENSES.md`](THIRD-PARTY-LICENSES.md) · [`LICENSES/third-party/`](LICENSES/third-party/) | Each upstream repository |
+
+The CC and PolyForm files in `LICENSES/` are the complete official texts,
+kept verbatim. Do not edit them.
 
 ## 2 · What each license allows
 
@@ -37,6 +40,8 @@ Maintained by ManavPortfolio.in
 2. **Original material** follows the content-specific license in the table above.
 3. **Anything not covered** falls under the root [`LICENSE`](LICENSE)
    (ManavPortfolio Proprietary License).
+4. `MP-OWNER-MARKER` notices identify the owner of a file. They do not remove
+   or narrow any right granted by an applicable license.
 
 ## 4 · Required Notice (PolyForm Noncommercial)
 
@@ -54,13 +59,23 @@ Licensed CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/)
 Changes were made (if any).
 ```
 
-## 6 · Commercial licensing
+## 6 · Third-party license texts
+
+- The complete upstream texts are stored in
+  [`LICENSES/third-party/`](LICENSES/third-party/) and indexed, directory by
+  directory, in [`THIRD-PARTY-LICENSES.md`](THIRD-PARTY-LICENSES.md).
+- Some upstream skills ship a short `LICENSE.txt` pointer that refers to
+  *their own* repository root license. Those pointers are kept as received;
+  the full text each one refers to is stored in `LICENSES/third-party/`.
+- Upstream copyright and permission notices are never removed or replaced.
+
+## 7 · Commercial licensing
 
 Commercial use of the code, design system or skills is not covered by the
 noncommercial licenses above. For a commercial license, contact
 [contact@manavportfolio.in](mailto:contact@manavportfolio.in).
 
-## 7 · No warranty
+## 8 · No warranty
 
 All material is provided "as is", without warranty of any kind. See the full
 text of each license for the disclaimer of warranties and limitation of

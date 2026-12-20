@@ -118,6 +118,7 @@ Copyright © 2026 Manav Tyagi · https://manavportfolio.in · contact@manavportf
 - **Required attribution:** Retain the MIT copyright notice and permission notice.
 - **License text:** [`LICENSES/third-party/AgriciDaniel-claude-seo-MIT.txt`](LICENSES/third-party/AgriciDaniel-claude-seo-MIT.txt)
 - **Also bundled at:** `skills/<seo-skill>/LICENSE.txt (pointer file)`
+- **Exception needing review:** the upstream pointer `skills/seo-content-brief/LICENSE.txt` names **puneetindersingh** as the copyright holder, not AgriciDaniel. It is kept exactly as received; confirm the holder before reuse.
 - **Skills (29):** skills/seo/<br>skills/seo-agentic/<br>skills/seo-audit/<br>skills/seo-backlinks/<br>skills/seo-bing/<br>skills/seo-cluster/<br>skills/seo-competitor-pages/<br>skills/seo-content/<br>skills/seo-content-brief/<br>skills/seo-dataforseo/<br>skills/seo-drift/<br>skills/seo-ecommerce/<br>skills/seo-flow/<br>skills/seo-geo/<br>skills/seo-google/<br>skills/seo-hreflang/<br>skills/seo-image-gen/<br>skills/seo-images/<br>skills/seo-local/<br>skills/seo-maps/<br>skills/seo-page/<br>skills/seo-plan/<br>skills/seo-posthog/<br>skills/seo-programmatic/<br>skills/seo-schema/<br>skills/seo-shopify/<br>skills/seo-sitemap/<br>skills/seo-sxo/<br>skills/seo-technical/
 
 ## React Bits
@@ -147,3 +148,22 @@ Skills written for this book: skills/agent-design-toolkit/<br>skills/button-micr
 
 These are licensed under the Manav Portfolio terms in
 [`LICENSES.md`](LICENSES.md), not by the upstream licenses above.
+
+The registry marks 19 skill directories as local (`sourceType: "local"`). The
+17 skills listed above are recorded as Manav Portfolio originals, with the
+ownership questions noted in [`THIRD-PARTY-LICENSES.md`](THIRD-PARTY-LICENSES.md).
+Two more local entries are
+derived from React Bits and keep the upstream terms: `skills/prism/` (React Bits
+Prism) and `skills/light-tunnel/` (React Bits LightTunnel). `skills/lightfall/`
+is Manav's own portfolio shader, but its ownership should be confirmed before
+relying on an open license. See [`THIRD-PARTY-LICENSES.md`](THIRD-PARTY-LICENSES.md).
+
+## Bundled media
+
+The binary media in this repository sit inside third-party skills: the JPEG
+theme previews in `skills/hallmark/references/themes/`, the images and two
+`Stack Sans` woff2 fonts in `skills/geo-optimizer/`, and the WebP reference
+images in `skills/unslop/`. They are distributed as part of those skills under
+the upstream licenses above. Individual image and font ownership has not been
+verified; see the manual-review table in
+[`THIRD-PARTY-LICENSES.md`](THIRD-PARTY-LICENSES.md).

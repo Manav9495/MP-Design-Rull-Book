@@ -9,6 +9,9 @@
  *
  * The original project is read, never modified. Secrets, VCS data, caches,
  * dependency folders, logs, and OS metadata are excluded.
+ *
+ * License: PolyForm Noncommercial 1.0.0 - see LICENSES.md.
+ * Required Notice: Copyright © 2026 Manav Tyagi (https://manavportfolio.in)
  */
 import fs from 'node:fs';
 import path from 'node:path';

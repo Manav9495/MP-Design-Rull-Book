@@ -6,6 +6,12 @@ Starter folder structures for new projects, kept in this book next to the skills
 Copy a template into `Projects/`, rename it, and build inside it — the folders
 stay, the placeholder files are yours to replace.
 
+The code in these templates is licensed under **PolyForm Noncommercial 1.0.0**
+(see the root [`LICENSES.md`](../LICENSES.md)); the documentation is CC BY-NC 4.0.
+Commercial use needs a written license from Manav Tyagi.
+
+Required Notice: Copyright © 2026 Manav Tyagi (https://manavportfolio.in)
+
 ## Templates
 
 | Template | Use it for | Based on |
