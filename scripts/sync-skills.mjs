@@ -46,7 +46,7 @@ const FORCE = flag('force');
 
 // Skills that differ on purpose and must not be overwritten without --force.
 const PROTECTED = [{ project: 'WorkNest', skill: 'apple-design' }];
-const SKILL_LOCATIONS = ['skills', '.agents/skills'];
+const SKILL_LOCATIONS = ['skills', '.agents/skills', '.opencode/skills'];
 
 function readdirDirs(dir) {
   if (!fs.existsSync(dir)) return [];
