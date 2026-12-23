@@ -4,7 +4,7 @@ This repository bundles skills and resources created by other people. Each one
 keeps its own license and attribution - nothing here relicenses third-party
 work under Manav Portfolio terms.
 
-Audited: 2026-12-21 · 79 registered skills ·
+Audited: 2026-12-24 · 122 registered skills ·
 License texts verified from the upstream repositories and stored in
 [`LICENSES/third-party/`](LICENSES/third-party/).
 
@@ -25,6 +25,10 @@ Copyright © 2026 Manav Tyagi · https://manavportfolio.in · contact@manavportf
 | [Claude SEO](https://github.com/AgriciDaniel/claude-seo) | MIT | 29 |
 | [React Bits](https://github.com/DavidHDev/react-bits) | MIT + Commons Clause License Condition v1.0 | 1 |
 | [Unslop](https://github.com/heydamir/unslop) | CC BY 4.0 | 1 |
+| [Anthropic Skills](https://github.com/anthropics/skills) | Apache 2.0 | 18 |
+| [Vercel Agent Skills](https://github.com/vercel-labs/agent-skills) | MIT | 9 |
+| [Superpowers](https://github.com/obra/superpowers) | MIT | 15 |
+| [Impeccable](https://github.com/pbakaus/impeccable) | Apache 2.0 | 1 |
 
 ## 21st.dev Magic MCP
 
@@ -142,6 +146,48 @@ Copyright © 2026 Manav Tyagi · https://manavportfolio.in · contact@manavportf
 - **License text:** [`LICENSES/third-party/heydamir-unslop-CC-BY-4.0.txt`](LICENSES/third-party/heydamir-unslop-CC-BY-4.0.txt)
 - **Skills (1):** skills/unslop/
 
+## Anthropic Skills
+
+- **Creator / organization:** Anthropic
+- **Source:** https://github.com/anthropics/skills
+- **License:** Apache 2.0
+- **Copyright:** (no copyright notice is published in the upstream license text)
+- **Required attribution:** Retain the copyright and permission notices (where published) and state changes when modifying.
+- **License text:** [`LICENSES/third-party/anthropics-skills-Apache-2.0.txt`](LICENSES/third-party/anthropics-skills-Apache-2.0.txt)
+- **Also bundled at:** `LICENSE` inside each imported skill
+- **Skills (18):** skills/academy-guide/<br>skills/algorithmic-art/<br>skills/brand-guidelines/<br>skills/canvas-design/<br>skills/claude-api/<br>skills/discernment-nudge/<br>skills/docx/<br>skills/frontend-design/<br>skills/internal-comms/<br>skills/mcp-builder/<br>skills/pdf/<br>skills/pptx/<br>skills/skill-creator/<br>skills/slack-gif-creator/<br>skills/theme-factory/<br>skills/web-artifacts-builder/<br>skills/webapp-testing/<br>skills/xlsx/
+
+## Vercel Agent Skills
+
+- **Creator / organization:** Vercel Labs
+- **Source:** https://github.com/vercel-labs/agent-skills
+- **License:** MIT
+- **Copyright:** (no copyright notice was published upstream)
+- **Required attribution:** Retain the copyright and permission notices (where published) and state changes when modifying.
+- **License text:** [`LICENSES/third-party/vercel-labs-agent-skills-MIT.txt`](LICENSES/third-party/vercel-labs-agent-skills-MIT.txt)
+- **Skills (9):** skills/composition-patterns/<br>skills/deploy-to-vercel/<br>skills/react-best-practices/<br>skills/react-native-skills/<br>skills/react-view-transitions/<br>skills/vercel-cli-with-tokens/<br>skills/vercel-optimize/<br>skills/web-design-guidelines/<br>skills/writing-guidelines/
+
+## Superpowers
+
+- **Creator / organization:** Jesse Vincent
+- **Source:** https://github.com/obra/superpowers
+- **License:** MIT
+- **Copyright:** Copyright (c) 2025 Jesse Vincent
+- **Required attribution:** Retain the copyright and permission notices (where published) and state changes when modifying.
+- **License text:** [`LICENSES/third-party/obra-superpowers-MIT.txt`](LICENSES/third-party/obra-superpowers-MIT.txt)
+- **Skills (15):** skills/brainstorming/<br>skills/diagnosing-superpowers/<br>skills/dispatching-parallel-agents/<br>skills/executing-plans/<br>skills/finishing-a-development-branch/<br>skills/receiving-code-review/<br>skills/requesting-code-review/<br>skills/subagent-driven-development/<br>skills/systematic-debugging/<br>skills/test-driven-development/<br>skills/using-git-worktrees/<br>skills/using-superpowers/<br>skills/verification-before-completion/<br>skills/writing-plans/<br>skills/writing-skills/
+
+## Impeccable
+
+- **Creator / organization:** pbakaus
+- **Source:** https://github.com/pbakaus/impeccable
+- **License:** Apache 2.0
+- **Copyright:** (no copyright notice is published in the upstream license text)
+- **Required attribution:** Retain the copyright and permission notices (where published) and state changes when modifying.
+- **License text:** [`LICENSES/third-party/pbakaus-impeccable-Apache-2.0.txt`](LICENSES/third-party/pbakaus-impeccable-Apache-2.0.txt)
+- **Upstream NOTICE:** platform reference files are distilled from ehmo/platform-design-skills (MIT) - https://github.com/ehmo/platform-design-skills
+- **Skills (1):** skills/impeccable/
+
 ## Manav Portfolio original work
 
 Skills written for this book: skills/agent-design-toolkit/<br>skills/button-microinteractions/<br>skills/design-reference-workflow/<br>skills/folder-structure/<br>skills/footer-animations/<br>skills/hero-section-patterns/<br>skills/lightfall/<br>skills/loading-animations/<br>skills/menu-animations/<br>skills/motion-effects/<br>skills/page-transitions/<br>skills/premium-web-effects/<br>skills/project-licensing/<br>skills/service-section-patterns/<br>skills/sliced-letters/<br>skills/text-animations/<br>skills/theme-switching/
@@ -149,7 +195,7 @@ Skills written for this book: skills/agent-design-toolkit/<br>skills/button-micr
 These are licensed under the Manav Portfolio terms in
 [`LICENSES.md`](LICENSES.md), not by the upstream licenses above.
 
-The registry marks 19 skill directories as local (`sourceType: "local"`). The
+The registry marks 62 skill directories as local (`sourceType: "local"`). The
 17 skills listed above are recorded as Manav Portfolio originals, with the
 ownership questions noted in [`THIRD-PARTY-LICENSES.md`](THIRD-PARTY-LICENSES.md).
 Two more local entries are
@@ -157,6 +203,11 @@ derived from React Bits and keep the upstream terms: `skills/prism/` (React Bits
 Prism) and `skills/light-tunnel/` (React Bits LightTunnel). `skills/lightfall/`
 is Manav's own portfolio shader, but its ownership should be confirmed before
 relying on an open license. See [`THIRD-PARTY-LICENSES.md`](THIRD-PARTY-LICENSES.md).
+
+43 of those local entries are upstream skills imported as canonical copies (Anthropic
+Skills, Vercel Agent Skills, Superpowers, Impeccable). Their `source` field still names
+the upstream repository and they stay under the upstream licenses above;
+`sourceType: "local"` only means the book keeps the canonical copy.
 
 ## Bundled media
 

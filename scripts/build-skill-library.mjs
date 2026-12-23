@@ -1112,7 +1112,7 @@ for (const rel of DOC_FILES) {
       ? null
       : `Large generated file (${Math.round(stat.size / 1024)} KB) · open it in the repository.`,
     headings: textFile ? fileHeadings(raw) : [],
-    linkPath: `./${rel}`,
+    linkPath: `/${rel}`,
     baseDir: path.dirname(rel) === '.' ? '' : path.dirname(rel),
   });
 }
@@ -1150,7 +1150,7 @@ for (const name of fs.readdirSync(path.join(ROOT, 'templates'))) {
     headings: fileHeadings(readme),
     files,
     fileContents: contents,
-    linkPath: `./templates/${name}`,
+    linkPath: `/templates/${name}`,
     baseDir: `templates/${name}`,
   });
 }
@@ -1192,7 +1192,7 @@ for (const rel of [...new Set(LICENSE_PATHS)]) {
     content: textFile ? raw : null,
     contentNote: textFile ? null : 'Binary license file.',
     headings: textFile ? fileHeadings(raw) : [],
-    linkPath: `./${rel}`,
+    linkPath: `/${rel}`,
     baseDir: path.dirname(rel) === '.' ? '' : path.dirname(rel),
     licensePath: rel,
   });
@@ -1217,7 +1217,7 @@ for (const abs of walkFiles(path.join(ROOT, 'scripts'))) {
     content: raw,
     contentNote: null,
     headings: [],
-    linkPath: `./${rel}`,
+    linkPath: `/${rel}`,
     baseDir: 'scripts',
   });
 }
@@ -1246,7 +1246,7 @@ for (const name of fs.readdirSync(path.join(ROOT, 'assets'))) {
     headings: [],
     files,
     fileContents: {},
-    linkPath: `./assets/${name}`,
+    linkPath: `/assets/${name}`,
     baseDir: `assets/${name}`,
     empty: real.length === 0,
   });
@@ -1275,7 +1275,7 @@ function repoResolver(baseDir = '') {
     }
     if (exists(target)) {
       const suffix = hash ? `#${hash}` : '';
-      return { href: `./${encodePath(target)}${suffix}`, external: false };
+      return { href: `/${encodePath(target)}${suffix}`, external: false };
     }
     return { href: raw, external: false };
   };
@@ -1298,7 +1298,7 @@ for (const r of resourceDefs) {
       resolveImage: (src) => {
         if (/^https?:/i.test(src)) return { src, external: true };
         const target = toPosix(path.normalize(path.join(r.baseDir || '', src)));
-        return { src: exists(target) ? `./${encodePath(target)}` : src, external: false };
+        return { src: exists(target) ? `/${encodePath(target)}` : src, external: false };
       },
       headings,
     });
@@ -1349,10 +1349,10 @@ function skillFileResolver(skill) {
       return { href: `#/resource/${encodeURIComponent(resourceByPath.get(targetRel))}`, external: false };
     }
     if (exists(targetRel)) {
-      return { href: `./${encodePath(targetRel)}${hash ? `#${hash}` : ''}`, external: false };
+      return { href: `/${encodePath(targetRel)}${hash ? `#${hash}` : ''}`, external: false };
     }
     if (fs.existsSync(path.join(dirAbs, localRel))) {
-      return { href: `./skills/${encodeURIComponent(skill.id)}/${encodePath(localRel)}`, external: false };
+      return { href: `/skills/${encodeURIComponent(skill.id)}/${encodePath(localRel)}`, external: false };
     }
     return { href: raw, external: false };
   };
@@ -1373,7 +1373,7 @@ for (const skill of skillRecords.values()) {
     resolveImage: (src) => {
       if (/^https?:/i.test(src)) return { src, external: true };
       const target = toPosix(path.normalize(path.join('skills', skill.id, src)));
-      return { src: exists(target) ? `./${encodePath(target)}` : src, external: false };
+      return { src: exists(target) ? `/${encodePath(target)}` : src, external: false };
     },
     headings,
   });

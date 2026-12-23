@@ -1601,7 +1601,7 @@
     const chunk = window.MP_SKILLS?.[id];
     const fileData = chunk?.files?.[filePath];
     const image = IMAGE_EXT.has(file.ext);
-    const rawHref = `./skills/${encodePath(skill.id)}/${encodePath(filePath)}`;
+    const rawHref = `/skills/${encodePath(skill.id)}/${encodePath(filePath)}`;
     let body = '';
     if (image) {
       body = `<div class="file-image-wrap"><img class="file-image" src="${attr(rawHref)}" alt="${attr(basename(filePath))}" loading="lazy"></div>`;
@@ -1782,7 +1782,7 @@
           <p style="margin:6px 0 0;font:10.5px var(--mono);color:var(--faint);overflow-wrap:break-word">${pathHtml(r.path)}</p>
         </div>
         <div class="resource-actions">
-          <a class="btn small" href="./${encodePath(r.path)}" target="_blank" rel="noopener">${icon('arrow-up-right')} ${isDir ? 'Open folder' : 'Raw file'}</a>
+          <a class="btn small" href="/${encodePath(r.path)}" target="_blank" rel="noopener">${icon('arrow-up-right')} ${isDir ? 'Open folder' : 'Raw file'}</a>
           <button class="btn small" type="button" data-copy-value="${attr(r.path)}">${icon('copy')} Copy path</button>
         </div>
       </div>
@@ -1805,7 +1805,7 @@
     if (r.kind === 'asset-directory') {
       const images = (r.files || []).filter((f) => IMAGE_EXT.has(f.ext));
       return images.length
-        ? `<div class="asset-grid">${images.map((f) => `<a class="asset-card" href="./assets/${encodePath(f.path)}" target="_blank" rel="noopener"><img src="./assets/${encodePath(f.path)}" alt="" loading="lazy"><span>${e(f.path)}</span></a>`).join('')}</div>`
+        ? `<div class="asset-grid">${images.map((f) => `<a class="asset-card" href="/${encodePath(((r.baseDir || "") + "/" + f.path).replace(/^\/+/, ""))}" target="_blank" rel="noopener"><img src="/${encodePath(((r.baseDir || "") + "/" + f.path).replace(/^\/+/, ""))}" alt="" loading="lazy"><span>${e(f.path)}</span></a>`).join('')}</div>`
         : emptyState('No artwork files', 'assets/skill-art is present but empty.', 'image');
     }
     if (r.kind === 'license') {
@@ -1818,7 +1818,7 @@
       const lang = r.ext === 'json' ? 'json' : r.ext === 'html' ? 'html' : r.ext === 'mjs' ? 'javascript' : r.ext === 'py' ? 'python' : r.ext || 'text';
       return codeBlock(r.content, lang, true);
     }
-    return `<div class="callout">${icon('info')}<div><strong>Content not embedded</strong><p>${e(r.contentNote || 'This file is available in the repository but not embedded in the library data.')}</p><a href="./${encodePath(r.path)}" target="_blank" rel="noopener">Open the raw file ${icon('external')}</a></div></div>
+    return `<div class="callout">${icon('info')}<div><strong>Content not embedded</strong><p>${e(r.contentNote || 'This file is available in the repository but not embedded in the library data.')}</p><a href="/${encodePath(r.path)}" target="_blank" rel="noopener">Open the raw file ${icon('external')}</a></div></div>
       ${r.headings?.length ? `<div class="panel"><div class="panel-head"><h3>${icon('book')} Outline</h3><span>${r.headings.length} headings</span></div><div class="panel-body">${r.headings.map((h) => `<div style="font-size:11px;margin:2px 0;padding-left:${Math.max(0, h.depth - 1) * 10}px;color:var(--muted)">${e(h.text)}</div>`).join('')}</div></div>` : ''}`;
   }
 
@@ -1989,7 +1989,7 @@
     if (!file) return '';
     const chunk = window.MP_SKILLS?.[skill.id];
     const fileData = chunk?.files?.[filePath];
-    const rawHref = `./skills/${encodePath(skill.id)}/${encodePath(filePath)}`;
+    const rawHref = `/skills/${encodePath(skill.id)}/${encodePath(filePath)}`;
     return `<div class="inspector-card">
         <div class="inspector-summary-head"><span class="skill-icon ${tone(filePath)}">${icon(fileIcon(file.kind))}</span><div><h3>${e(basename(filePath))}</h3><p>${e(file.lang)}</p></div></div>
         <p class="inspector-desc mono">${pathHtml(filePath)}</p>
@@ -2562,7 +2562,7 @@
     if (state.loadingSkills.has(id)) return state.loadingSkills.get(id);
     const promise = new Promise((resolve, reject) => {
       const script = document.createElement('script');
-      script.src = `./library/data/skills/${encodeURIComponent(id)}.js`;
+      script.src = `/library/data/skills/${encodeURIComponent(id)}.js`;
       script.async = true;
       script.onload = () => {
         const chunk = window.MP_SKILLS?.[id];

@@ -1,7 +1,7 @@
 # Third-Party Licenses - Directory Record
 
 Directory-wise record of every third-party resource and its license.
-Audited 2026-12-21.
+Audited 2026-12-24.
 
 Some upstream skills ship a short `LICENSE.txt` pointer that refers to *their own*
 repository root license. Those pointers are kept exactly as received. The full
@@ -69,6 +69,49 @@ text each one refers to is stored in `LICENSES/third-party/` and listed below.
 | `skills/seo-technical/` | Claude SEO | MIT | https://github.com/AgriciDaniel/claude-seo | `LICENSES/third-party/AgriciDaniel-claude-seo-MIT.txt` |
 | `skills/react-bits/` | React Bits | MIT + Commons Clause License Condition v1.0 | https://github.com/DavidHDev/react-bits | `LICENSES/third-party/DavidHDev-react-bits-MIT-Commons-Clause.md` |
 | `skills/unslop/` | Unslop | CC BY 4.0 | https://github.com/heydamir/unslop | `LICENSES/third-party/heydamir-unslop-CC-BY-4.0.txt` |
+| `skills/academy-guide/` | Anthropic Skills | Apache 2.0 | https://github.com/anthropics/skills | `LICENSES/third-party/anthropics-skills-Apache-2.0.txt` |
+| `skills/algorithmic-art/` | Anthropic Skills | Apache 2.0 | https://github.com/anthropics/skills | `LICENSES/third-party/anthropics-skills-Apache-2.0.txt` |
+| `skills/brand-guidelines/` | Anthropic Skills | Apache 2.0 | https://github.com/anthropics/skills | `LICENSES/third-party/anthropics-skills-Apache-2.0.txt` |
+| `skills/canvas-design/` | Anthropic Skills | Apache 2.0 | https://github.com/anthropics/skills | `LICENSES/third-party/anthropics-skills-Apache-2.0.txt` |
+| `skills/claude-api/` | Anthropic Skills | Apache 2.0 | https://github.com/anthropics/skills | `LICENSES/third-party/anthropics-skills-Apache-2.0.txt` |
+| `skills/discernment-nudge/` | Anthropic Skills | Apache 2.0 | https://github.com/anthropics/skills | `LICENSES/third-party/anthropics-skills-Apache-2.0.txt` |
+| `skills/docx/` | Anthropic Skills | Apache 2.0 | https://github.com/anthropics/skills | `LICENSES/third-party/anthropics-skills-Apache-2.0.txt` |
+| `skills/frontend-design/` | Anthropic Skills | Apache 2.0 | https://github.com/anthropics/skills | `LICENSES/third-party/anthropics-skills-Apache-2.0.txt` |
+| `skills/internal-comms/` | Anthropic Skills | Apache 2.0 | https://github.com/anthropics/skills | `LICENSES/third-party/anthropics-skills-Apache-2.0.txt` |
+| `skills/mcp-builder/` | Anthropic Skills | Apache 2.0 | https://github.com/anthropics/skills | `LICENSES/third-party/anthropics-skills-Apache-2.0.txt` |
+| `skills/pdf/` | Anthropic Skills | Apache 2.0 | https://github.com/anthropics/skills | `LICENSES/third-party/anthropics-skills-Apache-2.0.txt` |
+| `skills/pptx/` | Anthropic Skills | Apache 2.0 | https://github.com/anthropics/skills | `LICENSES/third-party/anthropics-skills-Apache-2.0.txt` |
+| `skills/skill-creator/` | Anthropic Skills | Apache 2.0 | https://github.com/anthropics/skills | `LICENSES/third-party/anthropics-skills-Apache-2.0.txt` |
+| `skills/slack-gif-creator/` | Anthropic Skills | Apache 2.0 | https://github.com/anthropics/skills | `LICENSES/third-party/anthropics-skills-Apache-2.0.txt` |
+| `skills/theme-factory/` | Anthropic Skills | Apache 2.0 | https://github.com/anthropics/skills | `LICENSES/third-party/anthropics-skills-Apache-2.0.txt` |
+| `skills/web-artifacts-builder/` | Anthropic Skills | Apache 2.0 | https://github.com/anthropics/skills | `LICENSES/third-party/anthropics-skills-Apache-2.0.txt` |
+| `skills/webapp-testing/` | Anthropic Skills | Apache 2.0 | https://github.com/anthropics/skills | `LICENSES/third-party/anthropics-skills-Apache-2.0.txt` |
+| `skills/xlsx/` | Anthropic Skills | Apache 2.0 | https://github.com/anthropics/skills | `LICENSES/third-party/anthropics-skills-Apache-2.0.txt` |
+| `skills/composition-patterns/` | Vercel Agent Skills | MIT | https://github.com/vercel-labs/agent-skills | `LICENSES/third-party/vercel-labs-agent-skills-MIT.txt` |
+| `skills/deploy-to-vercel/` | Vercel Agent Skills | MIT | https://github.com/vercel-labs/agent-skills | `LICENSES/third-party/vercel-labs-agent-skills-MIT.txt` |
+| `skills/react-best-practices/` | Vercel Agent Skills | MIT | https://github.com/vercel-labs/agent-skills | `LICENSES/third-party/vercel-labs-agent-skills-MIT.txt` |
+| `skills/react-native-skills/` | Vercel Agent Skills | MIT | https://github.com/vercel-labs/agent-skills | `LICENSES/third-party/vercel-labs-agent-skills-MIT.txt` |
+| `skills/react-view-transitions/` | Vercel Agent Skills | MIT | https://github.com/vercel-labs/agent-skills | `LICENSES/third-party/vercel-labs-agent-skills-MIT.txt` |
+| `skills/vercel-cli-with-tokens/` | Vercel Agent Skills | MIT | https://github.com/vercel-labs/agent-skills | `LICENSES/third-party/vercel-labs-agent-skills-MIT.txt` |
+| `skills/vercel-optimize/` | Vercel Agent Skills | MIT | https://github.com/vercel-labs/agent-skills | `LICENSES/third-party/vercel-labs-agent-skills-MIT.txt` |
+| `skills/web-design-guidelines/` | Vercel Agent Skills | MIT | https://github.com/vercel-labs/agent-skills | `LICENSES/third-party/vercel-labs-agent-skills-MIT.txt` |
+| `skills/writing-guidelines/` | Vercel Agent Skills | MIT | https://github.com/vercel-labs/agent-skills | `LICENSES/third-party/vercel-labs-agent-skills-MIT.txt` |
+| `skills/brainstorming/` | Superpowers | MIT | https://github.com/obra/superpowers | `LICENSES/third-party/obra-superpowers-MIT.txt` |
+| `skills/diagnosing-superpowers/` | Superpowers | MIT | https://github.com/obra/superpowers | `LICENSES/third-party/obra-superpowers-MIT.txt` |
+| `skills/dispatching-parallel-agents/` | Superpowers | MIT | https://github.com/obra/superpowers | `LICENSES/third-party/obra-superpowers-MIT.txt` |
+| `skills/executing-plans/` | Superpowers | MIT | https://github.com/obra/superpowers | `LICENSES/third-party/obra-superpowers-MIT.txt` |
+| `skills/finishing-a-development-branch/` | Superpowers | MIT | https://github.com/obra/superpowers | `LICENSES/third-party/obra-superpowers-MIT.txt` |
+| `skills/receiving-code-review/` | Superpowers | MIT | https://github.com/obra/superpowers | `LICENSES/third-party/obra-superpowers-MIT.txt` |
+| `skills/requesting-code-review/` | Superpowers | MIT | https://github.com/obra/superpowers | `LICENSES/third-party/obra-superpowers-MIT.txt` |
+| `skills/subagent-driven-development/` | Superpowers | MIT | https://github.com/obra/superpowers | `LICENSES/third-party/obra-superpowers-MIT.txt` |
+| `skills/systematic-debugging/` | Superpowers | MIT | https://github.com/obra/superpowers | `LICENSES/third-party/obra-superpowers-MIT.txt` |
+| `skills/test-driven-development/` | Superpowers | MIT | https://github.com/obra/superpowers | `LICENSES/third-party/obra-superpowers-MIT.txt` |
+| `skills/using-git-worktrees/` | Superpowers | MIT | https://github.com/obra/superpowers | `LICENSES/third-party/obra-superpowers-MIT.txt` |
+| `skills/using-superpowers/` | Superpowers | MIT | https://github.com/obra/superpowers | `LICENSES/third-party/obra-superpowers-MIT.txt` |
+| `skills/verification-before-completion/` | Superpowers | MIT | https://github.com/obra/superpowers | `LICENSES/third-party/obra-superpowers-MIT.txt` |
+| `skills/writing-plans/` | Superpowers | MIT | https://github.com/obra/superpowers | `LICENSES/third-party/obra-superpowers-MIT.txt` |
+| `skills/writing-skills/` | Superpowers | MIT | https://github.com/obra/superpowers | `LICENSES/third-party/obra-superpowers-MIT.txt` |
+| `skills/impeccable/` | Impeccable | Apache 2.0 | https://github.com/pbakaus/impeccable | `LICENSES/third-party/pbakaus-impeccable-Apache-2.0.txt` |
 
 ## Derived skills kept in this book
 

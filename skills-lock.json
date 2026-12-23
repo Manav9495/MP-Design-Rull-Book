@@ -1,4 +1,5 @@
 {
+  "version": 2,
   "skills": {
     "21st-ai": {
       "commit": "4c9de1cef4d47d37a5a5a02880c93e4a8c3b0847",
@@ -72,6 +73,21 @@
       "source": "21st-dev/magic-mcp",
       "sourceType": "github"
     },
+    "academy-guide": {
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "computedHash": "61aa370dc88ccef0a3fb0516bc5e025c3ce17627cfa8ee31d84e10d16941d991",
+      "installMode": "copy",
+      "skillPath": "skills/academy-guide/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "local"
+    },
+    "agent-design-toolkit": {
+      "computedHash": "a3986ec79b6f88ada0d4358ea9ac4ef6fcf2682cb4766f08dee0fee47d768e2e",
+      "installMode": "copy",
+      "skillPath": "skills/agent-design-toolkit/SKILL.md",
+      "source": "manavportfolio/rull-book",
+      "sourceType": "local"
+    },
     "ai-prompt-research": {
       "commit": "e00d5d6a1d06842a056f7cb75c858d6cc7c7c6e9",
       "computedHash": "a3e9a656603ec7e9d7f3e52bf1863ecd9c69be2fd513a149ea1aa02d1ba3c402",
@@ -88,6 +104,14 @@
       "source": "every-app/open-seo",
       "sourceType": "github"
     },
+    "algorithmic-art": {
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "computedHash": "8c15717769d76330df4387b85402a3754d858b97749ae259d3365ea9ea394f89",
+      "installMode": "copy",
+      "skillPath": "skills/algorithmic-art/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "local"
+    },
     "apple-design": {
       "commit": "f3379aca87f2c25ce934a121aefc7c1d2e8b0cdb",
       "computedHash": "b07cb0678be61fb2943327d539d0d2549220579677f261ddce149ac5394aceee",
@@ -102,6 +126,45 @@
       "skillPath": "plugins/astryx/skills/astryx/SKILL.md",
       "source": "meta/astryx",
       "sourceType": "github"
+    },
+    "brainstorming": {
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "computedHash": "d931e6f2a04ba8080f63fc0f4dd028d49025136f69a6ebdc7143a87cf2264fd3",
+      "installMode": "copy",
+      "skillPath": "skills/brainstorming/SKILL.md",
+      "source": "obra/superpowers",
+      "sourceType": "local"
+    },
+    "brand-guidelines": {
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "computedHash": "ddf22e788d6aa33e818ec59be85d4fba5aeda23075518dafc412bb90b7cc63ce",
+      "installMode": "copy",
+      "skillPath": "skills/brand-guidelines/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "local"
+    },
+    "button-microinteractions": {
+      "computedHash": "7e223ba8477686bfe925c46892fe6f1403359e5cc8545c740fc0cb7352b8cebf",
+      "installMode": "copy",
+      "skillPath": "skills/button-microinteractions/SKILL.md",
+      "source": "manavportfolio/rull-book",
+      "sourceType": "local"
+    },
+    "canvas-design": {
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "computedHash": "b958beb4e89a524215b7a5b5f2aa3e0d8b49ba516b74b5fcd704b1d48addad67",
+      "installMode": "copy",
+      "skillPath": "skills/canvas-design/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "local"
+    },
+    "claude-api": {
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "computedHash": "0457e6040c042655860f44f8f3ae21ca703804313f61bdbdf1cd3e8c3215ac87",
+      "installMode": "copy",
+      "skillPath": "skills/claude-api/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "local"
     },
     "competitive-landscape": {
       "commit": "e00d5d6a1d06842a056f7cb75c858d6cc7c7c6e9",
@@ -118,6 +181,99 @@
       "skillPath": ".agents/skills/competitor-analysis/SKILL.md",
       "source": "every-app/open-seo",
       "sourceType": "github"
+    },
+    "composition-patterns": {
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "computedHash": "a629dd0b117479fb0528314203aa73e887692eb412e146af3cf5091e42536d08",
+      "installMode": "copy",
+      "skillPath": "skills/composition-patterns/SKILL.md",
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "local"
+    },
+    "deploy-to-vercel": {
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "computedHash": "9b883827e904cd6c93a98457f1ea5aaae1dfdb30ae704bddf5e9e70c9d10de36",
+      "installMode": "copy",
+      "skillPath": "skills/deploy-to-vercel/SKILL.md",
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "local"
+    },
+    "design-reference-workflow": {
+      "computedHash": "73e7c21143cf449507f8a1a3f48d8f1dcd0a0ab3f733c80d88310c3da6719307",
+      "installMode": "copy",
+      "skillPath": "skills/design-reference-workflow/SKILL.md",
+      "source": "manavportfolio/rull-book",
+      "sourceType": "local"
+    },
+    "diagnosing-superpowers": {
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "computedHash": "98f6e7a318eb3517a5112120c9a063277f0c707aa369348b8ef1c0cc6b759b64",
+      "installMode": "copy",
+      "skillPath": "skills/diagnosing-superpowers/SKILL.md",
+      "source": "obra/superpowers",
+      "sourceType": "local"
+    },
+    "discernment-nudge": {
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "computedHash": "6fbd10303ba9de60e09d2087fef5cbd8de621cec530264928103c1989e48a0bd",
+      "installMode": "copy",
+      "skillPath": "skills/discernment-nudge/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "local"
+    },
+    "dispatching-parallel-agents": {
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "computedHash": "1acb899b23c2bdb5af5961e7b97ba43fb2a5593822db755747ef3d5db9f825a4",
+      "installMode": "copy",
+      "skillPath": "skills/dispatching-parallel-agents/SKILL.md",
+      "source": "obra/superpowers",
+      "sourceType": "local"
+    },
+    "docx": {
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "computedHash": "14178e41a478135a42d7c47c9ce7efa48023f53f60e8da6295c5f8a25290e0bf",
+      "installMode": "copy",
+      "skillPath": "skills/docx/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "local"
+    },
+    "executing-plans": {
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "computedHash": "cbd216aff16fdb5e8409586d6a5ebc4079c8c40ddb144602ce924d123c3c702e",
+      "installMode": "copy",
+      "skillPath": "skills/executing-plans/SKILL.md",
+      "source": "obra/superpowers",
+      "sourceType": "local"
+    },
+    "finishing-a-development-branch": {
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "computedHash": "fe5f3d3ca3e5deb812b6561c99680e4767b89df4d153f948d0bdcb167cdc9158",
+      "installMode": "copy",
+      "skillPath": "skills/finishing-a-development-branch/SKILL.md",
+      "source": "obra/superpowers",
+      "sourceType": "local"
+    },
+    "folder-structure": {
+      "computedHash": "1271301b67f3dfde5bd089c071bfe9dddf4874ee3ac61eeae950e30dd2439912",
+      "installMode": "copy",
+      "skillPath": "skills/folder-structure/SKILL.md",
+      "source": "manavportfolio/rull-book",
+      "sourceType": "local"
+    },
+    "footer-animations": {
+      "computedHash": "1dd653dc57a404b12117ded884396f5bd56c60d6a5fdaf7efdf9f04c95d3aedd",
+      "installMode": "copy",
+      "skillPath": "skills/footer-animations/SKILL.md",
+      "source": "manavportfolio/rull-book",
+      "sourceType": "local"
+    },
+    "frontend-design": {
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "computedHash": "7e9c2af00fd5b3144f49ce6fb1b16037b392ab9c2f049423b0b6114d99381ba2",
+      "installMode": "copy",
+      "skillPath": "skills/frontend-design/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "local"
     },
     "geo-optimizer": {
       "commit": "8c1d632874c256a4dcfc2d3f0fdf83e13d22808f",
@@ -158,6 +314,29 @@
       "source": "Nutlope/hallmark",
       "sourceType": "github"
     },
+    "hero-section-patterns": {
+      "computedHash": "549ee2a16ccf6d9d9bb19c0ab91f2595743e442d330a9db45007da6b06f734e6",
+      "installMode": "copy",
+      "skillPath": "skills/hero-section-patterns/SKILL.md",
+      "source": "manavportfolio/rull-book",
+      "sourceType": "local"
+    },
+    "impeccable": {
+      "commit": "3c761b60f7ef4c27c8254692b7138b63ff9a90df",
+      "computedHash": "bdb2285076f8750502817e3a7bfcadb4a8db5d5c9c8f62024f09b84afdd64f07",
+      "installMode": "copy",
+      "skillPath": "plugin/skills/impeccable/SKILL.md",
+      "source": "pbakaus/impeccable",
+      "sourceType": "local"
+    },
+    "internal-comms": {
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "computedHash": "9ad903576ebda039209c784708f8a69135aef47ce3532438d0870a00ca30d00d",
+      "installMode": "copy",
+      "skillPath": "skills/internal-comms/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "local"
+    },
     "keyword-clustering": {
       "commit": "e00d5d6a1d06842a056f7cb75c858d6cc7c7c6e9",
       "computedHash": "ac7622fd69124f43c2705522f982c8b29a0ae722cbb293c3f1c477d8be5d99bd",
@@ -174,6 +353,20 @@
       "source": "every-app/open-seo",
       "sourceType": "github"
     },
+    "light-tunnel": {
+      "computedHash": "6d3e53a46fb3fbda61b7649c0566d2709f589403db7236b127734e67640fe1d8",
+      "installMode": "copy",
+      "skillPath": "skills/light-tunnel/SKILL.md",
+      "source": "manavportfolio/rull-book",
+      "sourceType": "local"
+    },
+    "lightfall": {
+      "computedHash": "1fabbc8cec6955aca416336fcc905239be6d398fa48df5d798446bda87c6a0b1",
+      "installMode": "copy",
+      "skillPath": "skills/lightfall/SKILL.md",
+      "source": "manavportfolio/rull-book",
+      "sourceType": "local"
+    },
     "link-prospecting": {
       "commit": "e00d5d6a1d06842a056f7cb75c858d6cc7c7c6e9",
       "computedHash": "c3feb4e019abb22b8736952c2c02845fd7b867ad9c61a9e46be08d099c3ce7d8",
@@ -181,6 +374,13 @@
       "skillPath": ".agents/skills/link-prospecting/SKILL.md",
       "source": "every-app/open-seo",
       "sourceType": "github"
+    },
+    "loading-animations": {
+      "computedHash": "470eaec908179938482af305325bc738f89d603c87e98959a31cb3f01588dd29",
+      "installMode": "copy",
+      "skillPath": "skills/loading-animations/SKILL.md",
+      "source": "manavportfolio/rull-book",
+      "sourceType": "local"
     },
     "local-seo": {
       "commit": "e00d5d6a1d06842a056f7cb75c858d6cc7c7c6e9",
@@ -190,6 +390,28 @@
       "source": "every-app/open-seo",
       "sourceType": "github"
     },
+    "mcp-builder": {
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "computedHash": "3e62325b392401dfffcc7ce0db0e11e27ed5910d8f903973ee93e860bf067d83",
+      "installMode": "copy",
+      "skillPath": "skills/mcp-builder/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "local"
+    },
+    "menu-animations": {
+      "computedHash": "f9efdc7a60194fc58aa6af7f4b4d7b47a11aef28551e5c94706537a937ad389a",
+      "installMode": "copy",
+      "skillPath": "skills/menu-animations/SKILL.md",
+      "source": "manavportfolio/rull-book",
+      "sourceType": "local"
+    },
+    "motion-effects": {
+      "computedHash": "f523db120307bf6ec469ad51228b516fa976d2dc54d64d28a6c6ab1252bf654f",
+      "installMode": "copy",
+      "skillPath": "skills/motion-effects/SKILL.md",
+      "source": "manavportfolio/rull-book",
+      "sourceType": "local"
+    },
     "openseo-seo-audit": {
       "commit": "e00d5d6a1d06842a056f7cb75c858d6cc7c7c6e9",
       "computedHash": "220c44580367a25d3d47b595ebe96f45d4b630d4eca39100bb9a37cbe48a2414",
@@ -198,6 +420,97 @@
       "skillPath": ".agents/skills/seo-audit/SKILL.md",
       "source": "every-app/open-seo",
       "sourceType": "github"
+    },
+    "page-transitions": {
+      "computedHash": "0bd48e53cc98d374aa9fdc43617c11dcc271d35a3dbd63e8c66969935ca325ac",
+      "installMode": "copy",
+      "skillPath": "skills/page-transitions/SKILL.md",
+      "source": "manavportfolio/rull-book",
+      "sourceType": "local"
+    },
+    "pdf": {
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "computedHash": "e7395391ac2391042edeafe61d95a8c551c43cbba18cbad97441852089c81584",
+      "installMode": "copy",
+      "skillPath": "skills/pdf/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "local"
+    },
+    "pptx": {
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "computedHash": "a56a33d52eb63a58f913d045fe6cf4b90e41cbe3f0703ba4aa447413ae37c00a",
+      "installMode": "copy",
+      "skillPath": "skills/pptx/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "local"
+    },
+    "premium-web-effects": {
+      "computedHash": "84e1c05a856ae2c7ddd74c65580762e386b1bf7f06c37071ca2707a310c40131",
+      "installMode": "copy",
+      "skillPath": "skills/premium-web-effects/SKILL.md",
+      "source": "manavportfolio/rull-book",
+      "sourceType": "local"
+    },
+    "prism": {
+      "computedHash": "ff370f0c63693c22c05c2c7e15af2ac2e4da97532f2bcc25a54c75b16dcff145",
+      "installMode": "copy",
+      "skillPath": "skills/prism/SKILL.md",
+      "source": "manavportfolio/rull-book",
+      "sourceType": "local"
+    },
+    "project-licensing": {
+      "computedHash": "89b75b0bdc9a067c4cb29f267ef8c1127787ed214a0ed20509a8fc169859401e",
+      "installMode": "copy",
+      "skillPath": "skills/project-licensing/SKILL.md",
+      "source": "manavportfolio/rull-book",
+      "sourceType": "local"
+    },
+    "react-best-practices": {
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "computedHash": "639a98690fa8f55ab654535717476054cf1e9c7426bcc9751970b09084c4673e",
+      "installMode": "copy",
+      "skillPath": "skills/react-best-practices/SKILL.md",
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "local"
+    },
+    "react-bits": {
+      "computedHash": "7a822f12238430b8111e688620301b6374613c28ab85505a8e12351a4396d54d",
+      "installMode": "copy",
+      "skillPath": "skills/react-bits/SKILL.md",
+      "source": "DavidHDev/react-bits",
+      "sourceType": "local"
+    },
+    "react-native-skills": {
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "computedHash": "347e293e08a24b22b8ae569712da9e06fc0cc9f95a045f2fded94d750a280746",
+      "installMode": "copy",
+      "skillPath": "skills/react-native-skills/SKILL.md",
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "local"
+    },
+    "react-view-transitions": {
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "computedHash": "13fee27c3f23e5729dc9c999bb070a04fa41fe522a538122d789c2fc1bb9cbc0",
+      "installMode": "copy",
+      "skillPath": "skills/react-view-transitions/SKILL.md",
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "local"
+    },
+    "receiving-code-review": {
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "computedHash": "e5dd23be2d93f751c8b28d647c4b139754aedfe75648cd8e1100e47f5da0c3c5",
+      "installMode": "copy",
+      "skillPath": "skills/receiving-code-review/SKILL.md",
+      "source": "obra/superpowers",
+      "sourceType": "local"
+    },
+    "requesting-code-review": {
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "computedHash": "d82aa5f267ea89177072b869bec705de505c0da4e77b0dc63fccf2c78cea27dd",
+      "installMode": "copy",
+      "skillPath": "skills/requesting-code-review/SKILL.md",
+      "source": "obra/superpowers",
+      "sourceType": "local"
     },
     "seo": {
       "commit": "b209a0976b2bf5b1363c537c2505a53c2680316f",
@@ -455,6 +768,13 @@
       "source": "AgriciDaniel/claude-seo",
       "sourceType": "github"
     },
+    "service-section-patterns": {
+      "computedHash": "2eff6c3cdbe4b94c4ffafab687e3fef8ea2b213b7105331e067acf6e33a5906a",
+      "installMode": "copy",
+      "skillPath": "skills/service-section-patterns/SKILL.md",
+      "source": "manavportfolio/rull-book",
+      "sourceType": "local"
+    },
     "setup-openseo": {
       "commit": "e00d5d6a1d06842a056f7cb75c858d6cc7c7c6e9",
       "computedHash": "ef4fe276933835aa67796437c77771b469373f3636fac1f4231392c7278e545d",
@@ -463,131 +783,20 @@
       "source": "every-app/open-seo",
       "sourceType": "github"
     },
-    "unslop": {
-      "commit": "3e8d27c9469ea62fd28fff3a03a9c76f47e3d174",
-      "computedHash": "304629915f4c8a94e67a467c3b4d2bfe25d092de900a08441aacf0737b7db604",
+    "skill-creator": {
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "computedHash": "4557d54c524c67984e4bab23fa436e90196292ae8df4d2093f0ce0e6951bfc1c",
       "installMode": "copy",
-      "skillPath": "skills/unslop/SKILL.md",
-      "source": "heydamir/unslop",
-      "sourceType": "github"
-    },
-    "agent-design-toolkit": {
-      "computedHash": "a3986ec79b6f88ada0d4358ea9ac4ef6fcf2682cb4766f08dee0fee47d768e2e",
-      "installMode": "copy",
-      "skillPath": "skills/agent-design-toolkit/SKILL.md",
-      "source": "manavportfolio/rull-book",
+      "skillPath": "skills/skill-creator/SKILL.md",
+      "source": "anthropics/skills",
       "sourceType": "local"
     },
-    "button-microinteractions": {
-      "computedHash": "7e223ba8477686bfe925c46892fe6f1403359e5cc8545c740fc0cb7352b8cebf",
+    "slack-gif-creator": {
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "computedHash": "4d8f2d75bc0f0ff84efe56ee3abf91ac9ae14a892b48c32f0222df14c6eb96fb",
       "installMode": "copy",
-      "skillPath": "skills/button-microinteractions/SKILL.md",
-      "source": "manavportfolio/rull-book",
-      "sourceType": "local"
-    },
-    "design-reference-workflow": {
-      "computedHash": "73e7c21143cf449507f8a1a3f48d8f1dcd0a0ab3f733c80d88310c3da6719307",
-      "installMode": "copy",
-      "skillPath": "skills/design-reference-workflow/SKILL.md",
-      "source": "manavportfolio/rull-book",
-      "sourceType": "local"
-    },
-    "folder-structure": {
-      "computedHash": "1271301b67f3dfde5bd089c071bfe9dddf4874ee3ac61eeae950e30dd2439912",
-      "installMode": "copy",
-      "skillPath": "skills/folder-structure/SKILL.md",
-      "source": "manavportfolio/rull-book",
-      "sourceType": "local"
-    },
-    "footer-animations": {
-      "computedHash": "1dd653dc57a404b12117ded884396f5bd56c60d6a5fdaf7efdf9f04c95d3aedd",
-      "installMode": "copy",
-      "skillPath": "skills/footer-animations/SKILL.md",
-      "source": "manavportfolio/rull-book",
-      "sourceType": "local"
-    },
-    "hero-section-patterns": {
-      "computedHash": "549ee2a16ccf6d9d9bb19c0ab91f2595743e442d330a9db45007da6b06f734e6",
-      "installMode": "copy",
-      "skillPath": "skills/hero-section-patterns/SKILL.md",
-      "source": "manavportfolio/rull-book",
-      "sourceType": "local"
-    },
-    "light-tunnel": {
-      "computedHash": "6d3e53a46fb3fbda61b7649c0566d2709f589403db7236b127734e67640fe1d8",
-      "installMode": "copy",
-      "skillPath": "skills/light-tunnel/SKILL.md",
-      "source": "manavportfolio/rull-book",
-      "sourceType": "local"
-    },
-    "lightfall": {
-      "computedHash": "1fabbc8cec6955aca416336fcc905239be6d398fa48df5d798446bda87c6a0b1",
-      "installMode": "copy",
-      "skillPath": "skills/lightfall/SKILL.md",
-      "source": "manavportfolio/rull-book",
-      "sourceType": "local"
-    },
-    "loading-animations": {
-      "computedHash": "470eaec908179938482af305325bc738f89d603c87e98959a31cb3f01588dd29",
-      "installMode": "copy",
-      "skillPath": "skills/loading-animations/SKILL.md",
-      "source": "manavportfolio/rull-book",
-      "sourceType": "local"
-    },
-    "menu-animations": {
-      "computedHash": "f9efdc7a60194fc58aa6af7f4b4d7b47a11aef28551e5c94706537a937ad389a",
-      "installMode": "copy",
-      "skillPath": "skills/menu-animations/SKILL.md",
-      "source": "manavportfolio/rull-book",
-      "sourceType": "local"
-    },
-    "motion-effects": {
-      "computedHash": "f523db120307bf6ec469ad51228b516fa976d2dc54d64d28a6c6ab1252bf654f",
-      "installMode": "copy",
-      "skillPath": "skills/motion-effects/SKILL.md",
-      "source": "manavportfolio/rull-book",
-      "sourceType": "local"
-    },
-    "page-transitions": {
-      "computedHash": "0bd48e53cc98d374aa9fdc43617c11dcc271d35a3dbd63e8c66969935ca325ac",
-      "installMode": "copy",
-      "skillPath": "skills/page-transitions/SKILL.md",
-      "source": "manavportfolio/rull-book",
-      "sourceType": "local"
-    },
-    "premium-web-effects": {
-      "computedHash": "84e1c05a856ae2c7ddd74c65580762e386b1bf7f06c37071ca2707a310c40131",
-      "installMode": "copy",
-      "skillPath": "skills/premium-web-effects/SKILL.md",
-      "source": "manavportfolio/rull-book",
-      "sourceType": "local"
-    },
-    "prism": {
-      "computedHash": "ff370f0c63693c22c05c2c7e15af2ac2e4da97532f2bcc25a54c75b16dcff145",
-      "installMode": "copy",
-      "skillPath": "skills/prism/SKILL.md",
-      "source": "manavportfolio/rull-book",
-      "sourceType": "local"
-    },
-    "project-licensing": {
-      "computedHash": "89b75b0bdc9a067c4cb29f267ef8c1127787ed214a0ed20509a8fc169859401e",
-      "installMode": "copy",
-      "skillPath": "skills/project-licensing/SKILL.md",
-      "source": "manavportfolio/rull-book",
-      "sourceType": "local"
-    },
-    "react-bits": {
-      "computedHash": "7a822f12238430b8111e688620301b6374613c28ab85505a8e12351a4396d54d",
-      "installMode": "copy",
-      "skillPath": "skills/react-bits/SKILL.md",
-      "source": "DavidHDev/react-bits",
-      "sourceType": "local"
-    },
-    "service-section-patterns": {
-      "computedHash": "2eff6c3cdbe4b94c4ffafab687e3fef8ea2b213b7105331e067acf6e33a5906a",
-      "installMode": "copy",
-      "skillPath": "skills/service-section-patterns/SKILL.md",
-      "source": "manavportfolio/rull-book",
+      "skillPath": "skills/slack-gif-creator/SKILL.md",
+      "source": "anthropics/skills",
       "sourceType": "local"
     },
     "sliced-letters": {
@@ -597,11 +806,43 @@
       "source": "manavportfolio/rull-book",
       "sourceType": "local"
     },
+    "subagent-driven-development": {
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "computedHash": "d209b2d848e402776d4544341c06aac07d171af79911eeed2068b2111a433d31",
+      "installMode": "copy",
+      "skillPath": "skills/subagent-driven-development/SKILL.md",
+      "source": "obra/superpowers",
+      "sourceType": "local"
+    },
+    "systematic-debugging": {
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "computedHash": "7367e2614a0ab0228a7718048ebf3faf7d94150249bd5d2dac4730ab7ba90a77",
+      "installMode": "copy",
+      "skillPath": "skills/systematic-debugging/SKILL.md",
+      "source": "obra/superpowers",
+      "sourceType": "local"
+    },
+    "test-driven-development": {
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "computedHash": "8e8772822d25e4dfc9295cf4526c6251a10458c7417ac50c4b42e5d9fc91e0b0",
+      "installMode": "copy",
+      "skillPath": "skills/test-driven-development/SKILL.md",
+      "source": "obra/superpowers",
+      "sourceType": "local"
+    },
     "text-animations": {
       "computedHash": "ec9f522a46091f74907ba9a432b8f0571d1c5647c0774b95820b5c65ca3a4a35",
       "installMode": "copy",
       "skillPath": "skills/text-animations/SKILL.md",
       "source": "manavportfolio/rull-book",
+      "sourceType": "local"
+    },
+    "theme-factory": {
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "computedHash": "50bc5c8d91691c22c80aa3a77d437243398121a724531737530f4ed30cddf879",
+      "installMode": "copy",
+      "skillPath": "skills/theme-factory/SKILL.md",
+      "source": "anthropics/skills",
       "sourceType": "local"
     },
     "theme-switching": {
@@ -610,7 +851,110 @@
       "skillPath": "skills/theme-switching/SKILL.md",
       "source": "manavportfolio/rull-book",
       "sourceType": "local"
+    },
+    "unslop": {
+      "commit": "3e8d27c9469ea62fd28fff3a03a9c76f47e3d174",
+      "computedHash": "304629915f4c8a94e67a467c3b4d2bfe25d092de900a08441aacf0737b7db604",
+      "installMode": "copy",
+      "skillPath": "skills/unslop/SKILL.md",
+      "source": "heydamir/unslop",
+      "sourceType": "github"
+    },
+    "using-git-worktrees": {
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "computedHash": "c6afd0747e4e8545ec718e60717a9d5f6397b9356fe333381610837891aae93a",
+      "installMode": "copy",
+      "skillPath": "skills/using-git-worktrees/SKILL.md",
+      "source": "obra/superpowers",
+      "sourceType": "local"
+    },
+    "using-superpowers": {
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "computedHash": "35ef24c559fb730df6f8ffa139bb81969b6059c76423382c989651a26236c28f",
+      "installMode": "copy",
+      "skillPath": "skills/using-superpowers/SKILL.md",
+      "source": "obra/superpowers",
+      "sourceType": "local"
+    },
+    "vercel-cli-with-tokens": {
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "computedHash": "eb16b20dcbe6ce51e0372083d624e0847af1b09487ec99249227d5a8eddebfc0",
+      "installMode": "copy",
+      "skillPath": "skills/vercel-cli-with-tokens/SKILL.md",
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "local"
+    },
+    "vercel-optimize": {
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "computedHash": "ab515110d3bc8c74450ac292412960479cb667d8f9c20e6f5398779b3828459c",
+      "installMode": "copy",
+      "skillPath": "skills/vercel-optimize/SKILL.md",
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "local"
+    },
+    "verification-before-completion": {
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "computedHash": "d8a53168f152b6163bd3447f7d4c20b6b4cddf6bd907f9aa5856b514c032db0e",
+      "installMode": "copy",
+      "skillPath": "skills/verification-before-completion/SKILL.md",
+      "source": "obra/superpowers",
+      "sourceType": "local"
+    },
+    "web-artifacts-builder": {
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "computedHash": "0f102ba19f13b4deb19f2248a5014952d2af1521129a5a0e4f3d805f74632b75",
+      "installMode": "copy",
+      "skillPath": "skills/web-artifacts-builder/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "local"
+    },
+    "web-design-guidelines": {
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "computedHash": "fcbcb524bfd79565d5140f0e6e29d36a88359b408551f1d27240b6c9cdb5b130",
+      "installMode": "copy",
+      "skillPath": "skills/web-design-guidelines/SKILL.md",
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "local"
+    },
+    "webapp-testing": {
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "computedHash": "abfaf4cc6cf572346e22fed42dc0cfaacd2f64c5d9667f44a94b02ea0d3b1342",
+      "installMode": "copy",
+      "skillPath": "skills/webapp-testing/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "local"
+    },
+    "writing-guidelines": {
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "computedHash": "25aa3a33a97bddbcb1847ce4a6169106ec25e5b19b15b99c66e75ab383866ef2",
+      "installMode": "copy",
+      "skillPath": "skills/writing-guidelines/SKILL.md",
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "local"
+    },
+    "writing-plans": {
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "computedHash": "0da342a77f570d0d12cce3f8e67a1dbc430c7810e7677afc9551103985796cb2",
+      "installMode": "copy",
+      "skillPath": "skills/writing-plans/SKILL.md",
+      "source": "obra/superpowers",
+      "sourceType": "local"
+    },
+    "writing-skills": {
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "computedHash": "d1d81ffd3e0f4299b448aa6dd7b78be0467659d0d90d4c7d5c8df00f7db8750d",
+      "installMode": "copy",
+      "skillPath": "skills/writing-skills/SKILL.md",
+      "source": "obra/superpowers",
+      "sourceType": "local"
+    },
+    "xlsx": {
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "computedHash": "79f109c5af3fe6f0a7e80e23e0b909e1a8f046360500cb5a596242d03e953d9f",
+      "installMode": "copy",
+      "skillPath": "skills/xlsx/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "local"
     }
-  },
-  "version": 2
+  }
 }
