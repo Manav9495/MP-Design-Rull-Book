@@ -23,7 +23,7 @@ Start with [`docs/FULL-BOOK.md`](docs/FULL-BOOK.md).
 |---|---|
 | [`docs/FULL-BOOK.md`](docs/FULL-BOOK.md) | The main book (~5.1k lines): project overview, technology + architecture, identity + contact, design system, skills, project rules, page inventory, complete page contents, documentation inventory, SEO/AI discovery, assets + wiring, verification findings and the update workflow |
 | [`SKILL-INDEX.md`](docs/SKILL-INDEX.md) | Index of every registered skill (78) with its description and files |
-| [`SKILLS.html`](SKILLS.html) | Browsable skill catalogue: every skill with its description, source repo and license, with search and group filters |
+| [`index.html`](index.html) | Three-column Skill Library app: searchable hierarchical navigation, skill/library/resource views, deep resource trees and per-skill licensing. Its styles, scripts and generated data live in `library/`. |
 | [`CONTENT-INDEX.md`](docs/CONTENT-INDEX.md) | Index of all site content and markdown sources |
 | [`PROJECT-INVENTORY.md`](docs/PROJECT-INVENTORY.md) | Full file inventory of the source project with sizes and counts |
 | [`PROJECTS-REGISTRY.md`](docs/PROJECTS-REGISTRY.md) | Every project under `Projects/`, the skills it carries, and how skills flow from this book |
@@ -62,7 +62,11 @@ See [`UPDATE-GUIDE.md`](docs/UPDATE-GUIDE.md) for the full workflow and [`UPDATE
 
 ```
 Manav-Design-Rull-Book/
-├── SKILLS.html               # Browsable skill catalogue (search + filters)
+├── index.html                # Three-column Skill Library app shell
+├── library/                  # App styles, scripts, assets and generated data
+│   ├── app.js / styles.css    # Interface, routing, trees, search
+│   ├── assets/               # MP logo
+│   └── data/                 # Registry data + lazy skill chunks
 ├── docs/                   # Book chapters (generator output)
 │   ├── FULL-BOOK.md        # The book itself
 │   ├── SKILL-INDEX.md      # Skills chapter
@@ -76,6 +80,7 @@ Manav-Design-Rull-Book/
 ├── skills-lock.json          # Skill provenance lock (local skills = sourceType "local")
 ├── scripts/
 │   ├── update-full-book.mjs  # The generator
+│   ├── build-skill-library.mjs # Builds library/ from the registry
 │   └── sync-skills.mjs       # Canonical skills → every project
 ├── templates/                # Folder formats: website-static, landing-page, portfolio,
 │   │                         # ecommerce, web-app-pwa, dashboard-admin (copy to start a project)
