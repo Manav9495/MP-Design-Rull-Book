@@ -1,0 +1,12 @@
+# Exclude repository metadata, local tooling, and Wrangler config from static assets.
+# The site serves root-absolute paths (/library, /skills, /docs, /LICENSES, /assets, ...),
+# so wrangler.jsonc keeps assets.directory = "./" and excludes non-site files here.
+.git
+.gitignore
+.gitkeep
+.DS_Store
+/.wrangler/
+/node_modules/
+/dist/
+/.assetsignore
+/wrangler.jsonc
