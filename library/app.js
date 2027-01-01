@@ -45,11 +45,11 @@
   for (const f of FILTERS) f.count = SKILLS.filter(f.test).length;
 
   const ATLAS_GROUP_DEFS = [
-    { id: '21st', name: '21st & UI', color: '#a99bd0', icon: 'sparkle', match: (s) => s.libraryId === '21st-dev-magic-mcp' },
-    { id: 'design', name: 'Design & frontend', color: '#7fa3c4', icon: 'layers', match: () => true },
-    { id: 'seo', name: 'SEO & growth', color: '#e8604a', icon: 'link', match: (s) => ['agricidaniel-claude-seo', 'every-app-open-seo'].includes(s.libraryId) },
-    { id: 'engineering', name: 'Engineering', color: '#7fc9a4', icon: 'terminal', match: (s) => ['gravitas', 'folder-structure'].includes(s.id) },
-    { id: 'backdrops', name: 'Backdrops', color: '#d9a25a', icon: 'image', match: (s) => ['light-tunnel', 'prism', 'lightfall'].includes(s.id) },
+    { id: '21st', name: '21st & UI', color: '#b3a1e3', icon: 'sparkle', match: (s) => s.libraryId === '21st-dev-magic-mcp' },
+    { id: 'design', name: 'Design & frontend', color: '#86aed3', icon: 'layers', match: () => true },
+    { id: 'seo', name: 'SEO & growth', color: '#ff5757', icon: 'link', match: (s) => ['agricidaniel-claude-seo', 'every-app-open-seo'].includes(s.libraryId) },
+    { id: 'engineering', name: 'Engineering', color: '#86d3ae', icon: 'terminal', match: (s) => ['gravitas', 'folder-structure'].includes(s.id) },
+    { id: 'backdrops', name: 'Backdrops', color: '#e6ae63', icon: 'image', match: (s) => ['light-tunnel', 'prism', 'lightfall'].includes(s.id) },
   ];
   const ATLAS_MATCH_ORDER = ['21st', 'seo', 'backdrops', 'engineering', 'design'];
   const atlasGroupAssignments = new Map();
@@ -108,10 +108,13 @@
     pendingHeading: null,
     lastRouteKey: null,
     lastSkillId: null,
+    homeQuery: '',
+    spotlightIndex: 0,
   };
 
   let renderToken = 0;
   let toastTimer = null;
+  let spotlightTimer = null;
 
   /* ------------------------------------------------------------------ */
   /* Helpers                                                            */
@@ -196,7 +199,9 @@
   }
 
   function inspectorCover(skill) {
-    return `<div class="inspector-cover">
+    const gc = groupOf(skill)?.color || 'var(--accent)';
+    return `<div class="inspector-cover" style="--c:${gc}">
+      <span class="cover-mono" aria-hidden="true">${e(monogram(skill.title))}</span>
       <div class="cover-kicker">${e(skill.libraryName)} · ${e(skill.license.short)}</div>
       <div class="cover-title">${accentTitle(skill.title)}</div>
       <div class="cover-meta">
@@ -541,14 +546,22 @@
       if (state.atlasGroup && atlasGroupAssignments.get(s.id) !== state.atlasGroup) return false;
       return matchesQuery(s, q) && matchesFilters(s);
     });
+    return sortSkills(list);
+  }
+
+  function sortSkills(list) {
     const collator = new Intl.Collator('en');
-    list.sort((a, b) => {
+    return list.sort((a, b) => {
       if (state.sort === 'files') return b.counts.files - a.counts.files || collator.compare(a.title, b.title);
       if (state.sort === 'references') return b.counts.references - a.counts.references || collator.compare(a.title, b.title);
       if (state.sort === 'library') return collator.compare(a.libraryName, b.libraryName) || collator.compare(a.title, b.title);
       return collator.compare(a.title, b.title);
     });
-    return list;
+  }
+
+  function homeLedgerSkills() {
+    const q = state.homeQuery.trim();
+    return sortSkills(SKILLS.filter((s) => matchesFilters(s) && matchesQuery(s, q)));
   }
 
   /* ------------------------------------------------------------------ */
@@ -660,7 +673,10 @@
     const activeGroupId = state.atlasGroup || (activeSkillId ? atlasGroupAssignments.get(activeSkillId) : null);
     el.innerHTML = `<div class="sidebar-inner atlas-sidebar">
       <div class="sidebar-head">
-        <div><span class="eyebrow">Registry</span><h2>Skill Library</h2></div>
+        <div>
+          <span class="eyebrow">Registry</span>
+          <h2>Skill Library</h2>
+        </div>
         <div class="sidebar-head-actions">
           <span class="count-pill">${fmt(COUNTS.skills)}</span>
           <button class="icon-btn sidebar-close" type="button" data-action="toggle-sidebar" aria-label="Close navigation">${icon('x')}</button>
@@ -668,6 +684,7 @@
       </div>
       <nav class="atlas-nav" id="atlas-nav" aria-label="Catalogue sections">
         ${atlasLink({ href: '#/', label: 'Overview', iconName: 'compass', active: route.name === 'home' && !section })}
+        ${atlasLink({ href: '#/?section=ledger', label: 'Bench Ledger', iconName: 'sliders', active: section === 'ledger', section: 'ledger' })}
         <div class="side-label-head">Foundations</div>
         ${atlasLink({ href: '#/?section=system', label: 'System Map', iconName: 'layers', active: section === 'system', section: 'system' })}
         ${atlasLink({ href: '#/?section=groups', label: 'Skill Groups', iconName: 'grid', active: section === 'groups', section: 'groups' })}
@@ -758,61 +775,130 @@
 
   /* ---------------------------- Home -------------------------------- */
 
-  function renderAtlasConstellation() {
-    const total = SKILLS.length;
-    const R = 130;
-    const C = 2 * Math.PI * R;
-    let offset = 0;
-    let cursor = 0;
-    const labels = [];
-    const arcs = ATLAS_GROUPS.map((g) => {
-      const len = C * (g.count / Math.max(1, total));
-      const visible = Math.max(0, len - 5);
-      const seg = `<circle cx="190" cy="190" r="${R}" fill="none" stroke="${g.color}" stroke-width="3.4" stroke-linecap="round" stroke-dasharray="${visible.toFixed(2)} ${(C - visible).toFixed(2)}" stroke-dashoffset="${(-offset).toFixed(2)}" transform="rotate(-90 190 190)" opacity=".9"/>`;
-      offset += len;
-      if (g.count >= 5) {
-        const mid = (-90 + ((cursor + g.count / 2) / Math.max(1, total)) * 360) * (Math.PI / 180);
-        const lx = 190 + Math.cos(mid) * 106;
-        const ly = 190 + Math.sin(mid) * 106;
-        labels.push(`<text x="${lx.toFixed(1)}" y="${ly.toFixed(1)}" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="${g.color}">${e(g.name.split(' ')[0])}<tspan x="${lx.toFixed(1)}" dy="9" font-family="ui-monospace, Menlo, monospace" font-size="7" fill-opacity=".7">${fmt(g.count)}</tspan></text>`);
-      }
-      cursor += g.count;
-      return seg;
-    }).join('');
-    let i = 0;
-    const dots = [];
-    for (const g of ATLAS_GROUPS) {
-      for (const s of g.skills) {
-        const angle = ((-90 + ((i + 0.5) / Math.max(1, total)) * 360) * Math.PI) / 180;
-        const x = 190 + Math.cos(angle) * R;
-        const y = 190 + Math.sin(angle) * R;
-        dots.push(`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${i % 5 === 0 ? 2.6 : 1.7}" fill="${g.color}" opacity="${i % 5 === 0 ? 0.98 : 0.7}"><title>${e(s.title)}</title></circle>`);
-        i++;
-      }
+  const SPOTLIGHT_IDS = ['light-tunnel', 'project-licensing', 'gravitas', 'react-bits', 'prism', 'folder-structure'];
+
+  function spotlightSkills() {
+    const picks = SPOTLIGHT_IDS.map((id) => SKILLS_BY_ID.get(id)).filter(Boolean);
+    if (picks.length >= 3) return picks;
+    return SKILLS.filter((s) => s.libraryId === 'mp-design-rule-book').slice(0, 6);
+  }
+
+  function spotlightStat(ic, value, label) {
+    return `<span class="spotlight-stat">${icon(ic)}<b>${fmt(value)}</b><span>${e(label)}</span></span>`;
+  }
+
+  function renderSpotlight() {
+    const picks = spotlightSkills();
+    const color = (s) => groupOf(s)?.color || 'var(--accent)';
+    return `<aside class="spotlight" aria-label="Featured skills" style="--c:${color(picks[0])}">
+        <div class="spotlight-top">
+          <span class="spotlight-kicker">${icon('sparkle')} Featured skill</span>
+          <span class="spotlight-counter"><b data-spotlight-current>01</b> / ${String(picks.length).padStart(2, '0')}</span>
+        </div>
+        <div class="spotlight-stage">
+          ${picks.map((s, i) => {
+            const g = groupOf(s);
+            return `<article class="spotlight-panel${i === 0 ? ' is-active' : ''}" id="spotlight-panel-${i}" data-spotlight-panel="${i}" role="tabpanel" aria-labelledby="spotlight-tab-${i}" style="--c:${color(s)}"${i === 0 ? '' : ' hidden'}>
+              <span class="spotlight-mono" aria-hidden="true">${e(monogram(s.title))}</span>
+              <span class="spotlight-index" aria-hidden="true">${String(i + 1).padStart(2, '0')}</span>
+              <div class="spotlight-body">
+                <span class="spotlight-lib"><i aria-hidden="true"></i>${e(s.libraryName)} · ${e(g ? g.name : 'Skill')}</span>
+                <h2><a href="${skillHref(s.id)}">${e(s.title)}</a></h2>
+                <p>${e(s.summary)}</p>
+                <div class="spotlight-stats">
+                  ${spotlightStat('file', s.counts.files, word(s.counts.files, 'file'))}
+                  ${spotlightStat('book', s.counts.references, 'refs')}
+                  ${spotlightStat('terminal', s.counts.scripts, word(s.counts.scripts, 'script'))}
+                  <span class="spotlight-license">${e(s.license.short)}</span>
+                </div>
+                <div class="spotlight-actions">
+                  <a class="btn primary small" href="${skillHref(s.id)}">Open skill ${icon('arrow-right')}</a>
+                  <a class="btn small" href="${skillHref(s.id)}?tab=files">${icon('layers')} Browse files</a>
+                </div>
+              </div>
+            </article>`;
+          }).join('')}
+        </div>
+        <div class="spotlight-tabs" role="tablist" aria-label="Featured skills">
+          ${picks.map((s, i) => `<button type="button" role="tab" id="spotlight-tab-${i}" class="spotlight-tab${i === 0 ? ' is-active' : ''}" aria-selected="${i === 0}" aria-controls="spotlight-panel-${i}" tabindex="${i === 0 ? '0' : '-1'}" data-spotlight="${i}" title="${attr(s.title)}"><span>${String(i + 1).padStart(2, '0')}</span><b>${e(s.title)}</b></button>`).join('')}
+        </div>
+      </aside>`;
+  }
+
+  function setSpotlight(index) {
+    const root = document.querySelector('.spotlight');
+    if (!root) return;
+    const tabs = $$('[data-spotlight]', root);
+    const panels = $$('[data-spotlight-panel]', root);
+    if (!tabs.length) return;
+    const i = ((index % tabs.length) + tabs.length) % tabs.length;
+    state.spotlightIndex = i;
+    tabs.forEach((tab, ti) => {
+      const on = ti === i;
+      tab.classList.toggle('is-active', on);
+      tab.setAttribute('aria-selected', String(on));
+      tab.tabIndex = on ? 0 : -1;
+    });
+    panels.forEach((panel, pi) => {
+      const on = pi === i;
+      panel.classList.toggle('is-active', on);
+      if (on) panel.removeAttribute('hidden');
+      else panel.setAttribute('hidden', '');
+    });
+    const counter = root.querySelector('[data-spotlight-current]');
+    if (counter) counter.textContent = String(i + 1).padStart(2, '0');
+    const active = panels[i];
+    if (active) root.style.setProperty('--c', active.style.getPropertyValue('--c') || 'var(--accent)');
+  }
+
+  function stopSpotlight() {
+    if (spotlightTimer) {
+      clearInterval(spotlightTimer);
+      spotlightTimer = null;
     }
-    const ticks = Array.from({ length: 72 }, (_, k) => {
-      const a = (k / 72) * Math.PI * 2;
-      const r1 = 148;
-      const r2 = k % 6 === 0 ? 157 : 153;
-      return `<line x1="${(190 + Math.cos(a) * r1).toFixed(1)}" y1="${(190 + Math.sin(a) * r1).toFixed(1)}" x2="${(190 + Math.cos(a) * r2).toFixed(1)}" y2="${(190 + Math.sin(a) * r2).toFixed(1)}" stroke="rgba(242,237,227,${k % 6 === 0 ? 0.3 : 0.12})" stroke-width="${k % 6 === 0 ? 1 : 0.7}"/>`;
-    }).join('');
-    return `<aside class="atlas-card" aria-label="Skill constellation by group">
-      <div class="atlas-head"><span>Fig. 01 · Skill constellation</span><span>${fmt(total)} nodes</span></div>
-      <svg class="atlas-svg" viewBox="0 0 380 380" role="img" aria-label="All ${fmt(total)} skills arranged around a central hub, coloured by group">
-        <g class="atlas-spin">${ticks}</g>
-        <circle cx="190" cy="190" r="118" fill="none" stroke="rgba(242,237,227,.16)"/>
-        <circle cx="190" cy="190" r="146" fill="none" stroke="rgba(242,237,227,.1)" stroke-dasharray="1 7"/>
-        ${arcs}
-        <g class="atlas-spin-rev"><circle cx="190" cy="190" r="86" fill="none" stroke="rgba(242,237,227,.16)" stroke-dasharray="2 7"/></g>
-        ${dots.join('')}
-        ${labels.join('')}
-        <circle cx="190" cy="190" r="58" fill="#1a1712" stroke="rgba(242,237,227,.24)"/>
-        <circle cx="190" cy="190" r="64" fill="none" stroke="rgba(242,237,227,.14)" stroke-dasharray="2 5"/>
-        <text x="190" y="199" text-anchor="middle" font-family="Georgia, serif" font-size="42" fill="#f2ede3">${fmt(total)}</text>
-        <text x="190" y="214" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="7" fill="#7f7565">in the book</text>
-      </svg>
-      <ul class="atlas-legend">${ATLAS_GROUPS.map((g) => `<li><i style="background:${g.color}"></i><span>${e(g.name)}</span><b>${fmt(g.count)}</b></li>`).join('')}</ul>
-    </aside>`;
+  }
+
+  function startSpotlight() {
+    stopSpotlight();
+    const root = document.querySelector('.spotlight');
+    if (!root) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const count = root.querySelectorAll('[data-spotlight]').length;
+    if (count < 2) return;
+    spotlightTimer = setInterval(() => {
+      if (!document.body.contains(root)) { stopSpotlight(); return; }
+      if (document.hidden || root.matches(':hover') || root.contains(document.activeElement)) return;
+      setSpotlight((state.spotlightIndex || 0) + 1);
+    }, 5600);
+  }
+
+  function animateCounters() {
+    const els = $$('[data-count]');
+    if (!els.length) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const start = performance.now();
+    const duration = 900;
+    const tick = (now) => {
+      const p = Math.min(1, (now - start) / duration);
+      const eased = 1 - Math.pow(1 - p, 3);
+      for (const el of els) {
+        if (!el.isConnected) return;
+        el.textContent = fmt(Math.round((Number(el.dataset.count) || 0) * eased));
+      }
+      if (p < 1) requestAnimationFrame(tick);
+      else for (const el of els) if (el.isConnected) el.textContent = fmt(Number(el.dataset.count) || 0);
+    };
+    requestAnimationFrame(tick);
+  }
+
+  function renderTicker() {
+    const items = [
+      `${fmt(SKILLS.length)} skills`, `${fmt(LIBRARIES.length)} libraries`, `${fmt(COUNTS.files)} files`,
+      `${fmt(COUNTS.references)} references`, `${fmt(COUNTS.scripts)} scripts`, `${fmt(COUNTS.agents)} agents`,
+      `${fmt(PROJECTS.length)} project copies`, ...ATLAS_GROUPS.map((g) => `${g.name} · ${g.count}`),
+    ];
+    const seq = items.map((item) => `<span class="ticker-item">${e(item)}</span>`).join('');
+    return `<div class="ticker" aria-hidden="true"><div class="ticker-track"><div class="ticker-group">${seq}</div><div class="ticker-group">${seq}</div></div></div>`;
   }
 
   function homeSection({ id, title, sub = '', action = '', body, className = '' }) {
@@ -839,7 +925,15 @@
         </div>
         <div class="group-meter"><span style="width:${((g.count / Math.max(1, SKILLS.length)) * 100).toFixed(1)}%"></span></div>
         <div class="atlas-group-skills">${g.skills.slice(0, 4).map((s) => `<span>${e(s.title)}</span>`).join('')}${g.skills.length > 4 ? `<span class="more">+${fmt(g.skills.length - 4)}</span>` : ''}</div>
-      </a>`).join('')}</div>`,
+      </a>`).join('')}<a class="atlas-group-card is-all" href="#/skills" style="--c:var(--ink-3)">
+        <div class="atlas-group-head">
+          <span class="atlas-group-glyph">${icon('book')}</span>
+          <div class="atlas-group-title"><h3>All skills</h3><p>The complete registry, ungrouped</p></div>
+          <div class="atlas-group-count"><b>${fmt(SKILLS.length)}</b><span>skills</span></div>
+        </div>
+        <div class="group-meter"><span style="width:100%"></span></div>
+        <div class="atlas-group-skills"><span>Grid or list</span><span>Sort by size</span><span>Search by tag</span><span class="more">${icon('arrow-right')}</span></div>
+      </a></div>`,
     });
   }
 
@@ -944,6 +1038,89 @@
     });
   }
 
+  function renderHomeLedgerResults() {
+    const list = homeLedgerSkills();
+    if (!list.length) return emptyState('No skills match', 'Try a different search or clear a filter chip.', 'filter');
+    const rows = list.map((s, i) => {
+      const g = groupOf(s);
+      return `<a class="ledger-row" href="${skillHref(s.id)}" style="--c:${g?.color || 'var(--accent)'}">
+        <span class="ledger-index">${String(i + 1).padStart(3, '0')}</span>
+        ${skillIcon(s)}
+        <span class="ledger-skill"><strong>${e(s.title)}</strong><span>${e(s.libraryName)}</span></span>
+        <span class="ledger-group"><i></i>${e(g ? g.name : '—')}</span>
+        <span class="ledger-count">${fmt(s.counts.files)}</span>
+        <span class="ledger-count">${fmt(s.counts.references)}</span>
+        <span class="ledger-count">${fmt(s.counts.scripts)}</span>
+        <span class="ledger-license">${e(s.license.short)}</span>
+        <span class="ledger-arrow">${icon('arrow-right')}</span>
+      </a>`;
+    }).join('');
+    return `<div class="ledger-scroll">
+      <div class="ledger-head" aria-hidden="true">
+        <span>No.</span><span></span><span>Skill</span><span>Group</span><span>Files</span><span>Refs</span><span>Scripts</span><span>License</span><span></span>
+      </div>
+      <div class="ledger-rows">${rows}</div>
+    </div>`;
+  }
+
+  function refreshHomeLedger(focusSelector) {
+    const results = document.getElementById('home-ledger-results');
+    if (!results) return;
+    results.innerHTML = renderHomeLedgerResults();
+    const list = homeLedgerSkills();
+    const status = document.getElementById('home-ledger-status');
+    if (status) status.textContent = `Showing ${fmt(list.length)} of ${fmt(SKILLS.length)} skills`;
+    const total = document.getElementById('home-ledger-total');
+    if (total) total.textContent = `${fmt(list.length)} rows`;
+    $$('.ledger-chips .filter-chip[data-filter]').forEach((b) => {
+      const on = state.filters.has(b.dataset.filter);
+      b.classList.toggle('active', on);
+      b.setAttribute('aria-pressed', String(on));
+    });
+    const all = document.querySelector('[data-ledger-reset]');
+    if (all) {
+      all.classList.toggle('active', !state.filters.size);
+      all.setAttribute('aria-pressed', String(!state.filters.size));
+    }
+    if (focusSelector) requestAnimationFrame(() => document.querySelector(focusSelector)?.focus({ preventScroll: true }));
+  }
+
+  function renderHomeLedger() {
+    const list = homeLedgerSkills();
+    return `<section class="home-section ledger-section" id="atlas-ledger">
+      <div class="home-section-head">
+        <div class="home-section-title"><h2>Bench ledger</h2><p>Every skill on one ruled line. Filter by what it carries, then open it on the bench.</p></div>
+        <span class="home-section-tag"><span class="live-dot" aria-hidden="true"></span><span id="home-ledger-total">${fmt(list.length)} rows</span></span>
+      </div>
+      <div class="ledger-shell">
+        <div class="ledger-toolbar">
+          <label class="ledger-search">
+            ${icon('search')}
+            <input id="home-ledger-filter" type="search" value="${attr(state.homeQuery)}" placeholder="Filter ledger by name, library or tag…" aria-label="Filter the skill ledger">
+          </label>
+          <label class="ledger-sort">
+            <span>Sort</span>
+            <select class="select" id="home-ledger-sort" data-sort aria-label="Sort skills">
+              <option value="name"${state.sort === 'name' ? ' selected' : ''}>A–Z</option>
+              <option value="files"${state.sort === 'files' ? ' selected' : ''}>Most files</option>
+              <option value="references"${state.sort === 'references' ? ' selected' : ''}>Most references</option>
+              <option value="library"${state.sort === 'library' ? ' selected' : ''}>By library</option>
+            </select>
+          </label>
+        </div>
+        <div class="ledger-chips" role="group" aria-label="Filter skills">
+          <button type="button" class="filter-chip chip-all${state.filters.size ? '' : ' active'}" data-ledger-reset aria-pressed="${!state.filters.size}">All <span class="chip-count">${fmt(SKILLS.length)}</span></button>
+          ${FILTERS.map((f) => `<button type="button" class="filter-chip${state.filters.has(f.key) ? ' active' : ''}" data-filter="${f.key}" aria-pressed="${state.filters.has(f.key)}" title="${fmt(f.count)} skills">${e(f.label)} <span class="chip-count">${fmt(f.count)}</span></button>`).join('')}
+        </div>
+        <div id="home-ledger-results">${renderHomeLedgerResults()}</div>
+        <div class="ledger-foot">
+          <span id="home-ledger-status">Showing ${fmt(list.length)} of ${fmt(SKILLS.length)} skills</span>
+          <a class="block-link" href="#/skills">Open full ledger ${icon('arrow-right')}</a>
+        </div>
+      </div>
+    </section>`;
+  }
+
   function renderHome() {
     const featured = SKILLS.filter((s) => s.libraryId === 'mp-design-rule-book').slice(0, 6);
     const libs = [...LIBRARIES]
@@ -952,30 +1129,37 @@
     return `<div class="home">
       <section class="home-hero">
         <div class="home-hero-copy">
-          <p class="atlas-eyebrow"><span class="pulse"></span>MP Design Rule Book · Skill registry<span class="ed">Edition 02 / 2026</span></p>
-          <h1>Every skill,<br>in <em>one book</em><span class="h1-dot">.</span></h1>
+          <p class="atlas-eyebrow"><span class="pulse"></span>MP Design Rule Book / Skill Registry<span class="ed">Ed. 02 — 2026</span></p>
+          <h1 class="hero-title">
+            <span class="hero-line"><span>Every skill,</span></span>
+            <span class="hero-line"><span>on the <em>bench</em><i class="hero-caret" aria-hidden="true"></i></span></span>
+          </h1>
           <p class="lede">Every reusable skill in the Manav Design Rule Book - what it does, how it works, and a ready-to-paste example. The book keeps the originals; projects consume the copies.</p>
           <div class="mast-actions">
             <a class="btn primary" href="#/skills">Browse all ${fmt(SKILLS.length)} skills ${icon('arrow-right')}</a>
             <a class="btn" href="#/?section=howto" data-section-link="howto">How to use ${icon('arrow-right')}</a>
             <span class="kbd-hint"><kbd>/</kbd> or <kbd>⌘K</kbd> to search</span>
           </div>
-          <dl class="ledger">
-            <div><dt>Skills</dt><dd>${fmt(SKILLS.length)}</dd></div>
-            <div><dt>Groups</dt><dd>${fmt(ATLAS_GROUPS.length)}</dd></div>
-            <div><dt>Projects synced</dt><dd>${fmt(PROJECTS.length)}</dd></div>
-            <div><dt>Upstream repos</dt><dd>${fmt(COUNTS.externalLibraries)}</dd></div>
+          <dl class="hero-stats">
+            <div><dt>Skills</dt><dd><span data-count="${SKILLS.length}">${fmt(SKILLS.length)}</span></dd></div>
+            <div><dt>Files</dt><dd><span data-count="${COUNTS.files}">${fmt(COUNTS.files)}</span></dd></div>
+            <div><dt>Libraries</dt><dd><span data-count="${LIBRARIES.length}">${fmt(LIBRARIES.length)}</span></dd></div>
+            <div><dt>Project copies</dt><dd><span data-count="${PROJECTS.length}">${fmt(PROJECTS.length)}</span></dd></div>
           </dl>
         </div>
-        ${renderAtlasConstellation()}
+        ${renderSpotlight()}
       </section>
+
+      ${renderTicker()}
+
+      ${renderHomeLedger()}
 
       ${renderGroupsSection()}
 
       ${homeSection({
         id: 'atlas-featured',
-        title: 'Skills',
-        sub: 'First-party skills written and kept in this book.',
+        title: 'First-party skills',
+        sub: 'Written and kept in this book as the canonical originals.',
         action: `<a class="block-link" href="#/skills">All ${fmt(SKILLS.length)} skills ${icon('arrow-right')}</a>`,
         body: `<div class="skill-grid">${featured.map(renderSkillCard).join('')}</div>`,
       })}
@@ -1020,7 +1204,8 @@
   function renderSkillCard(skill) {
     const refs = skill.counts.references ? `<span>${fmt(skill.counts.references)} ${word(skill.counts.references, 'ref')}</span><span class="dot"></span>` : '';
     const scripts = skill.counts.scripts ? `<span>${fmt(skill.counts.scripts)} ${word(skill.counts.scripts, 'script')}</span><span class="dot"></span>` : '';
-    return `<a class="skill-card" href="${skillHref(skill.id)}">
+    const gc = groupOf(skill)?.color || 'var(--accent)';
+    return `<a class="skill-card" href="${skillHref(skill.id)}" style="--c:${gc}">
       ${renderSkillPreview(skill)}
       <span class="skill-card-body">
         <span class="skill-card-head"><span class="skill-card-lib">${e(skill.libraryName)}</span></span>
@@ -1069,8 +1254,9 @@
           <input class="input" id="skills-filter" type="search" value="${attr(state.filter)}" placeholder="Filter skills…" aria-label="Filter skills" style="width:200px">
           ${atlasGroup ? `<a class="chip" href="#/skills">${icon('layers')} ${e(atlasGroup.name)} ${icon('x')}</a>` : ''}
         </div>
-        <div class="toolbar-group">
-          ${FILTERS.map((f) => `<button type="button" class="filter-chip${state.filters.has(f.key) ? ' active' : ''}" data-filter="${f.key}" title="${fmt(f.count)} skills">${e(f.label)}</button>`).join('')}
+        <div class="toolbar-group ledger-chips">
+          <button type="button" class="filter-chip chip-all${state.filters.size ? '' : ' active'}" data-action="clear-filters" aria-pressed="${!state.filters.size}">All <span class="chip-count">${fmt(SKILLS.length)}</span></button>
+          ${FILTERS.map((f) => `<button type="button" class="filter-chip${state.filters.has(f.key) ? ' active' : ''}" data-filter="${f.key}" aria-pressed="${state.filters.has(f.key)}" title="${fmt(f.count)} skills">${e(f.label)} <span class="chip-count">${fmt(f.count)}</span></button>`).join('')}
         </div>
         <div class="toolbar-spacer"></div>
         <div class="toolbar-group">
@@ -1314,8 +1500,9 @@
     if (!skill) return renderNotFound('Skill not found', 'No skill in the registry has this id.');
     const chunk = window.MP_SKILLS?.[id];
     const activeTab = ['overview', 'files', 'usage', 'license', 'source'].includes(tab) ? tab : 'overview';
+    const gc = groupOf(skill)?.color || 'var(--accent)';
     return `${breadcrumbs([{ label: 'Skill Library', href: '#/' }, { label: 'Skills', href: '#/skills' }, { label: skill.libraryName, href: libraryHref(skill.libraryId) }, { label: skill.title }])}
-      <div class="skill-hero">
+      <div class="skill-hero" style="--c:${gc}">
         ${skillIcon(skill, { lg: true })}
         <div class="skill-hero-main">
           <h1>${e(skill.title)} ${skill.title.toLowerCase() === skill.id.toLowerCase() ? '' : `<span class="skill-id">${e(skill.id)}</span>`}</h1>
@@ -2290,7 +2477,10 @@
 
     document.addEventListener('input', (event) => {
       const t = event.target;
-      if (t.id === 'skills-filter') {
+      if (t.id === 'home-ledger-filter') {
+        state.homeQuery = t.value;
+        refreshHomeLedger();
+      } else if (t.id === 'skills-filter') {
         state.filter = t.value;
         const results = document.getElementById('skills-results');
         if (results) results.innerHTML = renderSkillsResults();
@@ -2314,6 +2504,7 @@
       if (t.matches('[data-sort]')) {
         state.sort = t.value;
         if (state.route?.name === 'skills') renderMain(state.route);
+        else if (state.route?.name === 'home') refreshHomeLedger();
       }
     });
 
@@ -2338,6 +2529,7 @@
           state.filter = '';
           renderSidebar();
           if (state.route?.name === 'skills') renderMain(state.route);
+          else if (state.route?.name === 'home') refreshHomeLedger();
           renderInspector(state.route);
           return;
         }
@@ -2389,6 +2581,21 @@
         return;
       }
 
+      const ledgerReset = t.closest('[data-ledger-reset]');
+      if (ledgerReset) {
+        state.filters.clear();
+        renderSidebar();
+        refreshHomeLedger('[data-ledger-reset]');
+        return;
+      }
+
+      const spotlightEl = t.closest('[data-spotlight]');
+      if (spotlightEl) {
+        setSpotlight(Number(spotlightEl.dataset.spotlight) || 0);
+        startSpotlight();
+        return;
+      }
+
       const filterEl = t.closest('[data-filter]');
       if (filterEl) {
         const key = filterEl.dataset.filter;
@@ -2398,6 +2605,11 @@
         renderSidebar();
         const side = document.getElementById('side-scroll');
         if (side) side.scrollTop = scroll || 0;
+        if (state.route?.name === 'home') {
+          refreshHomeLedger(`#main [data-filter="${key}"]`);
+          renderInspector(state.route);
+          return;
+        }
         if (state.route?.name === 'skills') renderMain(state.route);
         renderInspector(state.route);
         requestAnimationFrame(() => {
@@ -2517,6 +2729,21 @@
     });
 
     document.addEventListener('keydown', (event) => {
+      const spotTab = event.target.closest?.('[data-spotlight]');
+      if (spotTab && ['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) {
+        event.preventDefault();
+        const tabs = $$('[data-spotlight]');
+        const idx = tabs.indexOf(spotTab);
+        let next = idx;
+        if (event.key === 'ArrowLeft') next = (idx - 1 + tabs.length) % tabs.length;
+        else if (event.key === 'ArrowRight') next = (idx + 1) % tabs.length;
+        else if (event.key === 'Home') next = 0;
+        else if (event.key === 'End') next = tabs.length - 1;
+        setSpotlight(next);
+        startSpotlight();
+        tabs[next]?.focus();
+        return;
+      }
       const typing = /^(INPUT|TEXTAREA|SELECT)$/.test(event.target.tagName) || event.target.isContentEditable;
       if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k') {
         event.preventDefault();
@@ -2587,6 +2814,7 @@
 
   async function render() {
     const token = ++renderToken;
+    stopSpotlight();
     const route = parseRoute();
     state.route = route;
     document.body.classList.toggle('has-inspector', ['skill', 'file', 'folder', 'library'].includes(route.name));
@@ -2628,6 +2856,11 @@
     state.lastRouteKey = key;
     renderMain(route);
     renderInspector(route);
+    if (route.name === 'home') {
+      state.spotlightIndex = 0;
+      startSpotlight();
+      requestAnimationFrame(() => animateCounters());
+    }
     const section = route.name === 'home' ? route.query.get('section') : null;
     if (!same && !state.pendingHeading && !section) window.scrollTo({ top: 0, behavior: 'auto' });
     if (state.pendingHeading) {
